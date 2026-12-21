@@ -1,48 +1,9 @@
 [
   {
-    "id": "CF5D1446-DDDF-4E34-8839-0AEF6F4EBB53",
-    "name": "Salsa y Control Nov 22nd Vinyl Jam Social",
-    "startDate": "2026-11-22T23:30:00+00:00",
-    "endDate": "2026-11-23T03:00:00+00:00",
-    "dayOfWeek": "Sunday",
-    "location": "Salsa y Control Dance Studio",
-    "lat": 42.3527,
-    "lng": -71.1318,
-    "description": "Celebrating Salsa Dance & Salsa Music Culture in Boston! \n🔹\nWe cater to the vintage sound of vinyl and tunes that will make you dance and be creative on the dance floor. An all Salsa Social with rhythms that make our Salsa music so unique: Mambo, Cha Cha Cha, Pachanga, Guaguanco and more. From Classics to the newest music out there. Get your shoes ready to Jam 💃🕺\n\nDJ Sonerito Andres\n(Special appearances by DJ Johnny G, DJ Rob Suave, DJ D Martinez, DJ Eddie Tunez, DJ Walter, Black Mamba)\n\n🔹Sunday, Nov 22nd, 6:30-10pm \n🔹$15 Cash or Venmo at the door\n📍Salsa y Control Dance Studio, Suite 13A (2nd floor) 161 Harvard Ave,  Allston",
-    "url": "https://facebook.com/events/s/salsa-y-control-nov-22nd-vinyl/2046963219351697/",
-    "styles": [
-      "salsa"
-    ],
-    "cost": "$15",
-    "recurring": false,
-    "slug": "salsa-y-control-nov-22nd-vinyl-jam-social-cf5d1446",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
-    "id": "2C78BA97-F66C-4E3E-B4AB-1C326CDA2E0B",
-    "name": "Bachata de Cabaret & Salsa Sin Limites",
-    "startDate": "2026-11-23T01:00:00+00:00",
-    "endDate": "2026-11-23T06:00:00+00:00",
-    "dayOfWeek": "Sunday",
-    "location": "Dublin House, 7 Stoughton St, Dorchester, MA 02125, United States",
-    "lat": 42.3167225,
-    "lng": -71.064809,
-    "description": "¡Una noche presencial para bailar bachata de cabaret y salsa sin límites, con ritmo, sabor y mucha diversión!\n¡Prepárate para Bachata de Cabaret & Salsa Sin Limites! Vive una experiencia presencial llena de ritmo y sabor. ¡Ven a disfrutar de la música y el baile!\n\nSource: https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
-    "url": "https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
-    "styles": [
-      "bachata",
-      "salsa"
-    ],
-    "cost": null,
-    "recurring": false,
-    "slug": "bachata-de-cabaret-salsa-sin-limites-2c78ba97",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
     "id": "havana-club",
     "name": "Havana Club",
-    "startDate": "2026-11-23T20:00:00-05:00",
-    "endDate": "2026-11-24T00:30:00-05:00",
+    "startDate": "2026-12-21T20:00:00-05:00",
+    "endDate": "2026-12-22T00:30:00-05:00",
     "dayOfWeek": "Monday",
     "location": "288 Green St, Cambridge, MA 02139",
     "lat": 42.3646,
@@ -57,30 +18,6 @@
     "cost": "$15",
     "recurring": true,
     "recurrences": [
-      "2026-11-23T20:00:00-05:00",
-      "2026-11-24T20:00:00-05:00",
-      "2026-11-26T21:00:00-05:00",
-      "2026-11-27T21:00:00-05:00",
-      "2026-11-28T21:00:00-05:00",
-      "2026-11-29T19:00:00-05:00",
-      "2026-11-30T20:00:00-05:00",
-      "2026-12-01T20:00:00-05:00",
-      "2026-12-03T21:00:00-05:00",
-      "2026-12-04T21:00:00-05:00",
-      "2026-12-05T21:00:00-05:00",
-      "2026-12-06T19:00:00-05:00",
-      "2026-12-07T20:00:00-05:00",
-      "2026-12-08T20:00:00-05:00",
-      "2026-12-10T21:00:00-05:00",
-      "2026-12-11T21:00:00-05:00",
-      "2026-12-12T21:00:00-05:00",
-      "2026-12-13T19:00:00-05:00",
-      "2026-12-14T20:00:00-05:00",
-      "2026-12-15T20:00:00-05:00",
-      "2026-12-17T21:00:00-05:00",
-      "2026-12-18T21:00:00-05:00",
-      "2026-12-19T21:00:00-05:00",
-      "2026-12-20T19:00:00-05:00",
       "2026-12-21T20:00:00-05:00",
       "2026-12-22T20:00:00-05:00",
       "2026-12-24T21:00:00-05:00",
@@ -104,7 +41,31 @@
       "2027-01-14T21:00:00-05:00",
       "2027-01-15T21:00:00-05:00",
       "2027-01-16T21:00:00-05:00",
-      "2027-01-17T19:00:00-05:00"
+      "2027-01-17T19:00:00-05:00",
+      "2027-01-18T20:00:00-05:00",
+      "2027-01-19T20:00:00-05:00",
+      "2027-01-21T21:00:00-05:00",
+      "2027-01-22T21:00:00-05:00",
+      "2027-01-23T21:00:00-05:00",
+      "2027-01-24T19:00:00-05:00",
+      "2027-01-25T20:00:00-05:00",
+      "2027-01-26T20:00:00-05:00",
+      "2027-01-28T21:00:00-05:00",
+      "2027-01-29T21:00:00-05:00",
+      "2027-01-30T21:00:00-05:00",
+      "2027-01-31T19:00:00-05:00",
+      "2027-02-01T20:00:00-05:00",
+      "2027-02-02T20:00:00-05:00",
+      "2027-02-04T21:00:00-05:00",
+      "2027-02-05T21:00:00-05:00",
+      "2027-02-06T21:00:00-05:00",
+      "2027-02-07T19:00:00-05:00",
+      "2027-02-08T20:00:00-05:00",
+      "2027-02-09T20:00:00-05:00",
+      "2027-02-11T21:00:00-05:00",
+      "2027-02-12T21:00:00-05:00",
+      "2027-02-13T21:00:00-05:00",
+      "2027-02-14T19:00:00-05:00"
     ],
     "schedule": [
       {
@@ -142,29 +103,10 @@
     "recurrenceLabel": "Sun–Tue, Thu–Sat · see schedule"
   },
   {
-    "id": "eb-2003488878167",
-    "name": "GIRLS LOVE BACHATA",
-    "startDate": "2026-11-25T20:00:00-05:00",
-    "endDate": "2026-11-26T01:00:00-05:00",
-    "dayOfWeek": "Wednesday",
-    "location": "Cafeto, 1018 Gorham Street, Lowell, MA 01852, Lowell, MA",
-    "lat": 42.627609,
-    "lng": -71.3077261,
-    "description": "RESTORE THE FEELINGS is bringing something different this Winter.\n\nBachata. R&B. Chemistry. Good energy.\n\nAn intimate experience.\n\nOrganizer: SippAndListen",
-    "url": "https://www.eventbrite.com/e/girls-love-bachata-tickets-2003488878167",
-    "styles": [
-      "bachata"
-    ],
-    "cost": "$23.18",
-    "recurring": false,
-    "slug": "girls-love-bachata-eb-20034",
-    "organizer": "Eventbrite Boston Latin Dance"
-  },
-  {
     "id": "bachata-room",
     "name": "Bachata Room",
-    "startDate": "2026-11-25T21:00:00-05:00",
-    "endDate": "2026-11-26T00:00:00-05:00",
+    "startDate": "2026-12-23T21:00:00-05:00",
+    "endDate": "2026-12-24T00:00:00-05:00",
     "dayOfWeek": "Wednesday",
     "location": "La Fábrica Central, 450 Massachusetts Ave, Cambridge, MA 02139",
     "lat": 42.3634,
@@ -179,14 +121,14 @@
     "cost": "$15",
     "recurring": true,
     "recurrences": [
-      "2026-11-25T21:00:00-05:00",
-      "2026-12-02T21:00:00-05:00",
-      "2026-12-09T21:00:00-05:00",
-      "2026-12-16T21:00:00-05:00",
       "2026-12-23T21:00:00-05:00",
       "2026-12-30T21:00:00-05:00",
       "2027-01-06T21:00:00-05:00",
-      "2027-01-13T21:00:00-05:00"
+      "2027-01-13T21:00:00-05:00",
+      "2027-01-20T21:00:00-05:00",
+      "2027-01-27T21:00:00-05:00",
+      "2027-02-03T21:00:00-05:00",
+      "2027-02-10T21:00:00-05:00"
     ],
     "schedule": [
       {
@@ -199,34 +141,10 @@
     "recurrenceLabel": "Every Wednesday · 9:00 PM – 12:00 AM"
   },
   {
-    "id": "p34gjp7nq434hggn74v0bpep54@google.com",
-    "name": "6th Annual Salsa & Bachata Thanksgiving Eve Party",
-    "startDate": "2026-11-26T02:00:00+00:00",
-    "endDate": "2026-11-26T05:00:00+00:00",
-    "dayOfWeek": "Wednesday",
-    "location": "Dante Alighieri Society of Massachusetts, 41 Hampshire St, Cambridge, MA",
-    "lat": 42.3679,
-    "lng": -71.0885,
-    "description": "Price: $20",
-    "url": "https://www.eventbrite.com/e/6th-annual-salsa-bachata-thanksgiving-eve-party-tickets-2004471430006",
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "cost": "$20",
-    "recurring": false,
-    "special": true,
-    "urls": [
-      "https://facebook.com/events/s/6th-annual-salsa-bachata-thank/4708621392713637/"
-    ],
-    "slug": "6th-annual-salsa-bachata-thanksgiving-eve-party-p34gjp7n",
-    "organizer": "Sensualeros Boston Events"
-  },
-  {
     "id": "m493k99gsroqpbockbf2e5cgi7@google.com",
     "name": "Kiz Thursday",
-    "startDate": "2026-11-26T21:30:00-05:00",
-    "endDate": "2026-11-27T00:00:00-05:00",
+    "startDate": "2026-12-24T21:30:00-05:00",
+    "endDate": "2026-12-25T00:00:00-05:00",
     "dayOfWeek": "Thursday",
     "location": "Moves & Vibes Dancing Academy, 44 5th St, Cambridge, MA 02141, EE. UU.",
     "lat": 42.3716703,
@@ -239,10 +157,6 @@
     "cost": "$10",
     "recurring": true,
     "recurrences": [
-      "2026-11-26T21:30:00-05:00",
-      "2026-12-03T21:30:00-05:00",
-      "2026-12-10T21:30:00-05:00",
-      "2026-12-17T21:30:00-05:00",
       "2026-12-24T21:30:00-05:00",
       "2026-12-31T21:30:00-05:00",
       "2027-01-07T21:30:00-05:00",
@@ -250,7 +164,11 @@
       "2027-01-21T21:30:00-05:00",
       "2027-01-28T21:30:00-05:00",
       "2027-02-04T21:30:00-05:00",
-      "2027-02-11T21:30:00-05:00"
+      "2027-02-11T21:30:00-05:00",
+      "2027-02-18T21:30:00-05:00",
+      "2027-02-25T21:30:00-05:00",
+      "2027-03-04T21:30:00-05:00",
+      "2027-03-11T21:30:00-05:00"
     ],
     "urls": [
       "https://www.facebook.com/Ceijaykiz"
@@ -262,8 +180,8 @@
   {
     "id": "phfsfa6ctj6jq4nikphf3mql0l@google.com",
     "name": "The Timba Messenger at Wally's ",
-    "startDate": "2026-11-26T22:00:00-05:00",
-    "endDate": "2026-11-27T00:00:00-05:00",
+    "startDate": "2026-12-24T22:00:00-05:00",
+    "endDate": "2026-12-25T00:00:00-05:00",
     "dayOfWeek": "Thursday",
     "location": "Wally's Cafe Jazz Club, 427 Massachusetts Ave, Boston, MA 02118, EE. UU.",
     "lat": 42.3406735,
@@ -276,10 +194,6 @@
     "cost": "Free",
     "recurring": true,
     "recurrences": [
-      "2026-11-26T22:00:00-05:00",
-      "2026-12-03T22:00:00-05:00",
-      "2026-12-10T22:00:00-05:00",
-      "2026-12-17T22:00:00-05:00",
       "2026-12-24T22:00:00-05:00",
       "2026-12-31T22:00:00-05:00",
       "2027-01-07T22:00:00-05:00",
@@ -287,455 +201,54 @@
       "2027-01-21T22:00:00-05:00",
       "2027-01-28T22:00:00-05:00",
       "2027-02-04T22:00:00-05:00",
-      "2027-02-11T22:00:00-05:00"
+      "2027-02-11T22:00:00-05:00",
+      "2027-02-18T22:00:00-05:00",
+      "2027-02-25T22:00:00-05:00",
+      "2027-03-04T22:00:00-05:00",
+      "2027-03-11T22:00:00-05:00"
     ],
     "slug": "the-timba-messenger-at-wally-s-phfsfa6c",
     "recurrenceLabel": "Every Thursday",
     "organizer": "The Timba Messengers"
   },
   {
-    "id": "fiesta-20261128-sol-de-mexico-milford",
-    "name": "Salsa & Bachata Social w/ Fiesta Dance Co",
-    "startDate": "2026-11-28T00:00:00-05:00",
-    "endDate": "2026-11-28T00:00:00-05:00",
+    "id": "eb-2005210828567",
+    "name": "BLACK &WHITE LATIN PARTY",
+    "startDate": "2026-12-26T19:00:00-05:00",
+    "endDate": "2026-12-27T01:30:00-05:00",
     "dayOfWeek": "Saturday",
-    "location": "Sol de Mexico, 350 E Main St, Milford, MA 01757",
-    "lat": 42.1530123,
-    "lng": -71.4913262,
-    "description": "Salsa & Bachata social hosted by Fiesta Dance Company at Sol de Mexico.\n\nOrganized by Fiesta Dance Company\nWebsite: https://fiestadancecompany.com/upcoming-socials\nInstagram: https://www.instagram.com/fiestadancecompany/",
-    "url": "https://fiestadancecompany.com/upcoming-socials",
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "cost": null,
-    "recurring": true,
-    "recurrences": [
-      "2026-11-28T00:00:00-05:00",
-      "2026-12-12T00:00:00-05:00"
-    ],
-    "slug": "salsa-bachata-social-w-fiesta-dance-co-87d59f7a",
-    "recurrenceLabel": "Every other Saturday",
-    "organizer": "Fiesta Dance Company"
-  },
-  {
-    "id": "1an0tef5tp8kvqtpv6tdmjp4t0@google.com",
-    "name": "Together | A night of gratitude!",
-    "startDate": "2026-11-29T01:30:00+00:00",
-    "endDate": "2026-11-29T07:00:00+00:00",
-    "dayOfWeek": "Saturday",
-    "location": "320 W Center St, Suite 113, West Bridgewater, MA 02379",
-    "lat": 42.0189045,
-    "lng": -71.0085414,
-    "description": "Price: $23.18",
-    "url": "https://www.eventbrite.com/e/together-a-night-of-gratitude-konpa-bachata-salsa-kizomba-and-more-tickets-2004981833637",
-    "styles": [
-      "bachata",
-      "salsa",
-      "kizomba",
-      "other"
-    ],
-    "cost": "$23",
-    "recurring": false,
-    "urls": [],
-    "slug": "together-a-night-of-gratitude-1an0tef5",
-    "organizer": "Sensualeros Boston Events"
-  },
-  {
-    "id": "5005EE9D-EAE9-481B-83D5-981ABDDE6EA0",
-    "name": "Timba Messengers at the Beehive",
-    "startDate": "2026-11-29T03:00:00+00:00",
-    "endDate": "2026-11-29T05:00:00+00:00",
-    "dayOfWeek": "Saturday",
-    "location": "The Beehive, 541 Tremont St, Boston, MA  02116, United States",
-    "lat": 42.344365,
-    "lng": -71.0714431,
-    "description": "A Timba speakeasy night!\n\nSource: https://www.instagram.com/reel/DfnVlwdMWD6",
-    "url": "https://www.instagram.com/reel/DfnVlwdMWD6",
-    "styles": [
-      "salsa"
-    ],
-    "cost": null,
-    "recurring": false,
-    "slug": "timba-messengers-at-the-beehive-5005ee9d",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
-    "id": "jl-underground",
-    "name": "Buena Vibra Dance Social (formerly J&L Underground)",
-    "startDate": "2026-12-05T19:00:00-05:00",
-    "endDate": "2026-12-05T23:00:00-05:00",
-    "dayOfWeek": "Saturday",
-    "location": "Buena Vibra Dance Studio (formerly J&L), 75 Pleasant St, Suite 125, Malden, MA 02148",
-    "lat": 42.4271,
-    "lng": -71.0662,
-    "description": "Monthly social at Buena Vibra Dance Studio (the studio formerly known as J&L Dance Studio; the social was the J&L Underground Social), 75 Pleasant Street, Suite 125, 1st Floor, Malden.\n\n7:00pm-11:00pm. Music format about 70% bachata, 30% salsa. $15 cash only at the door.\n\nAmple street parking free after 7pm; CBD and Jackson Street garages $1.25/hour. 5 minute walk from Malden Center (Orange Line). All levels welcome.",
-    "url": "https://buenavibradance.com/socials",
-    "styles": [
-      "bachata",
-      "salsa",
-      "kizomba",
-      "merengue"
-    ],
-    "cost": "$15 cash",
-    "recurring": true,
-    "recurrences": [
-      "2026-12-05T19:00:00-05:00",
-      "2027-01-02T19:00:00-05:00"
-    ],
-    "schedule": [
-      {
-        "dayOfWeek": "Saturday",
-        "time": "7:00 PM – 11:00 PM",
-        "note": "1st Saturday of each month"
-      }
-    ],
-    "slug": "buena-vibra-dance-social-formerly-j-l-underground-jl-under",
-    "recurrenceLabel": "First Saturday of each month"
-  },
-  {
-    "id": "36660D31-3457-4CE8-91B2-0770DFC04D48",
-    "name": "Lili Latin Dance Presents: Sazon Saturday Special Food Drive",
-    "startDate": "2026-12-05T23:00:00+00:00",
-    "endDate": "2026-12-06T02:00:00+00:00",
-    "dayOfWeek": "Saturday",
-    "location": "423 West Broadway, Boston, MA, United States, Massachusetts 02127",
-    "lat": 42.336602,
-    "lng": -71.0477603,
-    "description": "Lili Latin Dance is hosting our last social of the year with a special touch! We want to give back to a community in need and we are collecting donations for the BOSTON FOOD BANK. Please bring two non perishable canned goods/food items to drop in the bin at the door. We will post a list of what specifically can be brought at the end of the description!\n\n6:00-7:00 PM:  Beginner Salsa Class\n7:00-9:00 PM: Social Dance\n\n-Protein: canned tuna or chicken, peanut butter, canned or dried beans, nuts.\n-Staples: rice, pasta, oatmeal, cereal.\n-Canned foods: vegetables, fruit, soups, beans, and tomatoes.\n-Other useful basics: shelf-stable milk (milk powder), dried fruit, cooking oil, spices and seasonings. \n-Holiday items: Instant baking, stuffing mix, instant potatoes, things that can be something special for holiday dinners! \n\n\nTravel: You can take the redline to Broadway, then walk to our studio (about 15 minute walk) or take the #9 bus. For parking, it is not metered and we will post a map with specific instructions to park. There are SpotHeroes as well. PLEASE read the street signs! Most construction areas are finished by 5 PM and the visitor spots alternate along the street.",
-    "url": "https://facebook.com/events/s/lili-latin-dance-presents-sazo/1143087098264251/",
-    "styles": [
-      "salsa"
-    ],
-    "cost": "Free",
-    "recurring": false,
-    "special": true,
-    "slug": "lili-latin-dance-presents-sazon-saturday-special-food-drive-36660d31",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
-    "id": "mambo-city",
-    "name": "Mambo City Salsa Social",
-    "startDate": "2026-12-06T19:00:00-05:00",
-    "endDate": "2026-12-06T23:00:00-05:00",
-    "dayOfWeek": "Sunday",
-    "location": "Filarmonica Santo Antonio, 575 Cambridge St, Cambridge, MA 02141",
-    "lat": 42.372,
-    "lng": -71.0858,
-    "description": "The hottest Salsa/Mambo in the heart of Cambridge! Plenty of room for dancing, socializing, and MAMBO!\n\nResident DJ: DJ Rob Suave\n\n7:00pm – 11:00pm Social Dancing\n\n1st Sunday of each month.",
-    "url": "https://www.facebook.com/rob.suave.96",
-    "styles": [
-      "salsa"
-    ],
-    "cost": "$15",
-    "recurring": true,
-    "recurrences": [
-      "2026-12-06T19:00:00-05:00",
-      "2027-01-03T19:00:00-05:00"
-    ],
-    "schedule": [
-      {
-        "dayOfWeek": "Sunday",
-        "time": "7:00 PM – 11:00 PM",
-        "note": "1st Sunday of each month"
-      }
-    ],
-    "slug": "mambo-city-salsa-social-mambo-ci",
-    "recurrenceLabel": "First Sunday of each month"
-  },
-  {
-    "id": "2ar83v9imef7dkgkonbfvc5t4q@google.com",
-    "name": "Senior Zouk Social",
-    "startDate": "2026-12-08T20:00:00-05:00",
-    "endDate": "2026-12-08T23:00:00-05:00",
-    "dayOfWeek": "Tuesday",
-    "location": "Multicultural Arts Center, 41 Second St, Cambridge, MA 02141, USA",
-    "lat": 42.3699327,
-    "lng": -71.0796219,
-    "description": "<div dir=\"auto\">Hang out, dance, and let’s enjoy movement and being alive at our Tuesday Senior Zouk Social 🌼 <br><div dir=\"auto\">By and for people who want to dance Zouk and get home in time for a decent night’s sleep. 😌 <br><div dir=\"auto\">We start early. End early. No matter your age, we invite you to embrace your inner senior. 👴👵<br><div dir=\"auto\">—<div dir=\"auto\">📍 Where &amp; When<div dir=\"auto\">- 8-11 pm<div dir=\"auto\">- Multicultural Arts Center <div dir=\"auto\">- Street parking available along Second St and Cambridge St. <div dir=\"auto\">- 2 min walk from Lechmere Station, 16 min walk from the Kendall T stop. <br><div dir=\"auto\">👯 Who It’s For<div dir=\"auto\">- Brazilian Zouk and Lambada dancers<div dir=\"auto\">- Open to all levels and ages, from beginners to advanced dancers.<br><div dir=\"auto\">🎶 Music <div dir=\"auto\">Prerecorded mixsets by:<div dir=\"auto\">✨ TBA<br><div dir=\"auto\">💸 Cost<div dir=\"auto\">$15, Venmo @philip-blatner<div dir=\"auto\">Sliding scale available if needed, please talk to us!<br><div dir=\"auto\">✅ Tip the DJs<div dir=\"auto\">- If you’re feeling generous you’re welcome to tip the DJs. 100% of extra proceeds beyond the entrance fee will be paid to them.<br><div dir=\"auto\">To stay in the loop for future events - follow the Zouk BOS Facebook and Instagram pages!<br><div dir=\"auto\">Have any feedback? We’d love to hear it!<div dir=\"auto\"><a href=\"https://forms.gle/kvUf8nb8iqrYuUKaA?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExMU9ScVVhN1dnY1Bvd09kRXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR77LFmpGH83XnqtfZqNU-mkuxGadZ1H28PCZ4g249u7ufulK39VLkOVXbfbMw_aem_6IVToRq1FzLJxxpfAO7cjQ\" target=\"_blank\">https://forms.gle/kvUf8nb8iqrYuUKaA</a><br><br>Source: <a href=\"https://www.facebook.com/profile.php?id=100090589803309\">Facebook</a>",
-    "url": "https://forms.gle/kvUf8nb8iqrYuUKaA",
-    "styles": [
-      "zouk"
-    ],
-    "cost": "$15",
-    "recurring": true,
-    "recurrences": [
-      "2026-12-08T20:00:00-05:00",
-      "2027-01-12T20:00:00-05:00",
-      "2027-02-09T20:00:00-05:00"
-    ],
-    "slug": "senior-zouk-social-2ar83v9i",
-    "recurrenceLabel": "Second Tuesday of each month",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
-    "id": "lous-41c375b1",
-    "name": "Latin DANCE NIGHT – kristalis y las nenas del swing",
-    "startDate": "2026-12-09T19:00:00.399000-05:00",
-    "endDate": "2026-12-09T23:00:00.399000-05:00",
-    "dayOfWeek": "Wednesday",
-    "location": "Lou's, 13 Brattle St, Cambridge, MA 02138",
-    "lat": 42.3736,
-    "lng": -71.1212,
-    "description": "JOIN US FOR Latin NIGHT\nDance Lessons & Open Dance\nFeaturing Live Music, Dance Lessons, DJ, and more!\nGet ready to dance the night away! Join us on\nWednesday, December 9th\nfor an unforgettable night filled with incredible music, high-energy dancing, and fantastic vibes. Whether you're a seasoned dancer or taking your very first steps, there’s something for everyone!\nEvent Schedule:\n7:00 PM – 8:00 PM:\nDance Lesson\n(Perfect for beginners & intermediate dancers looking to sharpen their moves!)\n8:00 PM – 8:30 PM:\nDJ Set\nby\nAngel Javier\n8:30 PM – 10:00 PM:\nLIVE Band Performance\nby\nKristalis y Las Nenas del Swing\n10:00 PM – 11:00 PM:\nAfter-Party DJ Set\nwith\nAngel Javier",
-    "url": "https://www.wearelous.com/lous-live/latin-night-december",
+    "location": "472-480 Massachusetts Avenue, Cambridge, MA 02139",
+    "lat": 42.3634072,
+    "lng": -71.1003511,
+    "description": "FOUR WEEKS! AWAY! ONE NIGHT. ZERO SECOND CHANCES . G-Rose, DJ Randy Flow & Shmuvnasty spin Reggaeton, Dembow & Top 40 + 2 free raffle tix!",
+    "url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
     "styles": [
       "other"
     ],
-    "cost": null,
+    "cost": "$31.50",
     "recurring": false,
-    "artist": "kristalis y las nenas del swing",
-    "venueId": "lous-live",
-    "slug": "latin-dance-night-kristalis-y-las-nenas-del-swing-lous-41c",
-    "organizer": "Lou's Live (Cambridge)"
-  },
-  {
-    "id": "eb-2005060338447",
-    "name": "Mega Gitazo - Salsa & Gaitas",
-    "startDate": "2026-12-10T19:00:00-05:00",
-    "endDate": "2026-12-10T23:30:00-05:00",
-    "dayOfWeek": "Thursday",
-    "location": "Peka Restaurant, 304 Washington Street, Boston, MA 02135, Boston, MA",
-    "lat": 42.3488896,
-    "lng": -71.1513843,
-    "description": "Disfruta en persona de salsa, gaitas y tradición venezolana con amigos y familia en una noche llena de energía.\n\nOrganizer: PeKa Restaurant",
-    "url": "https://www.eventbrite.com/e/mega-gitazo-salsa-gaitas-tickets-2005060338447",
-    "styles": [
-      "salsa"
-    ],
-    "cost": "$33.85",
-    "recurring": false,
-    "slug": "mega-gitazo-salsa-gaitas-eb-20050",
+    "slug": "black-white-latin-party-eb-20052",
     "organizer": "Eventbrite Boston Latin Dance"
   },
   {
-    "id": "C77130B0-73C6-4597-9875-A786F4EA78D4",
-    "name": "Saborcito @ El Barco - Salsa/Bachata Night",
-    "startDate": "2026-12-11T01:00:00+00:00",
-    "endDate": "2026-12-11T04:00:00+00:00",
-    "dayOfWeek": "Thursday",
-    "location": "50 Dalton Street, Boston, MA 02115, Boston, MA",
-    "lat": 42.3472132,
-    "lng": -71.0854097,
-    "description": "Get ready to spice up your dance moves with Salsa y Control at our Sabor Latino Pop Up Salsa Night! BeginnerLesson & SocialDancing included\n\nSource: https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
-    "url": null,
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "cost": "$12.51",
-    "recurring": false,
-    "urls": [],
-    "no_link_searched_at": "2026-11-23T22:01:45.154482+00:00",
-    "slug": "saborcito-el-barco-salsa-bachata-night-c77130b0",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
-    "id": "a37202a6a3b3ec4c12d49d8e184bab76048a3b2e@dance-calendar",
-    "name": "Arts at the Armory Spotlight Series Presents Tito Puente Jr.",
-    "startDate": "2026-12-12T00:00:00+00:00",
-    "endDate": "2026-12-12T03:00:00+00:00",
-    "dayOfWeek": "Friday",
-    "location": "191 Highland Avenue, Somerville, MA 02143, Somerville, MA",
-    "lat": 42.3896614,
-    "lng": -71.1059977,
-    "description": "Jump into Latin rhythms and be swept away by Tito Puente Jr. and his band!\n\nSource: https://www.eventbrite.com/e/arts-at-the-armory-spotlight-series-presents-tito-puente-jr-tickets-1984583543803",
-    "url": "https://www.eventbrite.com/e/arts-at-the-armory-spotlight-series-presents-tito-puente-jr-tickets-1984583543803",
-    "styles": [
-      "salsa"
-    ],
-    "cost": "$45.28",
-    "recurring": false,
-    "special": true,
-    "slug": "arts-at-the-armory-spotlight-series-presents-tito-puente-jr-a37202a6",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
-    "id": "pr-festival-ma-festival-navideno-three-kings-celebration-1",
-    "name": "Festival Navideño & three kings celebration",
-    "startDate": "2026-12-12T19:00:00-05:00",
-    "endDate": "2026-12-12T23:30:00-05:00",
+    "id": "eb-2005550535640",
+    "name": "KIZONPA TO THE WORLD",
+    "startDate": "2026-12-26T22:00:00-05:00",
+    "endDate": "2026-12-27T02:00:00-05:00",
     "dayOfWeek": "Saturday",
-    "location": "Florian Hall, 55 Hallet St, Boston, MA 02124, USA",
-    "lat": 42.282422,
-    "lng": -71.047645,
-    "description": "A joyful celebration of Puerto Rican holiday traditions. Enjoy musica tipica, delicious food, dancing, and the special arrival of Los Tres Reyes. Presented by the Puerto Rican Festival of Massachusetts at Florian Hall.",
-    "url": "https://www.puertoricanfestivalofma.org/events-1/festival-navideno-three-kings-celebration-1",
+    "location": "HAN, 186 Harvard Avenue, Boston, MA 02134, Boston, MA",
+    "lat": 42.3509752,
+    "lng": -71.1311354,
+    "description": "KIZONPA TO THE WORLD brings Konpa, Kizomba and Zouk to HAN on Saturday, Dec 26. Hit the dance floor with us at 186 Harvard Ave in Allston, M\n\nOrganizer: Pritty Ugly Media",
+    "url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
     "styles": [
-      "other"
-    ],
-    "cost": null,
-    "recurring": false,
-    "special": true,
-    "urls": [
-      "https://www.eventbrite.com/e/festival-navideno-y-tres-reyes-tickets-1998537457334"
-    ],
-    "slug": "festival-navideno-three-kings-celebration-pr-festi",
-    "organizer": "Puerto Rican Festival of Massachusetts"
-  },
-  {
-    "id": "dancefam-2764",
-    "name": "Bachatazo Navideño",
-    "startDate": "2026-12-12T21:00:00-05:00",
-    "endDate": "2026-12-13T01:00:00-05:00",
-    "dayOfWeek": "Saturday",
-    "location": "Trio's Mexican Grill, 70 Market Street, Lynn, MA 01901",
-    "lat": 42.46338,
-    "lng": -70.949265,
-    "description": "Hosted by BachaTipico Hangout. Can’t make it to the DR for the holidays this year? 🇩🇴🥺\n No worries, we’re bringing the DR holiday vibes to you!\n BACHATAZO NAVIDEÑO!🎄\n An immersive Dominican Christmas experience filled with our traditions, music, dancing, and that one-of-a-kind holiday atmosphere only Dominicans know how to create! 🎶💃🏽🕺🏽\n Special LIVE performance by GRUPO AURA @grupoauraa One of the hottest up-and-coming bachata groups. 🔥 \n 💚 SPECIAL GUESTS: DOMINICAN GRINCH & DOMINICAN SANTA🎅🏽\n 🎟️ Tables are only available as part of a group ticket!! Group ticket options include admission for 3 or 4 individuals, depending on the table selected. Minimum consumption \n per table can be from food, cocktails, beer buckets and/or bottle service.\n **SCROLL TO THE BOTTOM OF THE PAGE TO SEE THE CURRENT TABLE AVAILABILITY MAP FOR GROUP TICKETS**",
-    "url": "https://dancefam.org/event/2764",
-    "styles": [
-      "bachata",
-      "merengue"
-    ],
-    "cost": "$27.31",
-    "recurring": false,
-    "special": true,
-    "slug": "bachatazo-navideno-dancefam",
-    "organizer": "DanceFam (dancefam.org)"
-  },
-  {
-    "id": "posh-noise-tribute-to-colombian-salsa",
-    "name": "Noise: Tribute to Colombian Salsa",
-    "startDate": "2026-12-12T21:00:00-05:00",
-    "endDate": "2026-12-13T02:00:00-05:00",
-    "dayOfWeek": "Saturday",
-    "location": "PKL, 64 C St, South Boston, MA 02127",
-    "lat": 42.3352,
-    "lng": -71.0464,
-    "description": "🚨 THE LAST NOISE & OUR GRAND END-OF-YEAR PARTY! 🚨 This December 12th, we’re closing out the year with NOISE: The End of an Era 🔥🇨🇴. A Tribute to Colombian Salsa featuring special guest from Colombia: MAYA ft Champola Band, alongside DJ Jhei, DJ Bat, DJ Catalan Timbero, and DJ Enzhun 🎶💃 (Salsa, Bachata, Reggaeton & Merengue). 🎟️ Presale active from November 23 to December 3. ⚠️ Starting December 4 through the day of the event, tickets will be $50. 👉 Secure your ticket now via the link in our bio! \n📍 PKL Boston (64 C St, South Boston, MA) | ⏰ 9:00 PM – 2:00 AM",
-    "url": "https://posh.vip/e/noise-tribute-to-colombian-salsa",
-    "styles": [
-      "salsa",
-      "bachata",
-      "merengue",
-      "other"
-    ],
-    "cost": "From $39.49",
-    "recurring": false,
-    "special": true,
-    "slug": "noise-tribute-to-colombian-salsa-posh-noi",
-    "organizer": "Posh (posh.vip) search"
-  },
-  {
-    "id": "ihoma87cihrvu5vpoke7d1kmt8@google.com",
-    "name": "Bachata Salsa Fest",
-    "startDate": "2026-12-13T19:00:00+00:00",
-    "endDate": "2026-12-14T01:00:00+00:00",
-    "dayOfWeek": "Sunday",
-    "location": "Joey’s Bar and Grill, 1936 Revere Beach Parkway, Everett, MA 02149",
-    "lat": 42.4025114,
-    "lng": -71.0516674,
-    "description": "Price: $20 tickets / Tickets from $22.99 on Posh",
-    "url": "https://posh.vip/e/bacharengue-salsa-party-2026-12-14-1-0",
-    "styles": [
-      "bachata",
-      "salsa"
-    ],
-    "cost": "$20",
-    "recurring": false,
-    "slug": "bachata-salsa-fest-ihoma87c",
-    "organizer": "Sensualeros Boston Events"
-  },
-  {
-    "id": "_6crjic1k6co68e1o71h30opp6dhj4d36ccsj4p1i6krm2php74oj8eb175hm2c9m81i62rj3ckmm6obccln68obi_R20260616T220000@google.com",
-    "name": "SUSHI CON SALSA",
-    "startDate": "2026-12-15T18:00:00-05:00",
-    "endDate": "2026-12-15T21:00:00-05:00",
-    "dayOfWeek": "Tuesday",
-    "location": "11 William E Mullins Way, Boston, MA 02118",
-    "lat": 42.345422,
-    "lng": -71.064269,
-    "description": "Salsa lesson + social at Shore Leave. Sep 15 is the summer series finale.\n\nLesson with Luis Talavera and Claudia Leitzman, then a free social with DJ Lola Vera. Class ticket includes a drink; social hour is free.\n\n11 William E. Mullins Way, Boston.\n",
-    "url": "https://ma.to/venue/shoreleavebos",
-    "styles": [
-      "bachata",
-      "salsa"
+      "kizomba",
+      "zouk"
     ],
     "cost": "Free",
-    "recurring": true,
-    "recurrences": [
-      "2026-12-15T18:00:00-05:00",
-      "2027-01-19T18:00:00-05:00"
-    ],
-    "recurrenceLabel": "Third Tuesday — series finale Sep 15",
-    "urls": [
-      "https://www.eventbrite.com/e/sushi-con-salsa-dance-sessions-vol1-tickets-1988719477492"
-    ],
-    "slug": "sushi-con-salsa-_6crjic1",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
-    "id": "C59D1989-7F95-4EE8-AD81-EA4DA41A8AD5",
-    "name": "Sazón Saturday",
-    "startDate": "2026-12-19T18:00:00-05:00",
-    "endDate": "2026-12-19T22:00:00-05:00",
-    "location": "Lili Latin Dance, 423 W Broadway, Ste 202, South Boston, MA 02127",
-    "lat": 42.336527,
-    "lng": -71.047731,
-    "description": "Lili Latin Dance's monthly Sazón Saturday social, with Salsa, Bachata, Merengue, a pre-social workshop, and occasional performances. Event programming may vary by month; check Lili's official Workshops/Events page for the latest details.",
-    "url": "https://www.lili.dance/workshops",
-    "styles": [
-      "salsa",
-      "bachata",
-      "merengue"
-    ],
-    "cost": "$10",
-    "recurring": true,
-    "dayOfWeek": "Saturday",
-    "recurrences": [
-      "2026-12-19T18:00:00-05:00",
-      "2027-01-16T18:00:00-05:00"
-    ],
-    "urls": [
-      "https://www.instagram.com/p/DZF_C5HpIe3/"
-    ],
-    "slug": "sazon-saturday-c59d1989",
-    "recurrenceLabel": "Third Saturday of each month",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
-  },
-  {
-    "id": "sensualeros-boston-series-2c3260e1b0fb",
-    "name": "Fuego y Candela Social",
-    "startDate": "2026-12-19T20:30:00-05:00",
-    "endDate": "2026-12-20T01:30:00-05:00",
-    "dayOfWeek": "Saturday",
-    "location": "41 Hampshire St, Cambridge, MA 02139-1547, United States",
-    "lat": 42.3728,
-    "lng": -71.0994077,
-    "description": "Price: $20 Class+Social | $15 Social Only | $5 Student Discount",
-    "url": "https://www.facebook.com/FuegoyCandelaSalsa/events",
-    "styles": [
-      "salsa"
-    ],
-    "cost": "$20",
-    "recurring": true,
-    "recurrences": [
-      "2026-11-14T20:30:00-05:00",
-      "2026-12-19T20:30:00-05:00"
-    ],
-    "firstStartDate": "2026-11-15T01:30:00+00:00",
-    "slug": "fuego-y-candela-social-sensuale",
-    "organizer": "Sensualeros Boston Events"
-  },
-  {
-    "id": "ukbq9vcdhv8jd3ejbh7pmivcus@google.com",
-    "name": "La Parranda Navideña Con Rumbaland",
-    "startDate": "2026-12-20T02:00:00+00:00",
-    "endDate": "2026-12-20T06:00:00+00:00",
-    "dayOfWeek": "Saturday",
-    "location": "El Barco – Mexican Restaurant & Tequila Bar in Boston’s Back Bay, 50 Dalton Street, Boston, MA 02115",
-    "lat": 42.3474,
-    "lng": -71.0812,
-    "description": "Price: $12 early bird / $18 door / $14.64 displayed ticket price",
-    "url": "https://www.eventbrite.com/e/la-parranda-navidena-con-rumbaland-tickets-2005097774419",
-    "styles": [
-      "salsa"
-    ],
-    "cost": "$12",
     "recurring": false,
-    "slug": "la-parranda-navidena-con-rumbaland-ukbq9vcd",
-    "organizer": "Sensualeros Boston Events"
+    "slug": "kizonpa-to-the-world-eb-20055",
+    "organizer": "Eventbrite Boston Latin Dance"
   },
   {
     "id": "5AD13808-1AA4-48F6-B428-CD2907EA13FA",
@@ -777,6 +290,25 @@
     "organizer": "Eventbrite Boston Latin Dance"
   },
   {
+    "id": "posh-media-noche-new-years-eve-con-bachata-brunch-club",
+    "name": "MEDIA NOCHE | New Year’s Eve con Bachata Brunch Club",
+    "startDate": "2026-12-31T22:00:00-05:00",
+    "endDate": "2027-01-01T02:00:00-05:00",
+    "dayOfWeek": "Thursday",
+    "location": "Grace By Nia, 60 Seaport Blvd #325, Boston, MA 02210",
+    "lat": 42.3529334,
+    "lng": -71.0469809,
+    "description": "Despide el 2026 en Grace by Nia con bachata, un brindis con champán a medianoche y tu gente en la pista hasta las 2 AM. Boston, ¿con quién vas a bailar la primera bachata del 2027? 🥂\n\nEste jueves 31 de diciembre, las que te ponen a bailar los domingos te esperan de noche en Grace by Nia. Bachata Brunch Club presenta MEDIA NOCHE, nuestra fiesta latina de Año Nuevo en el Seaport de Boston.\n\nPonte ese vestido que llevas semanas guardando, dile al grupo que ya hay plan y ven a despedir el año con nosotras. Abrimos a las 10 PM con la pista lista para esas bachatas que se bailan pegadito y esos coros que tus amigas se saben de principio a fin.\n\nA las doce queremos a todo el mundo con su gente cerca y la copa en alto. Contamos juntos los últimos segundos del 2026, brindamos con champán y nos damos ese primer abrazo del año. Después del brindis, nos quedan dos horas más para bailar.\n\nLA CITA\n\nJueves 31 de diciembre de 2026 · 10 PM a 2 AM del viernes 1 de enero de 2027\\\nGrace by Nia · 60 Seaport Blvd, tercer piso, Boston, MA 02210\\\n21+ · Evento exclusivamente con ticket\n\nELIGE TU ENTRADA\n\nEarly Bird · $30 por persona. Hay 100 entradas a este precio. Cada entrada admite a una persona. La tarifa termina al agotarse las 100.\n\nTú + 1 · Dos entradas por $50. Hay 50 paquetes para dos personas. Selecciona exactamente 2 entradas a $25 cada una en la misma compra. Cada persona necesita su propio ticket. Esta tarifa no se vende por separado.\n\nFinal Call · $45 por persona. Hay 100 entradas en es",
+    "url": "https://posh.vip/e/media-noche-new-years-eve-con-bachata-brunch-club",
+    "styles": [
+      "bachata"
+    ],
+    "cost": "From $25",
+    "recurring": false,
+    "slug": "media-noche-new-years-eve-con-bachata-brunch-club-posh-med",
+    "organizer": "Posh (posh.vip) search"
+  },
+  {
     "id": "8hukqgokfnlfuhhgi9ofdmago4@google.com",
     "name": "The 10th Annual Salsa & Bachata New Year's Eve Gala",
     "startDate": "2027-01-01T02:00:00+00:00",
@@ -798,14 +330,240 @@
     "organizer": "Sensualeros Boston Events"
   },
   {
+    "id": "k6csdvggq9hs4rftunj1gamskg@google.com",
+    "name": "FIRST DANCE: The 2027 Experience",
+    "startDate": "2027-01-02T01:30:00+00:00",
+    "endDate": "2027-01-02T07:00:00+00:00",
+    "dayOfWeek": "Friday",
+    "location": "320 W Center St, Ste 112, West Bridgewater, MA 02379",
+    "lat": 42.0167346,
+    "lng": -71.0226777,
+    "description": "",
+    "url": "https://www.eventbrite.com/e/first-dance-the-2027-experience-tickets-2005642620067",
+    "styles": [
+      "bachata",
+      "kizomba",
+      "salsa",
+      "merengue"
+    ],
+    "cost": null,
+    "recurring": false,
+    "urls": [],
+    "slug": "first-dance-the-2027-experience-k6csdvgg",
+    "organizer": "Sensualeros Boston Events"
+  },
+  {
+    "id": "jl-underground",
+    "name": "Buena Vibra Dance Social (formerly J&L Underground)",
+    "startDate": "2027-01-02T19:00:00-05:00",
+    "endDate": "2027-01-02T23:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "Buena Vibra Dance Studio (formerly J&L), 75 Pleasant St, Suite 125, Malden, MA 02148",
+    "lat": 42.4271,
+    "lng": -71.0662,
+    "description": "Monthly social at Buena Vibra Dance Studio (the studio formerly known as J&L Dance Studio; the social was the J&L Underground Social), 75 Pleasant Street, Suite 125, 1st Floor, Malden.\n\n7:00pm-11:00pm. Music format about 70% bachata, 30% salsa. $15 cash only at the door.\n\nAmple street parking free after 7pm; CBD and Jackson Street garages $1.25/hour. 5 minute walk from Malden Center (Orange Line). All levels welcome.",
+    "url": "https://buenavibradance.com/socials",
+    "styles": [
+      "bachata",
+      "salsa",
+      "kizomba",
+      "merengue"
+    ],
+    "cost": "$15 cash",
+    "recurring": true,
+    "recurrences": [
+      "2027-01-02T19:00:00-05:00",
+      "2027-02-06T19:00:00-05:00"
+    ],
+    "schedule": [
+      {
+        "dayOfWeek": "Saturday",
+        "time": "7:00 PM – 11:00 PM",
+        "note": "1st Saturday of each month"
+      }
+    ],
+    "slug": "buena-vibra-dance-social-formerly-j-l-underground-jl-under",
+    "recurrenceLabel": "First Saturday of each month"
+  },
+  {
+    "id": "mambo-city",
+    "name": "Mambo City Salsa Social",
+    "startDate": "2027-01-03T19:00:00-05:00",
+    "endDate": "2027-01-03T23:00:00-05:00",
+    "dayOfWeek": "Sunday",
+    "location": "Filarmonica Santo Antonio, 575 Cambridge St, Cambridge, MA 02141",
+    "lat": 42.372,
+    "lng": -71.0858,
+    "description": "The hottest Salsa/Mambo in the heart of Cambridge! Plenty of room for dancing, socializing, and MAMBO!\n\nResident DJ: DJ Rob Suave\n\n7:00pm – 11:00pm Social Dancing\n\n1st Sunday of each month.",
+    "url": "https://www.facebook.com/rob.suave.96",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$15",
+    "recurring": true,
+    "recurrences": [
+      "2027-01-03T19:00:00-05:00",
+      "2027-02-07T19:00:00-05:00"
+    ],
+    "schedule": [
+      {
+        "dayOfWeek": "Sunday",
+        "time": "7:00 PM – 11:00 PM",
+        "note": "1st Sunday of each month"
+      }
+    ],
+    "slug": "mambo-city-salsa-social-mambo-ci",
+    "recurrenceLabel": "First Sunday of each month"
+  },
+  {
+    "id": "nb828ljb6mmj7d2rj9tnso2ou0@google.com",
+    "name": "Fuego y Candela Social",
+    "startDate": "2027-01-10T01:30:00+00:00",
+    "endDate": "2027-01-10T06:30:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "41 Hampshire St, Cambridge, MA 02139-1547, United States",
+    "lat": 42.3728,
+    "lng": -71.0994077,
+    "description": "Price: $20 Class+Social | $15 Social Only | $5 Student Discount",
+    "url": "https://www.facebook.com/FuegoyCandelaSalsa",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$20",
+    "recurring": false,
+    "slug": "fuego-y-candela-social-nb828ljb",
+    "organizer": "Sensualeros Boston Events"
+  },
+  {
+    "id": "2ar83v9imef7dkgkonbfvc5t4q@google.com",
+    "name": "Senior Zouk Social",
+    "startDate": "2027-01-12T20:00:00-05:00",
+    "endDate": "2027-01-12T23:00:00-05:00",
+    "dayOfWeek": "Tuesday",
+    "location": "Multicultural Arts Center, 41 Second St, Cambridge, MA 02141, USA",
+    "lat": 42.3699327,
+    "lng": -71.0796219,
+    "description": "<div dir=\"auto\">Hang out, dance, and let’s enjoy movement and being alive at our Tuesday Senior Zouk Social 🌼 <br><div dir=\"auto\">By and for people who want to dance Zouk and get home in time for a decent night’s sleep. 😌 <br><div dir=\"auto\">We start early. End early. No matter your age, we invite you to embrace your inner senior. 👴👵<br><div dir=\"auto\">—<div dir=\"auto\">📍 Where &amp; When<div dir=\"auto\">- 8-11 pm<div dir=\"auto\">- Multicultural Arts Center <div dir=\"auto\">- Street parking available along Second St and Cambridge St. <div dir=\"auto\">- 2 min walk from Lechmere Station, 16 min walk from the Kendall T stop. <br><div dir=\"auto\">👯 Who It’s For<div dir=\"auto\">- Brazilian Zouk and Lambada dancers<div dir=\"auto\">- Open to all levels and ages, from beginners to advanced dancers.<br><div dir=\"auto\">🎶 Music <div dir=\"auto\">Prerecorded mixsets by:<div dir=\"auto\">✨ TBA<br><div dir=\"auto\">💸 Cost<div dir=\"auto\">$15, Venmo @philip-blatner<div dir=\"auto\">Sliding scale available if needed, please talk to us!<br><div dir=\"auto\">✅ Tip the DJs<div dir=\"auto\">- If you’re feeling generous you’re welcome to tip the DJs. 100% of extra proceeds beyond the entrance fee will be paid to them.<br><div dir=\"auto\">To stay in the loop for future events - follow the Zouk BOS Facebook and Instagram pages!<br><div dir=\"auto\">Have any feedback? We’d love to hear it!<div dir=\"auto\"><a href=\"https://forms.gle/kvUf8nb8iqrYuUKaA?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExMU9ScVVhN1dnY1Bvd09kRXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR77LFmpGH83XnqtfZqNU-mkuxGadZ1H28PCZ4g249u7ufulK39VLkOVXbfbMw_aem_6IVToRq1FzLJxxpfAO7cjQ\" target=\"_blank\">https://forms.gle/kvUf8nb8iqrYuUKaA</a><br><br>Source: <a href=\"https://www.facebook.com/profile.php?id=100090589803309\">Facebook</a>",
+    "url": "https://forms.gle/kvUf8nb8iqrYuUKaA",
+    "styles": [
+      "zouk"
+    ],
+    "cost": "$15",
+    "recurring": true,
+    "recurrences": [
+      "2027-01-12T20:00:00-05:00",
+      "2027-02-09T20:00:00-05:00",
+      "2027-03-09T20:00:00-05:00"
+    ],
+    "slug": "senior-zouk-social-2ar83v9i",
+    "recurrenceLabel": "Second Tuesday of each month",
+    "organizer": "Greater Boston Dance Socials (Beatrice)"
+  },
+  {
+    "id": "eb-2007025225477",
+    "name": "January Latin Dance Night at Lou's | Lessons & Social Dancing",
+    "startDate": "2027-01-13T19:00:00-05:00",
+    "endDate": "2027-01-13T23:00:00-05:00",
+    "dayOfWeek": "Wednesday",
+    "location": "Lou's, 13 Brattle Street, Cambridge, MA 02138, Cambridge, MA",
+    "lat": 42.3736,
+    "lng": -71.1212,
+    "description": "Featuring Live Music, Lessons, DJ & more!\n\nOrganizer: Lou's Harvard Square",
+    "url": "https://www.eventbrite.com/e/january-latin-dance-night-at-lous-lessons-social-dancing-tickets-2007025225477",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": "$17.85",
+    "recurring": true,
+    "urls": [
+      "https://www.wearelous.com/lous-live/latin-night-january"
+    ],
+    "recurrences": [
+      "2027-01-13T19:00:00-05:00",
+      "2027-01-20T19:00:00.399000-05:00"
+    ],
+    "slug": "january-latin-dance-night-at-lou-s-lessons-social-dancing-eb-20070",
+    "recurrenceLabel": "Every Wednesday",
+    "organizer": "Eventbrite Boston Latin Dance"
+  },
+  {
+    "id": "eb-2003987147504",
+    "name": "Saborcito @ El Barco - Salsa/Bachata Night",
+    "startDate": "2027-01-14T20:00:00-05:00",
+    "endDate": "2027-01-14T23:00:00-05:00",
+    "dayOfWeek": "Thursday",
+    "location": "El Barco | Tacos x Tequilas, 50 Dalton Street, Boston, MA 02115, Boston, MA",
+    "lat": 42.3474,
+    "lng": -71.0812,
+    "description": "Get ready to spice up your dance moves with Salsa y Control at our Sabor Latino Pop Up Salsa Night! BeginnerLesson & SocialDancing included\n\nOrganizer: Sabor Latino Boston",
+    "url": "https://www.eventbrite.com/e/saborcito-el-barco-salsabachata-night-tickets-2003987147504",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": "$12.51",
+    "recurring": false,
+    "slug": "saborcito-el-barco-salsa-bachata-night-eb-20039",
+    "organizer": "Eventbrite Boston Latin Dance"
+  },
+  {
+    "id": "157DCC91-BAA1-4F73-B9B9-DD7FA9ACDCD8",
+    "name": "Salsa at The Loov",
+    "startDate": "2027-01-16T00:00:00+00:00",
+    "endDate": "2027-01-16T04:00:00+00:00",
+    "dayOfWeek": "Friday",
+    "location": "The Loov, 72 Joy St, Somerville, MA  02143, United States",
+    "lat": 42.3786056,
+    "lng": -71.0865864,
+    "description": "Los Mambiseros are bringing salsa night back to @loov_the @lifedrawingboston! There will be a lesson, a bar, and a full band. \n\nSource: https://www.theloov.studio/events/salsa-at-the-loov-pt8e7",
+    "url": "https://www.theloov.studio/events/salsa-at-the-loov-pt8e7",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$15",
+    "recurring": false,
+    "slug": "salsa-at-the-loov-157dcc91",
+    "organizer": "Greater Boston Dance Socials (Beatrice)"
+  },
+  {
+    "id": "C59D1989-7F95-4EE8-AD81-EA4DA41A8AD5",
+    "name": "Sazón Saturday",
+    "startDate": "2027-01-16T18:00:00-05:00",
+    "endDate": "2027-01-16T22:00:00-05:00",
+    "location": "Lili Latin Dance, 423 W Broadway, Ste 202, South Boston, MA 02127",
+    "lat": 42.336527,
+    "lng": -71.047731,
+    "description": "Lili Latin Dance's monthly Sazón Saturday social, with Salsa, Bachata, Merengue, a pre-social workshop, and occasional performances. Event programming may vary by month; check Lili's official Workshops/Events page for the latest details.",
+    "url": "https://www.lili.dance/workshops",
+    "styles": [
+      "salsa",
+      "bachata",
+      "merengue"
+    ],
+    "cost": "$10",
+    "recurring": true,
+    "dayOfWeek": "Saturday",
+    "recurrences": [
+      "2027-01-16T18:00:00-05:00",
+      "2027-02-20T18:00:00-05:00"
+    ],
+    "urls": [
+      "https://www.instagram.com/p/DZF_C5HpIe3/"
+    ],
+    "slug": "sazon-saturday-c59d1989",
+    "recurrenceLabel": "Third Saturday of each month",
+    "organizer": "Greater Boston Dance Socials (Beatrice)"
+  },
+  {
     "id": "372347E7-C86B-4346-807D-E8103E80926E",
     "name": "La Casa de la Bachata | Boston's Biggest Dominican Party at Macumba Latina",
     "startDate": "2027-01-17T02:00:00+00:00",
     "endDate": "2027-01-17T07:00:00+00:00",
     "dayOfWeek": "Saturday",
-    "location": "Macumba Latina, 477 River Street, Boston, MA 02126, US",
-    "lat": 42.2681443,
-    "lng": -71.0930832,
+    "location": "Cocomango Speakeasy, 50 Cambridgepark Drive, Cambridge, MA 02140, Cambridge, MA",
+    "lat": 42.3940903,
+    "lng": -71.143837,
     "description": "Organized by: La Casa de la Bachata — https://www.eventbrite.com/o/121115158722\n\nBachata Night at Macumba Latina • Dance, Drink & Sing • Serving Boston & New England • Típico • Salsa • Dembow\n\nBOSTON, OUR LAST EVENT SOLD OUT! �\n\nLa Casa de la Bachata™ is back in Boston on Saturday, January 16, taking over Macumba Latina for another night of Dominican bachata!\n\nAfter selling out our last Boston event, we’re bringing the experience to a bigger location.\n\nWhether you’re a seasoned bachata dancer or just love Dominican music and nightlife, this is where you want to be.\n\nWHAT TO EXPECT\n\n� DJ Spinnaz & DJ Bubu\n\n� Music: Bachata all night, mixed with típico, salsa, and dembow.\n\n� Bachata Class with Joselito: Start the night learning authentic Dominican bachata before the party begins.\n\n� Dancing: A dance floor made for bachateros, with room to dance, connect, and enjoy the music.\n\n� Cocktails & Latin nightlife atmosphere\n\n� VIP reservations available\n\nEVENT DETAILS\n\n�Macumba Latina | Boston, MA\n\n� Date: Saturday, January 16, 2027\n\n� Bachata Class with Joselito: 9 PM–10 PM\n\n� Party: 10 PM–2 AM\n\nTICKETS\n\nOur last Boston event SOLD OUT! We recommend purchasing tickets in advance to secure your spot.\n\nCome solo, bring your dance partner, or make it a night out with your friends. Beginners and experienced dancers are welcome.\n\nFor questions and VIP reservations, message us on Instagram @lacasadelabachata.",
     "url": "https://www.eventbrite.com/e/bostons-biggest-dominican-party-at-macumba-latina-la-casa-de-la-bachata-tickets-2004325565722",
     "styles": [
@@ -822,24 +580,94 @@
     "organizer": "Greater Boston Dance Socials (Beatrice)"
   },
   {
-    "id": "eb-2004872776444",
-    "name": "Valentines konpa & bachata day party",
-    "startDate": "2027-02-14T15:00:00-05:00",
-    "endDate": "2027-02-14T21:00:00-05:00",
+    "id": "_6crjic1k6co68e1o71h30opp6dhj4d36ccsj4p1i6krm2php74oj8eb175hm2c9m81i62rj3ckmm6obccln68obi_R20260616T220000@google.com",
+    "name": "SUSHI CON SALSA",
+    "startDate": "2027-01-19T18:00:00-05:00",
+    "endDate": "2027-01-19T21:00:00-05:00",
+    "dayOfWeek": "Tuesday",
+    "location": "11 William E Mullins Way, Boston, MA 02118",
+    "lat": 42.345422,
+    "lng": -71.064269,
+    "description": "Salsa lesson + social at Shore Leave. Sep 15 is the summer series finale.\n\nLesson with Luis Talavera and Claudia Leitzman, then a free social with DJ Lola Vera. Class ticket includes a drink; social hour is free.\n\n11 William E. Mullins Way, Boston.\n",
+    "url": "https://ma.to/venue/shoreleavebos",
+    "styles": [
+      "bachata",
+      "salsa"
+    ],
+    "cost": "Free",
+    "recurring": true,
+    "recurrences": [
+      "2027-01-19T18:00:00-05:00",
+      "2027-02-16T18:00:00-05:00"
+    ],
+    "recurrenceLabel": "Third Tuesday — series finale Sep 15",
+    "urls": [
+      "https://www.eventbrite.com/e/sushi-con-salsa-dance-sessions-vol1-tickets-1988719477492"
+    ],
+    "slug": "sushi-con-salsa-_6crjic1",
+    "organizer": "Greater Boston Dance Socials (Beatrice)"
+  },
+  {
+    "id": "dancefam-2785",
+    "name": "El Patio del Tipico feat. Hosni Arias y La Banda Estelar",
+    "startDate": "2027-01-24T17:00:00-05:00",
+    "endDate": "2027-01-24T22:00:00-05:00",
     "dayOfWeek": "Sunday",
-    "location": "Cocomango Speakeasy, 50 Cambridgepark Drive, Cambridge, MA 02140, Cambridge, MA",
+    "location": "PKL Boston, 64 C Street, Boston, MA 02127",
+    "lat": 42.33709,
+    "lng": -71.055824,
+    "description": "Hosted by BachaTipico Hangout. EL PATIO DEL TÍPICO 🪗\n Picture yourself in a pickleball court transformed into a dance floor, enjoying a cocktail or a cold brew, fresh BBQ sizzling on-site, and the sounds of LIVE MUSIC setting the perfect vibe! \n 🍻Full bar, wine, seltzers and beers on tap. \n 🔥 Delicious BBQ on-site\n 🎶 Live Merengue Tipico by Hosni Arias y La Banda Estelar\n 💃🏽🕺🏽 Open dance floor all evening\n Whether you’re coming to dance, enjoy the music, grab some BBQ, there’s a little something for everyone!\n GROUP TICKET/TABLE AVAILABILITY \n TABLES ARE LIMITED AND ONLY AVAILABLE AS PART OF A GROUP TICKET. GROUP TICKETS INCLUDE ADMISSION FOR 4 INDIVIDUALS AND A STANDING HIGH TOP TABLE. GROUP TICKET VALUE DOES NOT GO TOWARDS YOUR CONSUMPTION, IT ONLY COVERS ADMISSION FOR 4 AND 1 RESERVED STANDING HIGH TOP TABLE. \n **BY PURCHASING A GROUP TICKET YOU’RE AGREEING TO CONSUME A MINIMUM OF $150 AS A GROUP. THERE WILL BE TABLE SERVICE FOR THIS EVENT.**\n FOOD FROM \"PIG BEACH BBQ\" WILL BE AVAILABLE ON SITE UNTIL 8PM. \n REACH OUT ON INSTAGRAM OR TIKTOK WITH ANY QUESTIONS @BACHATIPICO_HANGOUT",
+    "url": "https://dancefam.org/event/2785",
+    "styles": [
+      "merengue",
+      "bachata"
+    ],
+    "cost": "$35",
+    "recurring": false,
+    "slug": "el-patio-del-tipico-feat-hosni-arias-y-la-banda-estelar-dancefam",
+    "organizer": "DanceFam (dancefam.org)"
+  },
+  {
+    "id": "cmc7gom4uhjldm0k2iac0ns260@google.com",
+    "name": "Valentine’s Day Kompa & Bachata Party",
+    "startDate": "2027-02-14T20:00:00+00:00",
+    "endDate": "2027-02-15T02:00:00+00:00",
+    "dayOfWeek": "Sunday",
+    "location": "Cocomango Speakeasy, Cambridge, MA",
     "lat": 42.3940903,
     "lng": -71.143837,
     "description": "Boston, dress to impress! ❤️ Celebrate Valentine’s Day with Konpa, Bachata & Kizomba. Bring your favorite people. Get tickets now! ️\n\nOrganizer: Explore Enjoy Life",
-    "url": "https://www.eventbrite.com/e/valentines-konpa-bachata-day-party-tickets-2004872776444",
+    "url": "https://www.eventbrite.com/e/bostons-valentines-konpa-bachata-day-party-at-cocomango-speakeasy-tickets-2004872776444",
     "styles": [
-      "bachata",
-      "kizomba",
-      "other"
+      "bachata"
     ],
     "cost": "$17.85",
     "recurring": false,
-    "slug": "valentines-konpa-bachata-day-party-eb-20048",
+    "urls": [
+      "https://posh.vip/e/valentines-konpa-bachata-ball"
+    ],
+    "slug": "valentines-day-kompa-bachata-party-cmc7gom4",
+    "organizer": "Sensualeros Boston Events"
+  },
+  {
+    "id": "eb-2006034088961",
+    "name": "Session 3: Salsa Weekender and Big Band Swing Soiree",
+    "startDate": "2027-02-19T18:00:00-05:00",
+    "endDate": "2027-02-19T22:00:00-05:00",
+    "dayOfWeek": "Friday",
+    "location": "The Fairmont Copley Plaza, Boston, 138 Saint James Avenue, Boston, MA 02116, Boston, MA",
+    "lat": 42.3490607,
+    "lng": -71.076181,
+    "description": "Swing Soirée & Salsa Weekender: Live big-band swing plus Salsa & Bachata workshops, socials, and shows\n\nOrganizer: Mark Nocera",
+    "url": "https://www.eventbrite.com/e/session-3-salsa-weekender-and-big-band-swing-soiree-tickets-2006034088961",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": "$50",
+    "recurring": false,
+    "special": true,
+    "slug": "session-3-salsa-weekender-and-big-band-swing-soiree-eb-20060",
     "organizer": "Eventbrite Boston Latin Dance"
   },
   {
@@ -5901,6 +5729,480 @@
     "slug": "egleston-park-summer-social-4qc656ku",
     "recurrenceLabel": "Every Sunday",
     "organizer": "Greater Boston Dance Socials (Beatrice)",
+    "archived": true
+  },
+  {
+    "id": "CF5D1446-DDDF-4E34-8839-0AEF6F4EBB53",
+    "name": "Salsa y Control Nov 22nd Vinyl Jam Social",
+    "startDate": "2026-11-22T23:30:00+00:00",
+    "endDate": "2026-11-23T03:00:00+00:00",
+    "dayOfWeek": "Sunday",
+    "location": "Salsa y Control Dance Studio",
+    "lat": 42.3527,
+    "lng": -71.1318,
+    "description": "Celebrating Salsa Dance & Salsa Music Culture in Boston! \n🔹\nWe cater to the vintage sound of vinyl and tunes that will make you dance and be creative on the dance floor. An all Salsa Social with rhythms that make our Salsa music so unique: Mambo, Cha Cha Cha, Pachanga, Guaguanco and more. From…",
+    "url": "https://facebook.com/events/s/salsa-y-control-nov-22nd-vinyl/2046963219351697/",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$15",
+    "recurring": false,
+    "slug": "salsa-y-control-nov-22nd-vinyl-jam-social-cf5d1446",
+    "organizer": "Greater Boston Dance Socials (Beatrice)",
+    "archived": true
+  },
+  {
+    "id": "2C78BA97-F66C-4E3E-B4AB-1C326CDA2E0B",
+    "name": "Bachata de Cabaret & Salsa Sin Limites",
+    "startDate": "2026-11-23T01:00:00+00:00",
+    "endDate": "2026-11-23T06:00:00+00:00",
+    "dayOfWeek": "Sunday",
+    "location": "Dublin House, 7 Stoughton St, Dorchester, MA 02125, United States",
+    "lat": 42.3167225,
+    "lng": -71.064809,
+    "description": "¡Una noche presencial para bailar bachata de cabaret y salsa sin límites, con ritmo, sabor y mucha diversión!\n¡Prepárate para Bachata de Cabaret & Salsa Sin Limites! Vive una experiencia presencial llena de ritmo y sabor. ¡Ven a disfrutar de la música y el baile!\n\nSource…",
+    "url": "https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
+    "styles": [
+      "bachata",
+      "salsa"
+    ],
+    "cost": null,
+    "recurring": false,
+    "slug": "bachata-de-cabaret-salsa-sin-limites-2c78ba97",
+    "organizer": "Greater Boston Dance Socials (Beatrice)",
+    "archived": true
+  },
+  {
+    "id": "a37202a6a3b3ec4c12d49d8e184bab76048a3b2e@dance-calendar",
+    "name": "Arts at the Armory Spotlight Series Presents Tito Puente Jr.",
+    "startDate": "2026-12-12T00:00:00+00:00",
+    "endDate": "2026-12-12T03:00:00+00:00",
+    "dayOfWeek": "Friday",
+    "location": "191 Highland Avenue, Somerville, MA 02143, Somerville, MA",
+    "lat": 42.3896614,
+    "lng": -71.1059977,
+    "description": "Jump into Latin rhythms and be swept away by Tito Puente Jr. and his band!\n\nSource: https://www.eventbrite.com/e/arts-at-the-armory-spotlight-series-presents-tito-puente-jr-tickets-1984583543803",
+    "url": "https://www.eventbrite.com/e/arts-at-the-armory-spotlight-series-presents-tito-puente-jr-tickets-1984583543803",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$45.28",
+    "recurring": false,
+    "special": true,
+    "slug": "arts-at-the-armory-spotlight-series-presents-tito-puente-jr-a37202a6",
+    "organizer": "Greater Boston Dance Socials (Beatrice)",
+    "archived": true
+  },
+  {
+    "id": "sensualeros-boston-series-2c3260e1b0fb",
+    "name": "Fuego y Candela Social",
+    "startDate": "2026-11-15T01:30:00+00:00",
+    "endDate": "2026-11-15T06:30:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "41 Hampshire St, Cambridge, MA 02139-1547, United States",
+    "lat": 42.3728,
+    "lng": -71.0994077,
+    "description": "Price: $20 Class+Social | $15 Social Only | $5 Student Discount",
+    "url": "https://www.facebook.com/FuegoyCandelaSalsa/events",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$20",
+    "recurring": true,
+    "recurrences": [
+      "2026-11-15T01:30:00+00:00",
+      "2026-12-20T01:30:00+00:00"
+    ],
+    "slug": "fuego-y-candela-social-sensuale",
+    "organizer": "Sensualeros Boston Events",
+    "archived": true
+  },
+  {
+    "id": "pr-festival-ma-festival-navideno-three-kings-celebration-1",
+    "name": "Festival Navideño & three kings celebration",
+    "startDate": "2026-12-12T19:00:00-05:00",
+    "endDate": "2026-12-12T23:30:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "Florian Hall, 55 Hallet St, Boston, MA 02124, USA",
+    "lat": 42.282422,
+    "lng": -71.047645,
+    "description": "A joyful celebration of Puerto Rican holiday traditions. Enjoy musica tipica, delicious food, dancing, and the special arrival of Los Tres Reyes. Presented by the Puerto Rican Festival of Massachusetts at Florian Hall.",
+    "url": "https://www.puertoricanfestivalofma.org/events-1/festival-navideno-three-kings-celebration-1",
+    "styles": [
+      "other"
+    ],
+    "cost": null,
+    "recurring": false,
+    "special": true,
+    "urls": [
+      "https://www.eventbrite.com/e/festival-navideno-y-tres-reyes-tickets-1998537457334"
+    ],
+    "slug": "festival-navideno-three-kings-celebration-pr-festi",
+    "organizer": "Puerto Rican Festival of Massachusetts",
+    "archived": true
+  },
+  {
+    "id": "fiesta-20261128-sol-de-mexico-milford",
+    "name": "Salsa & Bachata Social w/ Fiesta Dance Co",
+    "startDate": "2026-11-28T00:00:00-05:00",
+    "endDate": "2026-11-28T00:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "Sol de Mexico, 350 E Main St, Milford, MA 01757",
+    "lat": 42.1530123,
+    "lng": -71.4913262,
+    "description": "Salsa & Bachata social hosted by Fiesta Dance Company at Sol de Mexico.\n\nOrganized by Fiesta Dance Company\nWebsite: https://fiestadancecompany.com/upcoming-socials\nInstagram: https://www.instagram.com/fiestadancecompany/",
+    "url": "https://fiestadancecompany.com/upcoming-socials",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": null,
+    "recurring": false,
+    "slug": "salsa-bachata-social-w-fiesta-dance-co-87d59f7a",
+    "organizer": "Fiesta Dance Company",
+    "archived": true
+  },
+  {
+    "id": "eb-2003488878167",
+    "name": "GIRLS LOVE BACHATA",
+    "startDate": "2026-11-25T20:00:00-05:00",
+    "endDate": "2026-11-26T01:00:00-05:00",
+    "dayOfWeek": "Wednesday",
+    "location": "Cafeto, 1018 Gorham Street, Lowell, MA 01852, Lowell, MA",
+    "lat": 42.627609,
+    "lng": -71.3077261,
+    "description": "RESTORE THE FEELINGS is bringing something different this Winter.\n\nBachata. R&B. Chemistry. Good energy.\n\nAn intimate experience.\n\nOrganizer: SippAndListen",
+    "url": "https://www.eventbrite.com/e/girls-love-bachata-tickets-2003488878167",
+    "styles": [
+      "bachata"
+    ],
+    "cost": "$23.18",
+    "recurring": false,
+    "slug": "girls-love-bachata-eb-20034",
+    "organizer": "Eventbrite Boston Latin Dance",
+    "archived": true
+  },
+  {
+    "id": "ihoma87cihrvu5vpoke7d1kmt8@google.com",
+    "name": "Bachata Salsa Fest",
+    "startDate": "2026-12-13T19:00:00+00:00",
+    "endDate": "2026-12-14T01:00:00+00:00",
+    "dayOfWeek": "Sunday",
+    "location": "Joey’s Bar and Grill, 1936 Revere Beach Parkway, Everett, MA 02149",
+    "lat": 42.4025114,
+    "lng": -71.0516674,
+    "description": "Price: $20 tickets / Tickets from $22.99 on Posh",
+    "url": "https://posh.vip/e/bacharengue-salsa-party-2026-12-14-1-0",
+    "styles": [
+      "bachata",
+      "salsa"
+    ],
+    "cost": "$20",
+    "recurring": false,
+    "slug": "bachata-salsa-fest-ihoma87c",
+    "organizer": "Sensualeros Boston Events",
+    "archived": true
+  },
+  {
+    "id": "dancefam-2764",
+    "name": "Bachatazo Navideño",
+    "startDate": "2026-12-12T21:00:00-05:00",
+    "endDate": "2026-12-13T01:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "Trio's Mexican Grill, 70 Market Street, Lynn, MA 01901",
+    "lat": 42.46338,
+    "lng": -70.949265,
+    "description": "Hosted by BachaTipico Hangout. Can’t make it to the DR for the holidays this year? 🇩🇴🥺\n No worries, we’re bringing the DR holiday vibes to you!\n BACHATAZO NAVIDEÑO!🎄\n An immersive Dominican Christmas experience filled with our traditions, music, dancing, and that one-of-a-kind holiday atmosphere…",
+    "url": "https://dancefam.org/event/2764",
+    "styles": [
+      "bachata",
+      "merengue"
+    ],
+    "cost": "$27.31",
+    "recurring": false,
+    "special": true,
+    "slug": "bachatazo-navideno-dancefam",
+    "organizer": "DanceFam (dancefam.org)",
+    "archived": true
+  },
+  {
+    "id": "p34gjp7nq434hggn74v0bpep54@google.com",
+    "name": "6th Annual Salsa & Bachata Thanksgiving Eve Party",
+    "startDate": "2026-11-26T02:00:00+00:00",
+    "endDate": "2026-11-26T05:00:00+00:00",
+    "dayOfWeek": "Wednesday",
+    "location": "Dante Alighieri Society of Massachusetts, 41 Hampshire St, Cambridge, MA",
+    "lat": 42.3679,
+    "lng": -71.0885,
+    "description": "Price: $20",
+    "url": "https://www.eventbrite.com/e/6th-annual-salsa-bachata-thanksgiving-eve-party-tickets-2004471430006",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": "$20",
+    "recurring": false,
+    "special": true,
+    "urls": [
+      "https://facebook.com/events/s/6th-annual-salsa-bachata-thank/4708621392713637/",
+      "https://posh.vip/e/6th-annual-salsa-bachata-thanksgiving-eve-party"
+    ],
+    "slug": "6th-annual-salsa-bachata-thanksgiving-eve-party-p34gjp7n",
+    "organizer": "Sensualeros Boston Events",
+    "archived": true
+  },
+  {
+    "id": "fiesta-6444ba7d8e34",
+    "name": "Salsa & Bachata Social w/ Fiesta Dance Co",
+    "startDate": "2026-12-12T00:00:00-05:00",
+    "endDate": "2026-12-12T00:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "350 E Main St, Milford, MA 01757",
+    "lat": 42.1530123,
+    "lng": -71.4913262,
+    "description": "Salsa & Bachata social hosted by Fiesta Dance Company at Fiesta Dance Holiday Social.\n\nOrganized by Fiesta Dance Company\nWebsite: https://fiestadancecompany.com/upcoming-socials\nInstagram: https://www.instagram.com/fiestadancecompany/",
+    "url": "https://fiestadancecompany.com/upcoming-socials",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": null,
+    "recurring": false,
+    "slug": "salsa-bachata-social-w-fiesta-dance-co-4e7289af",
+    "organizer": "Fiesta Dance Company",
+    "archived": true
+  },
+  {
+    "id": "36660D31-3457-4CE8-91B2-0770DFC04D48",
+    "name": "Lili Latin Dance Presents: Sazon Saturday Special Food Drive",
+    "startDate": "2026-12-05T23:00:00+00:00",
+    "endDate": "2026-12-06T02:00:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "423 West Broadway, Boston, MA, United States, Massachusetts 02127",
+    "lat": 42.336602,
+    "lng": -71.0477603,
+    "description": "Lili Latin Dance is hosting our last social of the year with a special touch! We want to give back to a community in need and we are collecting donations for the BOSTON FOOD BANK. Please bring two non perishable canned goods/food items to drop in the bin at the door. We will post a list of what…",
+    "url": "https://facebook.com/events/s/lili-latin-dance-presents-sazo/1143087098264251/",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "Free",
+    "recurring": false,
+    "special": true,
+    "slug": "lili-latin-dance-presents-sazon-saturday-special-food-drive-36660d31",
+    "organizer": "Greater Boston Dance Socials (Beatrice)",
+    "archived": true
+  },
+  {
+    "id": "C77130B0-73C6-4597-9875-A786F4EA78D4",
+    "name": "Saborcito @ El Barco - Salsa/Bachata Night",
+    "startDate": "2026-12-11T01:00:00+00:00",
+    "endDate": "2026-12-11T04:00:00+00:00",
+    "dayOfWeek": "Thursday",
+    "location": "50 Dalton Street, Boston, MA 02115, Boston, MA",
+    "lat": 42.3472132,
+    "lng": -71.0854097,
+    "description": "Get ready to spice up your dance moves with Salsa y Control at our Sabor Latino Pop Up Salsa Night! BeginnerLesson & SocialDancing included\n\nSource: https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
+    "url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": "$12.51",
+    "recurring": false,
+    "no_link_searched_at": "2026-11-23T22:01:45.154482+00:00",
+    "slug": "saborcito-el-barco-salsa-bachata-night-c77130b0",
+    "organizer": "Greater Boston Dance Socials (Beatrice)",
+    "archived": true
+  },
+  {
+    "id": "5005EE9D-EAE9-481B-83D5-981ABDDE6EA0",
+    "name": "Timba Messengers at the Beehive",
+    "startDate": "2026-11-29T03:00:00+00:00",
+    "endDate": "2026-11-29T05:00:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "The Beehive, 541 Tremont St, Boston, MA  02116, United States",
+    "lat": 42.344365,
+    "lng": -71.0714431,
+    "description": "A Timba speakeasy night!\n\nSource: https://www.instagram.com/reel/DfnVlwdMWD6",
+    "url": "https://www.instagram.com/reel/DfnVlwdMWD6",
+    "styles": [
+      "salsa"
+    ],
+    "cost": null,
+    "recurring": false,
+    "slug": "timba-messengers-at-the-beehive-5005ee9d",
+    "organizer": "Greater Boston Dance Socials (Beatrice)",
+    "archived": true
+  },
+  {
+    "id": "ukbq9vcdhv8jd3ejbh7pmivcus@google.com",
+    "name": "La Parranda Navideña Con Rumbaland",
+    "startDate": "2026-12-20T02:00:00+00:00",
+    "endDate": "2026-12-20T06:00:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "El Barco – Mexican Restaurant & Tequila Bar in Boston’s Back Bay, 50 Dalton Street, Boston, MA 02115",
+    "lat": 42.3474,
+    "lng": -71.0812,
+    "description": "Price: $12 early bird / $18 door / $14.64 displayed ticket price",
+    "url": "https://www.eventbrite.com/e/la-parranda-navidena-con-rumbaland-tickets-2005097774419",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$12",
+    "recurring": false,
+    "slug": "la-parranda-navidena-con-rumbaland-ukbq9vcd",
+    "organizer": "Sensualeros Boston Events",
+    "archived": true
+  },
+  {
+    "id": "eb-2005060338447",
+    "name": "Mega Gitazo - Salsa & Gaitas",
+    "startDate": "2026-12-10T19:00:00-05:00",
+    "endDate": "2026-12-10T23:30:00-05:00",
+    "dayOfWeek": "Thursday",
+    "location": "Peka Restaurant, 304 Washington Street, Boston, MA 02135, Boston, MA",
+    "lat": 42.3488896,
+    "lng": -71.1513843,
+    "description": "Disfruta en persona de salsa, gaitas y tradición venezolana con amigos y familia en una noche llena de energía.\n\nOrganizer: PeKa Restaurant",
+    "url": "https://www.eventbrite.com/e/mega-gitazo-salsa-gaitas-tickets-2005060338447",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$33.85",
+    "recurring": false,
+    "slug": "mega-gitazo-salsa-gaitas-eb-20050",
+    "organizer": "Eventbrite Boston Latin Dance",
+    "archived": true
+  },
+  {
+    "id": "eb-2005035089928",
+    "name": "December Latin Dance Night at Lou's | Lessons & Social Dancing",
+    "startDate": "2026-12-09T19:00:00-05:00",
+    "endDate": "2026-12-09T23:00:00-05:00",
+    "dayOfWeek": "Wednesday",
+    "location": "Lou's, 13 Brattle Street, Cambridge, MA 02138, Cambridge, MA",
+    "lat": 42.3736,
+    "lng": -71.1212,
+    "description": "Featuring Live Music, Lessons, DJ & more!\n\nOrganizer: Lou's Harvard Square",
+    "url": "https://www.eventbrite.com/e/december-latin-dance-night-at-lous-lessons-social-dancing-tickets-2005035089928",
+    "styles": [
+      "other"
+    ],
+    "cost": "$17.85",
+    "recurring": false,
+    "urls": [
+      "https://www.wearelous.com/lous-live/latin-night-december"
+    ],
+    "slug": "december-latin-dance-night-at-lou-s-lessons-social-dancing-eb-20050",
+    "organizer": "Eventbrite Boston Latin Dance",
+    "archived": true
+  },
+  {
+    "id": "a8nd6a10t8s8cbsv3dciidbel0@google.com",
+    "name": "Noise: Tribute to Colombian Salsa",
+    "startDate": "2026-12-13T02:00:00+00:00",
+    "endDate": "2026-12-13T07:00:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "PKL Boston, 64 C St, South Boston, MA 02127",
+    "lat": 42.3352,
+    "lng": -71.0464,
+    "description": "Price: Tickets from $39.49 / $50 December 4 through event day",
+    "url": "https://posh.vip/e/noise-tribute-to-colombian-salsa",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$39",
+    "recurring": false,
+    "special": true,
+    "slug": "noise-tribute-to-colombian-salsa-a8nd6a10",
+    "organizer": "Sensualeros Boston Events",
+    "archived": true
+  },
+  {
+    "id": "1an0tef5tp8kvqtpv6tdmjp4t0@google.com",
+    "name": "Together | A night of gratitude!",
+    "startDate": "2026-11-29T01:30:00+00:00",
+    "endDate": "2026-11-29T07:00:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "320 W Center St, Suite 113, West Bridgewater, MA 02379",
+    "lat": 42.0189045,
+    "lng": -71.0085414,
+    "description": "Price: $23.18",
+    "url": "https://www.eventbrite.com/e/together-a-night-of-gratitude-konpa-bachata-salsa-kizomba-and-more-tickets-2004981833637",
+    "styles": [
+      "bachata",
+      "salsa",
+      "kizomba",
+      "other"
+    ],
+    "cost": "$23",
+    "recurring": false,
+    "slug": "together-a-night-of-gratitude-1an0tef5",
+    "organizer": "Sensualeros Boston Events",
+    "archived": true
+  },
+  {
+    "id": "eb-2005331188567",
+    "name": "Latin Dance Party with DJ Willie D",
+    "startDate": "2026-11-27T21:00:00-05:00",
+    "endDate": "2026-11-27T21:00:00-05:00",
+    "dayOfWeek": "Friday",
+    "location": "BK's Bar & Grill, 264 Ocean Avenue, Revere, MA 02151, Revere, MA",
+    "lat": 42.4070783,
+    "lng": -70.9922425,
+    "description": "Every Friday! Latin Dance Party at BK's Bar & Grill, Revere Beach — DJ Willie D spinning salsa, bachata, merengue & more. No cover!\n\nOrganizer: DJ Willie D",
+    "url": "https://www.eventbrite.com/e/latin-dance-party-with-dj-willie-d-tickets-2005331188567",
+    "styles": [
+      "bachata",
+      "salsa",
+      "merengue"
+    ],
+    "cost": "Free",
+    "recurring": true,
+    "slug": "latin-dance-party-with-dj-willie-d-eb-20053",
+    "recurrenceLabel": "Every Friday",
+    "organizer": "Eventbrite Boston Latin Dance",
+    "archived": true
+  },
+  {
+    "id": "jtba0r4867cg4gpns31u6mk9as@google.com",
+    "name": "SABRRROSO Vol. 017",
+    "startDate": "2026-12-06T02:00:00+00:00",
+    "endDate": "2026-12-06T05:00:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "Chemist Cocktail Bar, Boston, MA",
+    "lat": 42.3780076,
+    "lng": -71.0656395,
+    "description": "Price: $17.85 - 23.18",
+    "url": "https://www.eventbrite.com/e/sabrrroso-vol-017-tickets-2005476075929",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$17",
+    "recurring": false,
+    "slug": "sabrrroso-vol-017-jtba0r48",
+    "organizer": "Sensualeros Boston Events",
+    "archived": true
+  },
+  {
+    "id": "eb-2006821681672",
+    "name": "GIRLS LOVE BACHATA 2",
+    "startDate": "2027-01-30T20:00:00-05:00",
+    "endDate": "2027-01-31T01:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "Eleven Kitchen & Bar, 226 Essex Street, Lawrence, MA 01843, Lawrence, MA",
+    "lat": 42.707653,
+    "lng": -71.15925,
+    "description": "RESTORE THE FEELINGS is bringing back the vibes to start off the year!\n\nAn Authentic Bachata Night Campo Feeling..\n\nAn intimate experience.\n\nOrganizer: SippAndListen",
+    "url": "https://www.eventbrite.com/e/girls-love-bachata-2-tickets-2006821681672",
+    "styles": [
+      "bachata"
+    ],
+    "cost": "$23.18",
+    "recurring": false,
+    "slug": "girls-love-bachata-2-eb-20068",
+    "organizer": "Eventbrite Boston Latin Dance",
     "archived": true
   },
   {

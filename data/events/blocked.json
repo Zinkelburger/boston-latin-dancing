@@ -636,5 +636,104 @@
     "blocked_notes": "Next Level Fusion's paid bachata class series ($200, 10 weeks, Wednesdays 8-9 and 9-10 PM); the organizer page describes only classes, with no open social.",
     "location": "175 Richdale Ave, Cambridge, MA 02140",
     "block_key": "bachata foundations social dancing all levels bachata technique social dancing intermediate|175 richdale ave cambridge ma 02140"
+  },
+  {
+    "id": "lous-d481878e",
+    "name": "MIDNIGHT IN STEREO – NYE DANCE PARTY",
+    "source": "lous-live",
+    "blocked_reason": "Generic NYE DJ dance party at Lou's with no Latin music or styles mentioned.",
+    "blocked_category": "not_latin",
+    "blocked_at": "2026-12-21T21:05:35.211657+00:00",
+    "blocked_notes": "Generic NYE DJ dance party at Lou's with no Latin music or styles mentioned.",
+    "location": "Lou's, 13 Brattle St, Cambridge, MA 02138",
+    "block_key": "midnight in stereo nye dance party|lou s 13 brattle st cambridge ma 02138"
+  },
+  {
+    "id": "6ef256190fdb47fac0c79134938807619a903746@dance-calendar",
+    "name": "Midday Music & Soup: Angel Subero",
+    "source": "beatrice-calendar",
+    "blocked_reason": "45-minute lunchtime seated concert (Latin jazz/salsa band) with soup at MIT Welcome Center; no dancing mentioned, first-come seating.",
+    "blocked_category": "not_dance",
+    "blocked_at": "2026-12-21T21:05:48.186950+00:00",
+    "blocked_notes": "45-minute lunchtime seated concert (Latin jazz/salsa band) with soup at MIT Welcome Center; no dancing mentioned, first-come seating.",
+    "location": "292 Main Street, Cambridge, MA 02142, Cambridge, MA",
+    "block_key": "midday music soup angel subero|292 main street cambridge ma 02142 cambridge ma"
+  },
+  {
+    "id": "0e03822806e43a4b7f48c63194df31b5ef116623@dance-calendar",
+    "name": "Midday Music & Soup: Zahili Zamora",
+    "source": "beatrice-calendar",
+    "blocked_reason": "Same MIT Midday Music & Soup series: a 45-minute free lunchtime concert at the MIT Welcome Center, not a dance event.",
+    "blocked_category": "not_dance",
+    "blocked_at": "2026-12-21T21:05:53.144130+00:00",
+    "blocked_notes": "Same MIT Midday Music & Soup series: a 45-minute free lunchtime concert at the MIT Welcome Center, not a dance event.",
+    "location": "292 Main Street, Cambridge, MA 02142, Cambridge, MA",
+    "block_key": "midday music soup zahili zamora|292 main street cambridge ma 02142 cambridge ma"
+  },
+  {
+    "id": "eb-2006600975534",
+    "name": "Intro to Bachata (Dominicana)",
+    "source": "eventbrite-boston-latin",
+    "blocked_reason": "A one-hour intro bachata class at a rented Mango Studio room, with no social afterward.",
+    "blocked_category": "class_only",
+    "blocked_at": "2026-12-21T21:06:37.314596+00:00",
+    "blocked_notes": "A one-hour intro bachata class at a rented Mango Studio room, with no social afterward.",
+    "location": "Mango Studio Rental - Massachusetts Ave., 620 Massachusetts Avenue, #Unit 2, Cambridge, MA 02139, Cambridge, MA",
+    "block_key": "intro to bachata dominicana|mango studio rental massachusetts ave 620 massachusetts avenue unit 2 cambridge ma 02139 cambridge ma"
+  },
+  {
+    "id": "eb-2006601020669",
+    "name": "Salsa Shines (Beginner-friendly)",
+    "source": "eventbrite-boston-latin",
+    "blocked_reason": "A one-hour salsa shines footwork class at a rented Mango Studio room, with no social.",
+    "blocked_category": "class_only",
+    "blocked_at": "2026-12-21T21:06:46.841943+00:00",
+    "blocked_notes": "A one-hour salsa shines footwork class at a rented Mango Studio room, with no social.",
+    "location": "Mango Studio Rental - Massachusetts Ave., 620 Massachusetts Avenue, #Unit 2, Cambridge, MA 02139, Cambridge, MA",
+    "block_key": "salsa shines beginnerfriendly|mango studio rental massachusetts ave 620 massachusetts avenue unit 2 cambridge ma 02139 cambridge ma"
+  },
+  {
+    "id": "eb-2007538604006",
+    "name": "Sensual Bachata | Level 1 - First Class is 50% OFF",
+    "source": "eventbrite-boston-latin",
+    "blocked_reason": "A Sensual Bachata Level 1 class series at Moves & Vibes, with no social mentioned.",
+    "blocked_category": "class_only",
+    "blocked_at": "2026-12-21T21:06:49.081649+00:00",
+    "blocked_notes": "A Sensual Bachata Level 1 class series at Moves & Vibes, with no social mentioned.",
+    "location": "Moves & Vibes Dance and Entertainment Co, 44 Fifth street, Cambridge, MA 02141, Cambridge, MA",
+    "block_key": "sensual bachata level 1 first class is 50 off|moves vibes"
+  },
+  {
+    "id": "sensualeros-boston-series-d080971bd400",
+    "name": "Bachata Foundations | Bachata Technique & Social Dancing (Intermediate)",
+    "source": "sensualeros-boston",
+    "blocked_reason": "A $200 five-week intermediate bachata class series at Next Level Fusion; \"social dancing\" is the class topic, not an open social.",
+    "blocked_category": "class_only",
+    "blocked_at": "2026-12-21T21:07:04.836538+00:00",
+    "blocked_notes": "A $200 five-week intermediate bachata class series at Next Level Fusion; \"social dancing\" is the class topic, not an open social.",
+    "location": "175 Richdale Ave, Cambridge, MA 02140",
+    "block_key": "bachata foundations bachata technique social dancing intermediate|175 richdale ave cambridge ma 02140"
+  },
+  {
+    "id": "sensualeros-boston-series-91538b0049a2",
+    "name": "Learn Kizomba",
+    "source": "sensualeros-boston",
+    "blocked_reason": "A weekly one-hour \"Learn Kizomba\" class at Buena Vibra studio, with no social mentioned.",
+    "blocked_category": "class_only",
+    "blocked_at": "2026-12-21T21:07:27.034616+00:00",
+    "blocked_notes": "A weekly one-hour \"Learn Kizomba\" class at Buena Vibra studio, with no social mentioned.",
+    "location": "Buena Vibra Dance Studio, 75 Pleasant Street, Suite 125, 1st Floor, Malden, MA 02148",
+    "block_key": "learn kizomba|jl dance studio"
+  },
+  {
+    "id": "sensualeros-boston-series-c6db939cb5fc",
+    "name": "Lambada: Beyond the Steps",
+    "source": "sensualeros-boston",
+    "blocked_reason": "A monthly-tuition lambada class series (foundations and dancer labs) at Mango Studio, with no social.",
+    "blocked_category": "class_only",
+    "blocked_at": "2026-12-21T21:07:29.522016+00:00",
+    "blocked_notes": "A monthly-tuition lambada class series (foundations and dancer labs) at Mango Studio, with no social.",
+    "location": "Mango Studio, 26 Central Square, Cambridge",
+    "block_key": "lambada beyond the steps|mango studio 26 central square cambridge"
   }
 ]

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-23T22:19:55.893929+00:00",
+  "generated_at": "2026-12-21T21:09:57.498106+00:00",
   "conflicts": [],
   "suppressed": [
     {
       "id": "8EDCCA4B-FCFA-4CD9-ABA3-8074966ACFCB",
       "event": {
         "name": "Bachata Room ",
-        "window": "Wed Nov 25, 9:00 PM – 12:00 AM",
+        "window": "Wed Dec 23, 9:00 PM – 12:00 AM",
         "location": "La Fabrica , 450 Massachusetts Ave, Cambridge, MA 02139, United States",
         "styles": [
           "bachata",
@@ -42,7 +42,7 @@
       "id": "4BACCA44-811C-4F7E-99D8-7AC8DA46D5CC",
       "event": {
         "name": "Bachata Sensual Mondays @ Havana Club",
-        "window": "Mon Nov 23, 8:00 PM – 12:30 AM",
+        "window": "Mon Dec 21, 8:00 PM – 12:30 AM",
         "location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
         "styles": [
           "bachata",
@@ -84,7 +84,7 @@
       "id": "D7362ECA-A6A7-4528-B752-3CBD6141CE81",
       "event": {
         "name": "Salsa/Bachata Tuesdays @ Havana",
-        "window": "Tue Nov 24, 8:00 PM – 11:30 PM",
+        "window": "Tue Dec 22, 8:00 PM – 11:30 PM",
         "location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
         "styles": [
           "bachata",
@@ -126,7 +126,7 @@
       "id": "5984F5C6-9A2D-454E-AE0B-B201FC78B814",
       "event": {
         "name": "Havana Bachata Thursdays",
-        "window": "Thu Nov 26, 8:30 PM – 12:30 AM",
+        "window": "Thu Dec 24, 8:30 PM – 12:30 AM",
         "location": "288 Green St, Central Sq, Cambridge",
         "styles": [
           "bachata",
@@ -164,7 +164,7 @@
       "id": "17B59BFA-7A09-43FF-AC91-5FE0FCC569F7",
       "event": {
         "name": "Buena Vibra Dance Social (formerly J&L Underground Social)",
-        "window": "Sat Dec 5, 7:00 PM – 11:00 PM",
+        "window": "Sat Jan 2, 7:00 PM – 11:00 PM",
         "location": "Buena Vibra Dance Studio (formerly J&L), 75 Pleasant St, Suite 125, Malden, MA 02148",
         "styles": [
           "bachata",
@@ -196,7 +196,7 @@
       "id": "sensualeros-boston-series-a227772d8b85",
       "event": {
         "name": "Friday Night Bachata/Salsa @ Havana Club",
-        "window": "Fri Nov 27, 9:00 PM – 2:00 AM",
+        "window": "Fri Dec 25, 9:00 PM – 2:00 AM",
         "location": "288 Green St, Central Sq, Cambridge, MA",
         "styles": [
           "bachata",
@@ -234,7 +234,7 @@
       "id": "sensualeros-boston-series-2db8e232ec42",
       "event": {
         "name": "Saturday Night Bachata/Salsa @ Havana Club",
-        "window": "Sat Nov 28, 9:00 PM – 2:00 AM",
+        "window": "Sat Dec 26, 9:00 PM – 2:00 AM",
         "location": "288 Green St, Central Sq, Cambridge, MA",
         "styles": [
           "bachata",

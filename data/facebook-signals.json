@@ -1,6 +1,6 @@
 {
   "bobas": {
-    "checked_at": "2026-12-21T15:40:41-05:00",
+    "checked_at": "2026-12-21T15:53:06-05:00",
     "source_url": "https://www.facebook.com/profile.php?id=61551665503735&sk=events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -16,7 +16,7 @@
     "errors": []
   },
   "dantes-inferno-fb": {
-    "checked_at": "2026-12-21T15:42:05-05:00",
+    "checked_at": "2026-12-21T15:54:59-05:00",
     "source_url": "https://www.facebook.com/DantesSalsaInferno/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -68,12 +68,12 @@
     "errors": []
   },
   "dantes-salsa": {
-    "checked_at": "2026-11-26T08:41:45-05:00",
+    "checked_at": "2026-12-21T15:54:14-05:00",
     "source_url": "https://www.facebook.com/FuegoyCandelaSalsa/events",
     "status": "no_upcoming",
     "upcoming_events": [],
     "latest_post": {
-      "text": "Fuego y Candela Salsa Socials created an event . Wednesday, November 18, 2026 at 4:45 AM November 18 at 4:45 AM · Shared with This is a public event, so your post will be visible to anyone on Facebook. Fri, Nov 20 Dante's Salsa Inferno Nov 20th Salsa/Bachata Social! The Dante Alighieri Society of Massachusetts Dance · 124 people",
+      "text": "Fuego y Candela Salsa Socials created an event . Wednesday, November 18, 2026 at 4:45 AM November 18 · Shared with This is a public event, so your post will be visible to anyone on Facebook. Fri, Nov 20 Dante's Salsa Inferno Nov 20th Salsa/Bachata Social! The Dante Alighieri Society of Massachusetts Dance · 124 people",
       "dates": [
         "2026-11-18",
         "2026-11-20"
@@ -110,7 +110,7 @@
     "errors": []
   },
   "lowell-sitp": {
-    "checked_at": "2026-12-21T15:44:23-05:00",
+    "checked_at": "2026-12-21T15:58:47-05:00",
     "source_url": "https://www.facebook.com/LowellSITP/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -137,7 +137,7 @@
     "errors": []
   },
   "noise-boston-fb": {
-    "checked_at": "2026-12-21T15:45:44-05:00",
+    "checked_at": "2026-12-21T16:00:45-05:00",
     "source_url": "https://www.facebook.com/noise.boston/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -152,7 +152,7 @@
     "errors": []
   },
   "sabor-latino": {
-    "checked_at": "2026-12-21T15:43:41-05:00",
+    "checked_at": "2026-12-21T15:57:23-05:00",
     "source_url": "https://www.facebook.com/SaborLatinoBoston/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -190,7 +190,7 @@
     "errors": []
   },
   "tambo-salsa-fb": {
-    "checked_at": "2026-12-21T15:42:25-05:00",
+    "checked_at": "2026-12-21T15:55:57-05:00",
     "source_url": "https://www.facebook.com/Tambosalsa/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -256,7 +256,7 @@
     "errors": []
   },
   "zouk-bos-fb": {
-    "checked_at": "2026-12-21T15:44:55-05:00",
+    "checked_at": "2026-12-21T15:59:38-05:00",
     "source_url": "https://www.facebook.com/profile.php?id=100090589803309&sk=events",
     "status": "no_upcoming",
     "upcoming_events": [],

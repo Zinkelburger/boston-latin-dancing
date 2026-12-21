@@ -6387,5 +6387,30 @@
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/sabrrroso-vol-017-tickets-2005476075929",
     "archivedAt": "2026-12-21T20:47:00.479792+00:00"
+  },
+  {
+    "id": "eb-2006821681672",
+    "name": "GIRLS LOVE BACHATA 2",
+    "startDate": "2027-01-30T20:00:00-05:00",
+    "endDate": "2027-01-31T01:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "Eleven Kitchen & Bar, 226 Essex Street, Lawrence, MA 01843, Lawrence, MA",
+    "lat": 42.707653,
+    "lng": -71.15925,
+    "description": "RESTORE THE FEELINGS is bringing back the vibes to start off the year!\n\nAn Authentic Bachata Night Campo Feeling..\n\nAn intimate experience.\n\nOrganizer: SippAndListen",
+    "url": "https://www.eventbrite.com/e/girls-love-bachata-2-tickets-2006821681672",
+    "styles": [
+      "bachata"
+    ],
+    "cost": "$23.18",
+    "recurring": false,
+    "source": "eventbrite-boston-latin",
+    "_big_event_reviewed": true,
+    "_verified_at": "2026-12-21T21:09:35.025795+00:00",
+    "_verified_status": "cancelled",
+    "_verified_notes": "JSON-LD eventStatus = EventCancelled",
+    "_verification_url": "https://www.eventbrite.com/e/girls-love-bachata-2-tickets-2006821681672",
+    "archivedAt": "2026-12-21T21:09:36.486860+00:00",
+    "_archive_hold": "cancelled"
   }
 ]

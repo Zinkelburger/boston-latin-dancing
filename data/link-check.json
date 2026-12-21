@@ -1,24 +1,25 @@
 {
-  "checked_at": "2026-11-26T13:52:36.862180+00:00",
+  "checked_at": "2026-12-21T21:09:55.533996+00:00",
   "scope": "live",
   "totals": {
-    "urls": 63,
-    "ok": 62,
+    "urls": 54,
+    "ok": 52,
     "broken": 0,
-    "unverifiable": 1
+    "unverifiable": 2
   },
-  "needs_manual_check": [
-    {
-      "id": "C77130B0-73C6-4597-9875-A786F4EA78D4",
-      "name": "Saborcito @ El Barco - Salsa/Bachata Night",
-      "startDate": "2026-12-11T01:00:00+00:00",
-      "url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
-      "reason": "links disagree on the date: The only link is Sabor Latino's past Wed Jul 8 El Barco pop-up, while Beatrice's calendar lists a Thu Dec 10 Saborcito night; no Dec 10 page found. A human should either find Sabor Latino's Dec 10 page (Instagram @saborlatinowednesdays) or take the link off. drop_link is offered here but refused because it is the only link.",
-      "flagged_at": "2026-11-26T13:51:59.681283+00:00"
-    }
-  ],
+  "needs_manual_check": [],
   "broken": [],
   "unverifiable": [
+    {
+      "url": "https://somervilleartscouncil.org",
+      "status": 520,
+      "final_url": "https://somervilleartscouncil.org/",
+      "verdict": "unverifiable",
+      "note": "server error (HTTP 520)",
+      "appears_in": [
+        "source: somerville-arts"
+      ]
+    },
     {
       "url": "https://www.facebook.com/groups/576206842396498",
       "status": 200,
@@ -94,13 +95,13 @@
       ]
     },
     {
-      "url": "https://dancefam.org/event/2764",
+      "url": "https://dancefam.org/event/2785",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: Bachatazo Navideño"
+        "event: El Patio del Tipico feat. Hosni Arias y La Banda Estelar"
       ]
     },
     {
@@ -114,16 +115,6 @@
       ]
     },
     {
-      "url": "https://facebook.com/events/s/6th-annual-salsa-bachata-thank/4708621392713637/",
-      "status": 200,
-      "final_url": "https://www.facebook.com/events/s/6th-annual-salsa-bachata-thank/4708621392713637/",
-      "verdict": "ok",
-      "note": "live (6th Annual Salsa & Bachata Thanksgiving Party)",
-      "appears_in": [
-        "event: 6th Annual Salsa & Bachata Thanksgiving Eve Party (alt)"
-      ]
-    },
-    {
       "url": "https://facebook.com/events/s/bostons-biggest-dominican-part/2118182902154399/",
       "status": 200,
       "final_url": "https://www.facebook.com/events/s/bostons-biggest-dominican-part/2118182902154399/",
@@ -131,16 +122,6 @@
       "note": "live (Boston's Biggest Dominican Party at Macumba Latina | La Casa)",
       "appears_in": [
         "event: La Casa de la Bachata | Boston's Biggest Dominican Party at Macumba Latina (alt)"
-      ]
-    },
-    {
-      "url": "https://facebook.com/events/s/lili-latin-dance-presents-sazo/1143087098264251/",
-      "status": 200,
-      "final_url": "https://www.facebook.com/events/s/lili-latin-dance-presents-sazo/1143087098264251/",
-      "verdict": "ok",
-      "note": "live (Lili Latin Dance Presents: Sazon Saturday Special Food Drive)",
-      "appears_in": [
-        "event: Lili Latin Dance Presents: Sazon Saturday Special Food Drive"
       ]
     },
     {
@@ -161,16 +142,6 @@
       "note": "HTTP 200",
       "appears_in": [
         "source: fiesta-dance-company"
-      ]
-    },
-    {
-      "url": "https://fiestadancecompany.com/upcoming-socials",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Salsa & Bachata Social w/ Fiesta Dance Co"
       ]
     },
     {
@@ -245,26 +216,6 @@
       ]
     },
     {
-      "url": "https://posh.vip/e/6th-annual-salsa-bachata-thanksgiving-eve-party",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: 6th Annual Salsa & Bachata Thanksgiving Eve Party (alt)"
-      ]
-    },
-    {
-      "url": "https://posh.vip/e/bacharengue-salsa-party-2026-12-14-1-0",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Bachata Salsa Fest"
-      ]
-    },
-    {
       "url": "https://posh.vip/e/boston-bachata-party-macumba-latina-la-casa-de-la-bachata",
       "status": 200,
       "final_url": null,
@@ -275,23 +226,23 @@
       ]
     },
     {
-      "url": "https://posh.vip/e/noise-tribute-to-colombian-salsa",
+      "url": "https://posh.vip/e/media-noche-new-years-eve-con-bachata-brunch-club",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: Noise: Tribute to Colombian Salsa"
+        "event: MEDIA NOCHE | New Year’s Eve con Bachata Brunch Club"
       ]
     },
     {
-      "url": "https://somervilleartscouncil.org",
+      "url": "https://posh.vip/e/valentines-konpa-bachata-ball",
       "status": 200,
-      "final_url": "https://somervilleartscouncil.org/",
+      "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "source: somerville-arts"
+        "event: Valentine’s Day Kompa & Bachata Party (alt)"
       ]
     },
     {
@@ -306,29 +257,19 @@
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/6th-annual-salsa-bachata-thanksgiving-eve-party-tickets-2004471430006",
+      "url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: 6th Annual Salsa & Bachata Thanksgiving Eve Party"
-      ]
-    },
-    {
-      "url": "https://www.eventbrite.com/e/arts-at-the-armory-spotlight-series-presents-tito-puente-jr-tickets-1984583543803",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Arts at the Armory Spotlight Series Presents Tito Puente Jr."
+        "event: BLACK &WHITE LATIN PARTY"
       ]
     },
     {
       "url": "https://www.eventbrite.com/e/bostons-biggest-dominican-party-at-macumba-latina-la-casa-de-la-bachata-tickets-2004325565722",
       "status": 200,
-      "final_url": null,
+      "final_url": "https://www.eventbrite.com/e/boston-dominican-party-at-cocomango-speakeasy-la-casa-de-la-bachata-tickets-2004325565722",
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
@@ -336,63 +277,43 @@
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/december-latin-dance-night-at-lous-lessons-social-dancing-tickets-2005035089928",
+      "url": "https://www.eventbrite.com/e/bostons-valentines-konpa-bachata-day-party-at-cocomango-speakeasy-tickets-2004872776444",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: December Latin Dance Night at Lou's | Lessons & Social Dancing"
+        "event: Valentine’s Day Kompa & Bachata Party"
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/festival-navideno-y-tres-reyes-tickets-1998537457334",
+      "url": "https://www.eventbrite.com/e/first-dance-the-2027-experience-tickets-2005642620067",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: Festival Navideño & three kings celebration (alt)"
+        "event: FIRST DANCE: The 2027 Experience"
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/girls-love-bachata-tickets-2003488878167",
+      "url": "https://www.eventbrite.com/e/january-latin-dance-night-at-lous-lessons-social-dancing-tickets-2007025225477",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: GIRLS LOVE BACHATA"
+        "event: January Latin Dance Night at Lou's | Lessons & Social Dancing"
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/la-parranda-navidena-con-rumbaland-tickets-2005097774419",
+      "url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: La Parranda Navideña Con Rumbaland"
-      ]
-    },
-    {
-      "url": "https://www.eventbrite.com/e/latin-dance-party-with-dj-willie-d-tickets-2005331188567",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Latin Dance Party with DJ Willie D"
-      ]
-    },
-    {
-      "url": "https://www.eventbrite.com/e/mega-gitazo-salsa-gaitas-tickets-2005060338447",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Mega Gitazo - Salsa & Gaitas"
+        "event: KIZONPA TO THE WORLD"
       ]
     },
     {
@@ -406,7 +327,7 @@
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
+      "url": "https://www.eventbrite.com/e/saborcito-el-barco-salsabachata-night-tickets-2003987147504",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
@@ -416,13 +337,13 @@
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/sabrrroso-vol-017-tickets-2005476075929",
+      "url": "https://www.eventbrite.com/e/session-3-salsa-weekender-and-big-band-swing-soiree-tickets-2006034088961",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: SABRRROSO Vol. 017"
+        "event: Session 3: Salsa Weekender and Big Band Swing Soiree"
       ]
     },
     {
@@ -443,26 +364,6 @@
       "note": "HTTP 200",
       "appears_in": [
         "event: The 10th Annual Salsa & Bachata New Year's Eve Gala"
-      ]
-    },
-    {
-      "url": "https://www.eventbrite.com/e/together-a-night-of-gratitude-konpa-bachata-salsa-kizomba-and-more-tickets-2004981833637",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Together | A night of gratitude!"
-      ]
-    },
-    {
-      "url": "https://www.eventbrite.com/e/valentines-konpa-bachata-day-party-tickets-2004872776444",
-      "status": 200,
-      "final_url": "https://www.eventbrite.com/e/bostons-valentines-konpa-bachata-day-party-at-cocomango-speakeasy-tickets-2004872776444",
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Valentines konpa & bachata day party"
       ]
     },
     {
@@ -498,13 +399,22 @@
       ]
     },
     {
+      "url": "https://www.facebook.com/FuegoyCandelaSalsa",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "live (Fuego y Candela Salsa Socials | Cambridge MA)",
+      "appears_in": [
+        "event: Fuego y Candela Social"
+      ]
+    },
+    {
       "url": "https://www.facebook.com/FuegoyCandelaSalsa/events",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "live (Fuego y Candela Salsa Socials)",
       "appears_in": [
-        "event: Fuego y Candela Social",
         "event: Dante's Salsa Fridays (alt)",
         "event: Fuego y Candela Salsa Social",
         "venue: Fuego y Candela Salsa Social"
@@ -549,16 +459,6 @@
       "note": "live (Liliana Jimenez on Instagram: \"Our official monthly social i)",
       "appears_in": [
         "event: Sazón Saturday (alt)"
-      ]
-    },
-    {
-      "url": "https://www.instagram.com/reel/DfnVlwdMWD6",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "live (GABY COTTER & THE TIMBA MESSENGERS on Instagram: \"let’s go d)",
-      "appears_in": [
-        "event: Timba Messengers at the Beehive"
       ]
     },
     {
@@ -612,16 +512,6 @@
       ]
     },
     {
-      "url": "https://www.puertoricanfestivalofma.org/events-1/festival-navideno-three-kings-celebration-1",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Festival Navideño & three kings celebration"
-      ]
-    },
-    {
       "url": "https://www.tambosalsa.com/",
       "status": 200,
       "final_url": null,
@@ -629,6 +519,16 @@
       "note": "HTTP 200",
       "appears_in": [
         "event: Dante's Salsa Fridays (alt)"
+      ]
+    },
+    {
+      "url": "https://www.theloov.studio/events/salsa-at-the-loov-pt8e7",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: Salsa at The Loov"
       ]
     },
     {
@@ -653,13 +553,13 @@
       ]
     },
     {
-      "url": "https://www.wearelous.com/lous-live/latin-night-december",
+      "url": "https://www.wearelous.com/lous-live/latin-night-january",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: December Latin Dance Night at Lou's | Lessons & Social Dancing (alt)"
+        "event: January Latin Dance Night at Lou's | Lessons & Social Dancing (alt)"
       ]
     }
   ]
