@@ -2090,3 +2090,56 @@
 {"ts": "2026-11-26T13:51:34.917471+00:00", "action": "review_answer", "event_id": "eb-2005035089928", "details": "possible_duplicate: same Same Lou's December Latin Night (Wed Dec 9, 7\u201311 PM, 13 Brattle St); the Eventbrite listing is Lou's own ticket page for it."}
 {"ts": "2026-11-26T13:51:59.686048+00:00", "action": "edit", "event_id": "C77130B0-73C6-4597-9875-A786F4EA78D4", "details": "{\"_needs_manual_check\": {\"reason\": \"links disagree on the date: The only link is Sabor Latino's past Wed Jul 8 El Barco pop-up, while Beatrice's calendar lists a Thu Dec 10 Saborcito night; no Dec 10 page found. A human should either find Sabor Latino's Dec 10 page (Instagram @saborlatinowednesdays) or take the link off. drop_link is offered here but refused because it is the only link.\", \"flagged_at\": \"2026-11-26T13:51:59.681283+00:00\"}}"}
 {"ts": "2026-11-26T13:51:59.689000+00:00", "action": "review_answer", "event_id": "C77130B0-73C6-4597-9875-A786F4EA78D4", "details": "link_date_conflict: flag_manual The only link is Sabor Latino's past Wed Jul 8 El Barco pop-up, while Beatrice's calendar lists a Thu Dec 10 Saborcito night; no Dec 10 page found. A human should either find Sabor Latino's Dec 10 page (Instagram @saborlatinowednesdays) or take the link off. drop_link is offered here but refused because it is the only link."}
+{"ts": "2026-12-21T20:46:45.381412+00:00", "action": "quarantine_new", "event_id": "157DCC91-BAA1-4F73-B9B9-DD7FA9ACDCD8", "details": ""}
+{"ts": "2026-12-21T20:46:45.601217+00:00", "action": "quarantine_new", "event_id": "6ef256190fdb47fac0c79134938807619a903746@dance-calendar", "details": ""}
+{"ts": "2026-12-21T20:46:46.634902+00:00", "action": "pending_review", "event_id": "3bdea1343663cc613e69b9a24f067dfa558cf88c@dance-calendar", "details": "review dup of 372347E7-C86B-4346-807D-E8103E80926E: word_overlap(5/10)+within_24h+same_day"}
+{"ts": "2026-12-21T20:46:46.884968+00:00", "action": "quarantine_new", "event_id": "0e03822806e43a4b7f48c63194df31b5ef116623@dance-calendar", "details": ""}
+{"ts": "2026-12-21T20:46:47.187557+00:00", "action": "quarantine_new", "event_id": "dancefam-2785", "details": ""}
+{"ts": "2026-12-21T20:46:47.431180+00:00", "action": "quarantine_new", "event_id": "eb-2005210828567", "details": ""}
+{"ts": "2026-12-21T20:46:47.584400+00:00", "action": "pending_review", "event_id": "eb-2004325565722", "details": "review dup of 372347E7-C86B-4346-807D-E8103E80926E: word_overlap(6/9)+within_24h+same_day"}
+{"ts": "2026-12-21T20:46:47.766344+00:00", "action": "quarantine_new", "event_id": "eb-2007549387259", "details": ""}
+{"ts": "2026-12-21T20:46:47.861891+00:00", "action": "quarantine_new", "event_id": "eb-2006821681672", "details": ""}
+{"ts": "2026-12-21T20:46:47.965458+00:00", "action": "quarantine_new", "event_id": "eb-2006600975534", "details": ""}
+{"ts": "2026-12-21T20:46:48.073680+00:00", "action": "quarantine_new", "event_id": "eb-2007025225477", "details": ""}
+{"ts": "2026-12-21T20:46:48.159661+00:00", "action": "quarantine_new", "event_id": "eb-2005550535640", "details": ""}
+{"ts": "2026-12-21T20:46:48.484583+00:00", "action": "quarantine_new", "event_id": "eb-2003987147504", "details": ""}
+{"ts": "2026-12-21T20:46:48.693379+00:00", "action": "quarantine_new", "event_id": "eb-2006601020669", "details": ""}
+{"ts": "2026-12-21T20:46:48.890781+00:00", "action": "quarantine_new", "event_id": "eb-2007538604006", "details": ""}
+{"ts": "2026-12-21T20:46:49.103772+00:00", "action": "quarantine_new", "event_id": "eb-2006034088961", "details": ""}
+{"ts": "2026-12-21T20:46:49.296401+00:00", "action": "reject_non_latin", "event_id": "lous-d481878e", "details": "not Latin dance relevant (styles=['other'], no Latin terms)"}
+{"ts": "2026-12-21T20:46:49.641218+00:00", "action": "quarantine_new", "event_id": "lous-1baf813c", "details": ""}
+{"ts": "2026-12-21T20:46:49.750822+00:00", "action": "quarantine_new", "event_id": "nlf-events-series-bachata-technique-social-dancing-intermediate-2", "details": ""}
+{"ts": "2026-12-21T20:46:49.999608+00:00", "action": "pending_review", "event_id": "posh-media-noche-new-years-eve-con-bachata-brunch-club", "details": "review dup of 8hukqgokfnlfuhhgi9ofdmago4@google.com: word_overlap(4/7)+within_24h+same_day"}
+{"ts": "2026-12-21T20:46:50.603657+00:00", "action": "quarantine_new", "event_id": "g47vtgva2deq4um0nq6h29timk@google.com", "details": ""}
+{"ts": "2026-12-21T20:46:51.506417+00:00", "action": "pending_review", "event_id": "flpd44a0fmd8j2a7g0ep1va6hc@google.com", "details": "review dup of 372347E7-C86B-4346-807D-E8103E80926E: substring_name+within_24h+same_day"}
+{"ts": "2026-12-21T20:46:53.898718+00:00", "action": "quarantine_new", "event_id": "sensualeros-boston-series-91538b0049a2", "details": ""}
+{"ts": "2026-12-21T20:46:56.016647+00:00", "action": "quarantine_new", "event_id": "sensualeros-boston-series-c6db939cb5fc", "details": ""}
+{"ts": "2026-12-21T20:46:56.620679+00:00", "action": "quarantine_new", "event_id": "nb828ljb6mmj7d2rj9tnso2ou0@google.com", "details": ""}
+{"ts": "2026-12-21T20:46:57.222777+00:00", "action": "quarantine_new", "event_id": "t8bkhg2ge8mfjg2a4bl20qhnt8@google.com", "details": ""}
+{"ts": "2026-12-21T20:46:57.418505+00:00", "action": "quarantine_new", "event_id": "sensualeros-boston-series-7e15925d4fa6", "details": ""}
+{"ts": "2026-12-21T20:46:57.518707+00:00", "action": "quarantine_new", "event_id": "sensualeros-boston-series-84fa03dffe96", "details": ""}
+{"ts": "2026-12-21T20:46:59.324875+00:00", "action": "quarantine_new", "event_id": "k6csdvggq9hs4rftunj1gamskg@google.com", "details": ""}
+{"ts": "2026-12-21T20:46:59.492997+00:00", "action": "pending_review", "event_id": "cui0cj360bu6k5p1s4r9nn4j7k@google.com", "details": "review dup of 5AD13808-1AA4-48F6-B428-CD2907EA13FA: word_overlap(5/5)+within_24h+same_day"}
+{"ts": "2026-12-21T20:46:59.694072+00:00", "action": "pending_review", "event_id": "hd61l5b1gv7llej9t60t99lprg@google.com", "details": "review dup of eb-2004507651345: word_overlap(3/6)+within_24h+same_day"}
+{"ts": "2026-12-21T20:46:59.862887+00:00", "action": "pending_review", "event_id": "cmc7gom4uhjldm0k2iac0ns260@google.com", "details": "review dup of eb-2004872776444: word_overlap(4/5)+within_24h+same_day"}
+{"ts": "2026-12-21T20:46:59.965705+00:00", "action": "quarantine_new", "event_id": "1m2u9scnkmq1e44n9p50rjt674@google.com", "details": ""}
+{"ts": "2026-12-21T20:47:00.287692+00:00", "action": "quarantine_new", "event_id": "8aa17dv5sb6tdvdmh46ghd6fgc@google.com", "details": ""}
+{"ts": "2026-12-21T20:47:00.479876+00:00", "action": "archive", "event_id": "a37202a6a3b3ec4c12d49d8e184bab76048a3b2e@dance-calendar", "details": ""}
+{"ts": "2026-12-21T20:47:00.486899+00:00", "action": "archive", "event_id": "sensualeros-boston-series-2c3260e1b0fb", "details": ""}
+{"ts": "2026-12-21T20:47:00.487150+00:00", "action": "archive", "event_id": "pr-festival-ma-festival-navideno-three-kings-celebration-1", "details": ""}
+{"ts": "2026-12-21T20:47:00.487275+00:00", "action": "archive", "event_id": "fiesta-20261128-sol-de-mexico-milford", "details": ""}
+{"ts": "2026-12-21T20:47:00.487357+00:00", "action": "archive", "event_id": "eb-2003488878167", "details": ""}
+{"ts": "2026-12-21T20:47:00.487424+00:00", "action": "archive", "event_id": "ihoma87cihrvu5vpoke7d1kmt8@google.com", "details": ""}
+{"ts": "2026-12-21T20:47:00.487483+00:00", "action": "archive", "event_id": "dancefam-2764", "details": ""}
+{"ts": "2026-12-21T20:47:00.487548+00:00", "action": "archive", "event_id": "p34gjp7nq434hggn74v0bpep54@google.com", "details": ""}
+{"ts": "2026-12-21T20:47:00.487611+00:00", "action": "archive", "event_id": "fiesta-6444ba7d8e34", "details": ""}
+{"ts": "2026-12-21T20:47:00.487669+00:00", "action": "archive", "event_id": "36660D31-3457-4CE8-91B2-0770DFC04D48", "details": ""}
+{"ts": "2026-12-21T20:47:00.487723+00:00", "action": "archive", "event_id": "C77130B0-73C6-4597-9875-A786F4EA78D4", "details": ""}
+{"ts": "2026-12-21T20:47:00.487776+00:00", "action": "archive", "event_id": "5005EE9D-EAE9-481B-83D5-981ABDDE6EA0", "details": ""}
+{"ts": "2026-12-21T20:47:00.487828+00:00", "action": "archive", "event_id": "ukbq9vcdhv8jd3ejbh7pmivcus@google.com", "details": ""}
+{"ts": "2026-12-21T20:47:00.487880+00:00", "action": "archive", "event_id": "eb-2005060338447", "details": ""}
+{"ts": "2026-12-21T20:47:00.487946+00:00", "action": "archive", "event_id": "eb-2005035089928", "details": ""}
+{"ts": "2026-12-21T20:47:00.487998+00:00", "action": "archive", "event_id": "a8nd6a10t8s8cbsv3dciidbel0@google.com", "details": ""}
+{"ts": "2026-12-21T20:47:00.488049+00:00", "action": "archive", "event_id": "1an0tef5tp8kvqtpv6tdmjp4t0@google.com", "details": ""}
+{"ts": "2026-12-21T20:47:00.488107+00:00", "action": "archive", "event_id": "eb-2005331188567", "details": ""}
+{"ts": "2026-12-21T20:47:00.488180+00:00", "action": "archive", "event_id": "jtba0r4867cg4gpns31u6mk9as@google.com", "details": ""}
