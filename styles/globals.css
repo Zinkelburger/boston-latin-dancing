@@ -682,6 +682,28 @@ input[type="date"]::-webkit-calendar-picker-indicator:hover {
   gap: 0.3rem;
 }
 
+/* When the listings were last checked: quiet, but always there to read. */
+.checked-on {
+  margin: 0;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: #4b5563;
+}
+.checked-on-map {
+  position: absolute;
+  left: 0.5rem;
+  bottom: 0.5rem;
+  z-index: 6; /* over PinOverlay (5), under the search bar (10) */
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.25rem;
+  background: rgba(255, 255, 255, 0.85);
+  pointer-events: none;
+}
+.checked-on-feed {
+  padding: 1rem 0;
+  text-align: center;
+}
+
 .submit-hint {
   margin: 0;
   font-size: 0.8rem;

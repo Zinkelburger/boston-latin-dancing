@@ -294,7 +294,9 @@ def run_doctor(
         evidence=facebook_ok,
     )
 
-    active = load_active()
+    stored = load_active()
+    held = [event for event in stored if event.get("_held_back")]
+    active = [event for event in stored if not event.get("_held_back")]
     pending = load_pending()
     rejected = load_rejected()
     record(
@@ -310,8 +312,16 @@ def run_doctor(
         [_item(event) for event in rejected],
     )
 
+    record(
+        "held_back",
+        "warning" if held else "ok",
+        "Settle each event kept off the map; the rest publishes without them."
+        if held else "No event is held off the map.",
+        [_item(event) | {"problem": event["_held_back"].get("reason", "")} for event in held],
+    )
+
     signal_issues, signal_matches = facebook_signal_issues(
-        load_signals(SIGNALS_PATH), sources, active + pending, now_utc.astimezone(NY_TZ).date(),
+        load_signals(SIGNALS_PATH), sources, stored + pending, now_utc.astimezone(NY_TZ).date(),
         load_signal_dismissals(),
     )
     record(

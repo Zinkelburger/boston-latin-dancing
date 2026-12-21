@@ -11,7 +11,9 @@ judgment calls, and every one is a multiple-choice question:
 
 1. `refresh.sh --review` — scrape, ingest and archive without publishing or
    committing. The existing map stays intact until the review passes its checks.
-   A dirty checkout or failed refresh stops the run before the agent starts.
+   Files an earlier unfinished run left behind are saved in a local commit
+   first; any other change in the checkout, or a failed refresh, stops the run
+   before the agent starts.
 2. `scripts/weekly_review.py prepare` — verify every event against its
    source, check every link, cross-check each event's sources, and apply the
    fixes with one right answer (drop past queue rows, archive an event whose
@@ -29,9 +31,11 @@ judgment calls, and every one is a multiple-choice question:
    An address must geocode inside greater
    Boston. An invalid answer is refused with the reason.
 4. `scripts/weekly_review.py finish` — verify the final active events, check
-   links and run the doctor **before** the tripwire-guarded publish. Unanswered
-   questions, doctor blockers or broken links stop publication with exit 1;
-   the tripwire returns 2. An agent process failure also stops deployment.
+   links and run the doctor **before** the tripwire-guarded publish. An event
+   that still fails a check is held off the map and listed under "Needs you";
+   the rest publishes. Unanswered questions and whole-run blockers (a failed
+   scraper, stale Facebook evidence) stop publication with exit 1; the
+   tripwire returns 2. An agent process failure also stops deployment.
    `automation/logs/last-agent-summary.md` records the decisions and blockers.
 5. `commit_pipeline.sh` commits the pipeline-owned files (the one list, shared
    with `refresh.sh`) and pushes.
@@ -46,8 +50,8 @@ push produces a broken build, the host keeps serving the previous deploy;
 check the host dashboard.
 
 A blocked review preserves its local changes for inspection and leaves the
-published files untouched. It may leave a dirty tree, which intentionally blocks
-the next scheduled run. Resolve the reported issues through the event-store or
+published files untouched. The next scheduled run saves those changes in a local
+commit and starts over. To finish sooner, resolve the reported issues through the event-store or
 MCP APIs, resume the saved worklist with `review_next`, and run
 `python3 scripts/weekly_review.py finish` again. Commit/deploy only after it
 succeeds; do not delete queued records or commit unrelated edits to clear the gate.
@@ -114,6 +118,9 @@ UTC equivalents.
 
 - **Dirty tree** → `refresh.sh` refuses to run. It never stomps on
   in-progress manual work; fix the tree by hand.
+- **Nobody noticed a failure** → `.github/workflows/freshness.yml` runs daily on
+  GitHub and fails, which makes GitHub email you, once the last published check
+  is over 8 days old or the site lags behind the repo.
 - **Tripwire** → if the published live-event count drops below 70% of the
   previous run, `run_pipeline.py` restores the previous published files and
   exits 2, so nothing is committed. A failed scrape can't blank the site.

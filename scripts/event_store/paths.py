@@ -30,6 +30,9 @@ SOURCES_JSON = DATA_DIR / "sources.json"
 LOCATION_ALIASES_JSON = DATA_DIR / "location-aliases.json"
 
 PUBLIC_EVENTS_JSON = DATA_DIR / "events-published.json"
+# When every source was last checked, as of the last publish. Shown on the site
+# and watched by .github/workflows/freshness.yml.
+LAST_CHECKED_JSON = DATA_DIR / "last-checked.json"
 
 # The store-wide lock (see storage). The sidecar is <STORE_LOCK>.lock.
 STORE_LOCK = EVENTS_DIR / "store"

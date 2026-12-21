@@ -7,6 +7,7 @@ import { displayStartIso } from '@/lib/dates';
 import { offerFromCost } from '@/lib/offer';
 import MapView from './components/MapView';
 import { cleanDisplayText } from '@/lib/display-text';
+import { CHECKED_AT, formatCheckedOn } from '@/lib/last-checked';
 
 const events = (allEvents as DanceEvent[]).filter(e => !e.archived && !e.searchOnly && e.slug);
 
@@ -18,9 +19,9 @@ const events = (allEvents as DanceEvent[]).filter(e => !e.archived && !e.searchO
 const homeDescription =
   events.length >= 5
     ? `Every salsa and bachata night in Boston on one live map — ` +
-      `${events.length} socials, classes, and parties, checked every week.`
+      `${events.length} socials, classes, and parties. Last checked ${formatCheckedOn(CHECKED_AT)}.`
     : 'Where to dance salsa and bachata in Boston. A live map of Latin dance ' +
-      'socials, parties, and classes near you, checked every week.';
+      `socials, parties, and classes near you. Last checked ${formatCheckedOn(CHECKED_AT)}.`;
 
 export const metadata: Metadata = {
   title: {
@@ -89,7 +90,8 @@ export default function Home() {
       <h1 className="sr-only">Salsa &amp; Latin Dance Events in Boston This Week</h1>
       <p className="sr-only">
         Where to dance salsa and bachata in Boston. Find Latin dance socials, parties, and classes
-        happening tonight, this weekend, and all week. Checked every week.
+        happening tonight, this weekend, and all week. Listings last checked{' '}
+        {formatCheckedOn(CHECKED_AT)}.
       </p>
       <HomeJsonLd />
       <MapView />

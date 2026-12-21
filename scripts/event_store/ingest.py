@@ -19,7 +19,7 @@ from .locations import infer_location, is_out_of_area
 from .occurrences import last_occurrence, parse_aware
 from .series import trim_series_after
 from .sources import is_venue_schedule_record
-from .urls import event_url_list
+from .urls import dropped_url_list, event_url_list, url_key
 from .storage import (
     append_changelog,
     clear_stale_rejected,
@@ -28,6 +28,12 @@ from .storage import (
     queue_rejected,
     remove_from_active,
 )
+
+
+def _links_not_dropped(event: dict, stored: dict) -> list[str]:
+    """The incoming copy's links, less any a reviewer took off the stored one."""
+    dropped = {url_key(u) for u in dropped_url_list(stored)}
+    return [u for u in event_url_list(event) if url_key(u) not in dropped]
 
 
 @locked
@@ -180,7 +186,7 @@ def add_event(
             archived = archive[archive_idx]
             hold = archived.get("_archive_hold")
             if (hold == HOLD_CANCELLED
-                    or (hold == HOLD_NO_LINK and not event_url_list(event))
+                    or (hold == HOLD_NO_LINK and not _links_not_dropped(event, archived))
                     or (hold == HOLD_ENDED and not ended_hold_lifts(archived, event))):
                 return {
                     "status": "duplicate",

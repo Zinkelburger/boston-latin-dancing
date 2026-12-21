@@ -278,6 +278,8 @@ def merge_event(a: dict, b: dict) -> dict:
         "_verification_url",
         "_verification_attestation",
         "_location_override",
+        "_needs_manual_check",
+        "_reviewer_kept",
     ):
         if winner.get(key):
             merged[key] = winner[key]
@@ -334,11 +336,14 @@ def merge_event(a: dict, b: dict) -> dict:
         merged["_dropped_urls"] = sorted({url_key(u): u for u in dropped}.values())
         suppressed = {url_key(u) for u in dropped}
         # A URL the reviewer struck off stays off, however many re-scrapes
-        # hand it back. Only drop it while something still links the event —
-        # a record with no link at all is worse than a stale one.
-        remaining = [u for u in all_urls if url_key(u) not in suppressed]
-        if remaining:
-            all_urls = remaining
+        # hand it back, even when it was the only one. It used to come back in
+        # that case ("stale beats nothing"), so the July link taken off
+        # Saborcito's Dec 10 night on 2026-11-23 returned on 2026-11-26, failed
+        # verification again and blocked the week.
+        all_urls = [u for u in all_urls if url_key(u) not in suppressed]
+        if not all_urls:
+            merged["url"] = None
+            merged.pop("urls", None)
     if all_urls:
         primary = min(all_urls, key=lambda u: (url_rank(u), all_urls.index(u)))
         merged["url"] = primary

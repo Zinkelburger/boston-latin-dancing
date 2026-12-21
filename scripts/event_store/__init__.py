@@ -34,8 +34,11 @@ from .curation import (
     approve_rejected,
     dismiss_rejected,
     edit_event,
+    hold_back,
     reject_pending,
+    release_held_back,
     remove_active_event,
+    repoint_pending_candidates,
 )
 from .dedup import dedup_confidence, deduplicate, find_duplicate_in, merge_event
 from .ingest import add_event, ingest_scraped
@@ -72,11 +75,12 @@ __all__ = [
     "add_event", "add_source", "add_venue", "approve_pending", "approve_rejected",
     "archive_event", "archive_past_events", "block_event", "collapse_recurring_series",
     "dedup_confidence", "deduplicate", "dismiss_rejected", "edit_event", "edit_venue",
-    "expand_venues", "find_duplicate_in", "forget_known_duplicate",
+    "expand_venues", "find_duplicate_in", "forget_known_duplicate", "hold_back",
     "implausible_start_hour", "ingest_scraped", "last_occurrence", "list_known_duplicates",
     "load_active", "load_archive", "load_blocked", "load_pending", "load_rejected",
     "load_venue_conflicts", "load_venues", "merge_event", "preview_publish", "publish",
-    "publish_guarded", "reject_pending", "remove_active_event", "resolve_venue_conflict",
+    "publish_guarded", "reject_pending", "release_held_back", "remove_active_event",
+    "repoint_pending_candidates", "resolve_venue_conflict",
     "save_active", "save_archive", "save_blocked", "save_pending", "save_rejected",
     "store_lock", "unblock_event", "validate_venue_schedule",
 ]

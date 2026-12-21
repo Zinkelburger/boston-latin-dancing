@@ -653,8 +653,41 @@ def _verifiable_alternate(event: dict) -> Optional[str]:
     return None
 
 
+# How long a reviewer's "keep it as listed" stands before the check is believed again.
+REVIEWER_KEPT_DAYS = 30
+
+
+def reviewer_kept_marker(event: dict, status: str, note: str) -> dict:
+    """Record that a reviewer saw this check result and kept the event as is."""
+    return {"status": status, "note": note, "fingerprint": event_fingerprint(event),
+            "at": datetime.now(timezone.utc).isoformat()}
+
+
+def _honour_reviewer(event: dict, entry: dict) -> dict:
+    """The same finding a reviewer already overruled is not a new problem.
+
+    "Keep ours" used to leave the event failing verification, so the answer
+    itself blocked the publish. Any other finding, or an edit to the event's
+    facts, voids the ruling.
+    """
+    kept = event.get("_reviewer_kept")
+    if not isinstance(kept, dict) or kept.get("status") != entry.get("status"):
+        return entry
+    at = parse_date(kept.get("at") or "")
+    if (kept.get("fingerprint") != event_fingerprint(event) or at is None
+            or datetime.now(timezone.utc) - at.astimezone(timezone.utc)
+            > timedelta(days=REVIEWER_KEPT_DAYS)):
+        return entry
+    return {**entry, "status": "reachable_only",
+            "notes": f"Reviewer kept it as listed ({kept['status']}): {kept.get('note', '')}"}
+
+
 def verify_event(event: dict) -> dict:
     """Verify a single event. Returns a report entry."""
+    return _honour_reviewer(event, _check_event(event))
+
+
+def _check_event(event: dict) -> dict:
     attestation = _fresh_attestation(event)
     if attestation:
         return {

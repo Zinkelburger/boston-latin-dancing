@@ -88,14 +88,31 @@ def test_putting_a_link_back_overrides_the_removal(store):
     assert not stored.get("_dropped_urls")
 
 
-def test_event_is_never_left_with_no_link_at_all(store):
-    """Suppression yields to the last link standing — stale beats nothing."""
+def test_the_only_link_stays_removed_too(store):
+    """Saborcito @ El Barco: July's link came off its Dec 10 night on 2026-11-23,
+    the next scrape handed it back, and it blocked the week of 2026-11-26."""
     store.save_active([_event(url=DEAD, urls=[])])
     store.edit_event("rueda-in-the-pahk", {"url": None})
 
     store.add_event(_event(url=DEAD, urls=[]), skip_latin_check=True)
+    [stored] = store.load_active()
+    assert urls.event_url_list(stored) == []
 
-    assert store.load_active()[0]["url"] == DEAD
+    store.add_event(_event(url=GOOD, urls=[]), skip_latin_check=True)   # a new link still lands
+    [stored] = store.load_active()
+    assert stored["url"] == GOOD
+
+
+def test_a_no_link_hold_is_not_lifted_by_the_link_that_was_removed(store):
+    from event_store.archive import HOLD_NO_LINK
+    store.save_active([_event(url=DEAD, urls=[])])
+    store.edit_event("rueda-in-the-pahk", {"url": None})
+    store.archive_event("rueda-in-the-pahk", reason="wrong night's link", hold=HOLD_NO_LINK)
+
+    store.add_event(_event(url=DEAD, urls=[]), skip_latin_check=True)
+    assert store.load_active() == []
+    store.add_event(_event(url=GOOD, urls=[]), skip_latin_check=True)
+    assert [e["url"] for e in store.load_active()] == [GOOD]
 
 
 def test_unrelated_edits_do_not_drop_links(store):

@@ -8,6 +8,7 @@ import type { Feature, FeatureCollection, Point } from 'geojson';
 
 import type { DanceEvent, DanceStyle, PageEvent } from '@/types/event';
 import { STYLE_COLORS } from '@/lib/constants';
+import { CHECKED_AT, formatCheckedOn } from '@/lib/last-checked';
 import FilterBar from './FilterBar';
 import EventPopup from './EventPopup';
 import SearchBar from './SearchBar';
@@ -397,6 +398,9 @@ export default function MapView({ pageEvent }: { pageEvent?: PageEvent } = {}) {
             onClick={handleClick}
             onLoad={() => setMapReady(true)}
           />
+          <p className="checked-on checked-on-map">
+            Listings checked {formatCheckedOn(CHECKED_AT)}
+          </p>
         </div>
       ) : (
         <div className="flex-1 overflow-hidden">

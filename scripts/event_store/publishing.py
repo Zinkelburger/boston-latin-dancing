@@ -7,6 +7,7 @@ from datetime import datetime
 from typing import Optional
 
 import atomic_io
+import scraper_utils
 import source_signal
 from atomic_io import CorruptJSONError
 from recurrence_utils import NY_TZ, recurrence_label
@@ -14,7 +15,7 @@ from recurrence_utils import NY_TZ, recurrence_label
 from . import paths, sources, storage
 from .classify import derive_special, enrich_event
 from .dedup import deduplicate
-from .occurrences import implausible_start_hour
+from .occurrences import implausible_start_hour, parse_aware
 from .series import collapse_recurring_series, roll_series_forward
 from .slugs import resolve_slug_collisions, slugify
 from .storage import log
@@ -74,7 +75,7 @@ def _compute_publish(*, enrich_missing: bool = True, record_dedup_log: bool = Tr
     # stale active row survived (e.g. before the source was demoted).
     active = [
         e for e in storage.load_active()
-        if e.get("source") not in unreliable_sources
+        if e.get("source") not in unreliable_sources and not e.get("_held_back")
     ]
     venue_events = expand_venues()
 
@@ -173,6 +174,18 @@ def preview_publish() -> dict:
         return _compute_publish(enrich_missing=False, record_dedup_log=False)
 
 
+def sources_checked_at() -> Optional[str]:
+    """The moment since which every running source has been checked: the oldest
+    of their last runs. Not the time of the publish, which says nothing about
+    the listings: republishing month-old data must not make it look fresh."""
+    health = scraper_utils.load_scrape_health()
+    runs = [parse_aware((health.get(source_id) or {}).get("last_run") or "")
+            for source_id, _ in scraper_utils.scraper_commands()]
+    if not runs or None in runs:
+        return None
+    return min(runs).astimezone(NY_TZ).isoformat(timespec="seconds")
+
+
 def _commit_publish(art: dict) -> dict:
     """Write a computed publish to disk and report on it (stderr only)."""
     published = art["published"]
@@ -201,6 +214,9 @@ def _commit_publish(art: dict) -> dict:
         log(f"  📅 {len(art['rolled'])} recurring series rolled forward to their next occurrence")
 
     atomic_io.write_json(paths.PUBLIC_EVENTS_JSON, published)
+    checked_at = sources_checked_at()
+    if checked_at:
+        atomic_io.write_json(paths.LAST_CHECKED_JSON, {"checkedAt": checked_at})
 
     # Record this run's URLs and re-point any that this publish just retired.
     # Every publish path goes through here — the pipeline's and the agent's —

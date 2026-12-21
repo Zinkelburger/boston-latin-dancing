@@ -2,6 +2,7 @@
 removing active ones, and editing an event by hand."""
 
 import json
+from datetime import datetime, timezone
 
 import scraper_utils
 
@@ -9,6 +10,7 @@ from . import storage
 from .archive import merge_into_archived
 from .blocklist import add_to_blocked
 from .classify import special_edition_mismatch, validate_event
+from .dedup import find_duplicate_in
 from .ingest import add_event
 from .known_duplicates import forget_known_duplicate, known_duplicate_verdict, persist_known_duplicate
 from .storage import append_changelog, locked, queue_rejected
@@ -290,3 +292,74 @@ def edit_event(event_id: str, updates: dict) -> dict:
     storage.save_active(active)
     append_changelog("edit", event_id, json.dumps(updates))
     return {"status": "updated", "event": active[idx]}
+
+
+@locked
+def repoint_pending_candidates() -> list[dict]:
+    """Give every queued possible duplicate a counterpart that still exists.
+
+    Ingest queues a lookalike against an active record's id, and a later file
+    in the same run can merge that record into another source's copy, which
+    retires the id. The row then points at nothing: no question could be built
+    for it, and it sat in pending blocking every publish (2026-11-26: Noise's
+    Dec 12 party, queued against the Posh copy just before that merged into
+    the Sensualeros one). Match it again; with no match left it is a new event.
+    """
+    pending = storage.load_pending()
+    active = storage.load_active()
+    known = {e.get("id") for e in active + storage.load_archive()}
+    moved = []
+    for i, stored in enumerate(pending):
+        old = stored.get("_dedup_candidate_of")
+        if not old or old in known:
+            continue
+        event = _without(stored, _PENDING_MARKERS)
+        match = find_duplicate_in(event, active)
+        if match is not None:
+            existing = active[match[0]]
+            event["_dedup_candidate_of"] = existing["id"]
+            event["_dedup_confidence"] = match[1]
+            event["_dedup_reason"] = stored.get("_dedup_reason", "")
+        else:
+            event["_quarantined_new"] = True
+            event["_quarantined_at"] = datetime.now(timezone.utc).isoformat()
+        pending[i] = event
+        now = event.get("_dedup_candidate_of")
+        append_changelog("repoint_pending", event["id"], f"{old} is gone; now {now or 'a new event'}")
+        moved.append({"id": event["id"], "name": event.get("name", ""), "was": old, "now": now})
+    if moved:
+        storage.save_pending(pending)
+    return moved
+
+
+@locked
+def hold_back(reasons: dict[str, str]) -> list[dict]:
+    """Keep these active events off the map without archiving them.
+
+    One event nobody could settle must not stop every other event's update.
+    A held event stays in active (so sources keep refreshing it) but publish
+    skips it, until release_held_back() at the start of the next review.
+    """
+    active = storage.load_active()
+    held = []
+    for event in active:
+        reason = reasons.get(event.get("id"))
+        if reason is None or event.get("_held_back"):
+            continue
+        event["_held_back"] = {"reason": reason, "at": datetime.now(timezone.utc).isoformat()}
+        append_changelog("hold_back", event["id"], reason)
+        held.append({"id": event["id"], "name": event.get("name", ""),
+                     "startDate": event.get("startDate", ""), "reason": reason})
+    if held:
+        storage.save_active(active)
+    return held
+
+
+@locked
+def release_held_back() -> list[str]:
+    """Clear every hold, so this week's checks decide afresh."""
+    active = storage.load_active()
+    ids = [e["id"] for e in active if e.pop("_held_back", None)]
+    if ids:
+        storage.save_active(active)
+    return ids

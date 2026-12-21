@@ -1,0 +1,19 @@
+name: Map freshness
+
+# Emails (GitHub's own "workflow failed" notice) when the weekly review has
+# stopped publishing. See scripts/check_freshness.py.
+on:
+  schedule:
+    - cron: '0 14 * * *' # every day, 9 or 10 AM in Boston
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  freshness:
+    name: The map is up to date
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_freshness.py

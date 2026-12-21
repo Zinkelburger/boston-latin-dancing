@@ -17,6 +17,7 @@ import {
   occurrencesInRange,
   shouldShowNextOccurrence,
 } from '@/lib/recurrences';
+import { CHECKED_AT, formatCheckedOn } from '@/lib/last-checked';
 import ShareButton from './ShareButton';
 import MetaRow from './MetaRow';
 import FilterBar from './FilterBar';
@@ -187,6 +188,7 @@ export default function FeedView({
             {trimmed ? 'No events match your search.' : 'No events match your filters.'}
           </div>
         )}
+        <p className="checked-on checked-on-feed">Listings checked {formatCheckedOn(CHECKED_AT)}</p>
       </div>
     </div>
   );

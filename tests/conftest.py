@@ -58,6 +58,7 @@ def _isolate_store(tmp_path, monkeypatch):
     monkeypatch.setattr(paths, "SCRAPED_DIR", scraped_dir)
     monkeypatch.setattr(paths, "KNOWN_DUPLICATES_JSON", tmp_path / "known_duplicates.json")
     monkeypatch.setattr(paths, "PUBLIC_EVENTS_JSON", tmp_path / "events-published.json")
+    monkeypatch.setattr(paths, "LAST_CHECKED_JSON", tmp_path / "last-checked.json")
 
     monkeypatch.setattr(sr, "REGISTRY_PATH", tmp_path / "slug-registry.json")
     monkeypatch.setattr(sr, "PUBLISHED", tmp_path / "events-published.json")

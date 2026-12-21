@@ -50,6 +50,7 @@ from event_store import (  # noqa: E402
     block_event,
     dismiss_rejected,
     edit_event,
+    hold_back,
     load_active,
     load_archive,
     load_blocked,
@@ -59,12 +60,15 @@ from event_store import (  # noqa: E402
     preview_publish,
     publish_guarded,
     reject_pending,
+    release_held_back,
+    repoint_pending_candidates,
     resolve_venue_conflict,
     store_lock,
 )
 from event_store import paths, storage  # noqa: E402
 from event_store.archive import HOLD_CANCELLED, HOLD_ENDED, HOLD_NO_LINK  # noqa: E402
 from event_store.series import trim_series_after  # noqa: E402
+from event_store.venue_conflicts import write_venue_conflicts  # noqa: E402
 from dedup_report import report as duplicate_report  # noqa: E402
 from event_store.classify import derive_special, looks_like_class, special_edition_mismatch  # noqa: E402
 from event_store.dedup import find_lookalikes, merge_event  # noqa: E402
@@ -670,7 +674,7 @@ def broken_link_items(still_broken: set[str], active: list[dict]) -> list[dict]:
         choices = {
             "set_link": "Found a working page for this event: give it in `url` (checked before use).",
             "remove_link": "No working page exists. The event stays, without a link.",
-            "flag_manual": "Cannot tell. A human checks it; explain in note.",
+            "flag_manual": "Cannot tell. Off the map until a human checks it; explain in note.",
         }
         if not _is_series(event):
             choices["archive"] = "The event itself is gone (the page died because it was cancelled)."
@@ -698,10 +702,13 @@ def source_conflict_items(cross_report: dict, active_by_id: dict) -> list[dict]:
                 "Usually one link is for a different night of the same series.",
                 {"event": card(event), "links": claims},
                 {"drop_link": "One link is for a different night. Give it in `url`; it is removed "
-                              "from this event.",
+                              "from this event, even if it is the only one. With no link left, a "
+                              "trusted calendar's event stays on the map without one and any other "
+                              "comes off until its source lists a new link.",
                  "use_date_from": "Our date is wrong. Give the link that is right in `url`; the event "
                                   "moves to that link's date (one-off events only).",
-                 "flag_manual": "Cannot tell which is right. A human checks it; explain in note."},
+                 "flag_manual": "Cannot tell which is right. Off the map until a human checks it; "
+                                "explain in note."},
                 {"drop_link": {"url": "one of evidence.links[].url"},
                  "use_date_from": {"url": "one of evidence.links[].url"}},
                 key=f"{event['id']}:date"))
@@ -804,13 +811,26 @@ def build_worklist(verification: list[dict], link_report: dict, cross_report: di
     }
 
 
+def repoint_orphans() -> list[dict]:
+    return [{"action": "matched a queued duplicate again (its counterpart had merged away)",
+             "event": row["name"], "now": row["now"] or "asked about as a new event"}
+            for row in repoint_pending_candidates()]
+
+
+def refresh_venue_conflicts() -> None:
+    """The conflict questions read the queue the last publish wrote, which knows
+    nothing of events that arrived since or were held back from it."""
+    write_venue_conflicts(preview_publish()["venue_report"])
+
+
 def prepare(run_checks: bool = True) -> dict:
     """Run every deterministic check and fix, then write the worklist."""
     import check_links
     import cross_check
     import verify_events
 
-    auto = drop_past_pending()
+    release_held_back()
+    auto = drop_past_pending() + repoint_orphans()
 
     verification: list[dict] = []
     link_report: dict = {}
@@ -828,6 +848,7 @@ def prepare(run_checks: bool = True) -> dict:
     if run_checks:
         cross_report = cross_check.run(load_active())
         atomic_io.write_json(cross_check.REPORT_PATH, cross_report)
+        refresh_venue_conflicts()
 
     worklist = build_worklist(verification, link_report, cross_report, auto, still_broken)
     save_worklist(worklist)
@@ -1107,9 +1128,22 @@ def _apply_facebook_signal(item: dict, choice: str, params: dict) -> dict:
     return {"status": result["status"], "event_id": _landed_id(result)}
 
 
-def _flag_manual(event_id: str, reason: str) -> None:
-    edit_event(event_id, {"_needs_manual_check": {
-        "reason": reason, "flagged_at": datetime.now(timezone.utc).isoformat()}})
+def _flag_manual(event_id: str, reason: str, off_map: bool = False) -> None:
+    """Hand the event to a human. ``off_map``: the reviewer could not tell what
+    is true, so visitors do not see it until someone clears the flag."""
+    flag = {"reason": reason, "flagged_at": datetime.now(timezone.utc).isoformat()}
+    if off_map:
+        flag["off_map"] = True
+    edit_event(event_id, {"_needs_manual_check": flag})
+
+
+def _keep_as_listed(event_id: str, status: str, note: str) -> None:
+    """The reviewer saw this check result and overruled it, so finish must not
+    count the same result as a new problem."""
+    from verify_events import reviewer_kept_marker
+
+    edit_event(event_id, {"_reviewer_kept":
+                          reviewer_kept_marker(_find(load_active(), event_id), status, note)})
 
 
 def _require_note(params: dict) -> str:
@@ -1149,6 +1183,7 @@ def _apply_date_mismatch(item: dict, choice: str, params: dict) -> dict:
         # nothing of ours to remove; only a person can settle it.
         _flag_manual(event["id"], f"source says {item['evidence'].get('source_date')}, we list "
                                   f"{item['evidence'].get('our_date')}: {note}")
+        _keep_as_listed(event["id"], "date_mismatch", note)
         return {"status": "kept; flagged for a human"}
     # Our date is right, so the page stating another date is not this night's
     # page. Left attached, the event fails verification at finish and the whole
@@ -1160,6 +1195,11 @@ def _apply_date_mismatch(item: dict, choice: str, params: dict) -> dict:
     if params.get("url"):
         _set_primary_link(_find(load_active(), event["id"]), params["url"])
         return {"status": "kept; link replaced", "removed": stale, "url": params["url"]}
+    return _settle_after_removal(event, stale, note)
+
+
+def _settle_after_removal(event: dict, stale: str, note: str) -> dict:
+    """A link for another night is gone; decide what an event left with none does."""
     if event_url_list(_find(load_active(), event["id"])):
         return {"status": "kept; stale link removed", "removed": stale}
     if scraper_utils.publishes_without_link(event.get("source")):
@@ -1202,7 +1242,7 @@ def _apply_location_mismatch(item: dict, choice: str, params: dict) -> dict:
     if choice == "use_source_location":
         edit_event(event["id"], _locate(event, item["evidence"].get("source_location") or ""))
         return {"status": "moved"}
-    _require_note(params)
+    _keep_as_listed(event["id"], "location_mismatch", _require_note(params))
     return {"status": "kept"}
 
 
@@ -1210,7 +1250,11 @@ def _apply_cancelled(item: dict, choice: str, params: dict) -> dict:
     event = _find(load_active(), item["subject"])
     if choice == "archive":
         return archive_event(event["id"], reason="cancelled per source", hold=HOLD_CANCELLED)
-    _flag_manual(event["id"], f"source looked cancelled or gone, reviewer kept it: {_require_note(params)}")
+    note = _require_note(params)
+    _flag_manual(event["id"], f"source looked cancelled or gone, reviewer kept it: {note}")
+    for status in ("cancelled", "page_gone"):
+        if event.get("_verified_status") == status:
+            _keep_as_listed(event["id"], status, note)
     return {"status": "kept; flagged for a human"}
 
 
@@ -1255,8 +1299,9 @@ def _apply_broken_link(item: dict, choice: str, params: dict) -> dict:
         return {"status": "link removed"}
     if choice == "archive":
         return archive_event(event["id"], reason="link dead, event gone", hold=HOLD_CANCELLED)
-    _flag_manual(event["id"], f"dead link {item['evidence']['dead_link']}: {_require_note(params)}")
-    return {"status": "flagged for a human"}
+    _flag_manual(event["id"], f"dead link {item['evidence']['dead_link']}: {_require_note(params)}",
+                 off_map=True)
+    return {"status": "off the map; flagged for a human"}
 
 
 def _claim(item: dict, url: Optional[str]) -> dict:
@@ -1270,14 +1315,15 @@ def _claim(item: dict, url: Optional[str]) -> dict:
 def _apply_link_date_conflict(item: dict, choice: str, params: dict) -> dict:
     event = _find(load_active(), item["subject"])
     if choice == "flag_manual":
-        _flag_manual(event["id"], f"links disagree on the date: {_require_note(params)}")
-        return {"status": "flagged for a human"}
+        _flag_manual(event["id"], f"links disagree on the date: {_require_note(params)}", off_map=True)
+        return {"status": "off the map; flagged for a human"}
     claim = _claim(item, params.get("url"))
     if choice == "drop_link":
-        if len(event_url_list(event)) < 2:
-            raise Refused("that is the event's only link; answer flag_manual instead.")
+        # Its only link can be the wrong one (2026-11-26: Saborcito @ El Barco).
+        # Refusing that left flag_manual as the only answer, which blocked the week.
         _drop_link(event, claim["url"])
-        return {"status": "link removed", "url": claim["url"]}
+        return _settle_after_removal(event, claim["url"],
+                                     (params.get("note") or "").strip() or "links disagree on the date")
     if _is_series(event):
         raise Refused("a recurring series keeps its schedule; answer drop_link or flag_manual.")
     if not claim.get("says_date"):
@@ -1419,7 +1465,8 @@ _KIND_HEADINGS = [
 ]
 
 
-def render_summary(worklist: dict, publish: dict, doctor: Optional[dict]) -> str:
+def render_summary(worklist: dict, publish: dict, doctor: Optional[dict],
+                   links: Optional[dict] = None) -> str:
     today = datetime.now(NY_TZ).strftime("%Y-%m-%d")
     items = worklist.get("items", [])
     human = worklist.get("for_the_human", {})
@@ -1443,6 +1490,15 @@ def render_summary(worklist: dict, publish: dict, doctor: Optional[dict]) -> str
         needs.append(f"- **{item['title']}** ({item['kind'].replace('_', ' ')}): not answered")
     for m in human.get("manual_checks", []):
         needs.append(f"- **{m.get('name')}**: {m.get('reason')}")
+    for row in (doctor or {}).get("checks", {}).get("held_back", {}).get("items", []):
+        needs.append(f"- **{row.get('name') or row.get('id')}** is off the map until settled: "
+                     f"{row.get('problem')}")
+    for row in (links or {}).get("broken", []):
+        # Event links are fixed or held above; these are a venue's or source's
+        # own page, no reason to hold back every event's update.
+        where = [w for w in row.get("appears_in", []) if not w.startswith("event: ")]
+        if where:
+            needs.append(f"- Dead link {row['url']} ({row.get('note', '')}) on {', '.join(where)}")
     for u in human.get("unverified", []):
         needs.append(f"- **{u['event']}** ({u['status']}): {u['notes']}")
     if doctor:
@@ -1540,10 +1596,15 @@ def recheck(run_checks: bool = True) -> dict:
         auto += attach_links_we_hold(report)
         report = atomic_io.read_json(verify_events.REPORT_PATH, default=[])
     auto += park_skipped(worklist)
+    auto += repoint_orphans()
+    if run_checks:
+        refresh_venue_conflicts()
     active = load_active()
+    pending = load_pending()
     active_by_id = {e["id"]: e for e in active if not e.get("_needs_manual_check")}
     items, notes = verification_items(report, active_by_id)
-    items += active_duplicate_items(active)
+    items += active_duplicate_items(active) + venue_conflict_items()
+    items += new_event_items(pending, active) + possible_duplicate_items(pending)
     asked = {i["id"] for i in worklist.get("items", [])}
     new = [i for i in items if i["id"] not in asked]
     worklist.setdefault("items", []).extend(new)
@@ -1554,10 +1615,79 @@ def recheck(run_checks: bool = True) -> dict:
             "done_automatically": len(auto)}
 
 
+def park_undecided() -> list[dict]:
+    """Every question is answered, yet a row is still in pending: it was never
+    asked about, or its answer did not land. It is not on the map either way,
+    so it waits in the rejected queue and is asked about next week."""
+    done = []
+    with store_lock():
+        for event in load_pending():
+            why = "the review ended without a decision on it"
+            clean = {k: v for k, v in event.items() if not k.startswith(("_dedup", "_quarantined"))}
+            storage.queue_rejected(clean, why, review_type="skipped_review")
+            append_changelog("reject", event["id"], why)
+            done.append({"action": "left off the map, asked about next week",
+                         "event": event.get("name", ""), "why": why})
+        if done:
+            storage.save_pending([])
+    return done
+
+
+# Doctor checks whose items are single events. Anything else it blocks on (a
+# failed scraper, stale Facebook evidence, the tripwire) is about the whole run.
+_PER_EVENT_CHECKS = ("verification", "coordinates", "publish_coordinates", "start_hours",
+                     "active_duplicates", "venue_conflicts")
+
+
+def hold_back_blocked(doctor: dict) -> list[dict]:
+    """Hold back just the events the doctor blocks on.
+
+    Six of the seven blocked weeks between 2026-10-06 and 2026-11-26 came down
+    to one to five events, while every other event's update waited with them.
+    The publish tripwire still stops a run that would hold back too many.
+    """
+    live = {e.get("id") for e in atomic_io.read_json(paths.PUBLIC_EVENTS_JSON, default=[])
+            if not e.get("archived")}
+    reasons: dict[str, str] = {}
+    for name in _PER_EVENT_CHECKS:
+        check = doctor.get("checks", {}).get(name, {})
+        if check.get("status") != "blocker":
+            continue
+        for row in check.get("items", []):
+            if name == "active_duplicates":
+                # Keep whichever of the pair visitors already see.
+                a, b = row.get("a_id"), row.get("b_id")
+                event_id = a if b in live and a not in live else b
+                why = f"looks like a copy of {row.get('a_name') if event_id == b else row.get('b_name')}"
+            else:
+                event_id = row.get("id")
+                why = f"{name.replace('_', ' ')}: {row.get('problem') or check.get('message', '')}"
+                if row.get("notes"):
+                    why += f" ({row['notes']})"
+            reasons.setdefault(event_id, why)
+    return hold_back(reasons)
+
+
+def hold_back_flagged() -> None:
+    hold_back({e["id"]: f"waiting for a human: {e['_needs_manual_check'].get('reason', '')}"
+               for e in load_active()
+               if isinstance(e.get("_needs_manual_check"), dict)
+               and e["_needs_manual_check"].get("off_map")})
+
+
+def hold_back_dead_links(link_report: dict) -> list[dict]:
+    """A link that died since prepare: swap or shed it, else hold its event."""
+    fixes, still = fix_dead_links(link_report)
+    hold_back({e["id"]: f"dead link: {e['url']}" for e in load_active()
+               if e.get("url") and url_key(e["url"]) in still})
+    return fixes
+
+
 def finish(run_checks: bool = True) -> int:
     worklist = load_worklist()
     doctor = None
     reason = None
+    links: dict = {}
     if not WORKLIST_PATH.exists():
         reason = "No prepared worklist; run prepare first."
     elif any(not i.get("answer") and not i.get("skipped") for i in worklist.get("items", [])):
@@ -1572,19 +1702,24 @@ def finish(run_checks: bool = True) -> int:
         verify_events.verify_all()
         # Check what this publish would ship, not the last published file,
         # or a link fixed since then blocks the publish that ships the fix.
+        worklist.setdefault("auto_actions", []).extend(park_undecided())
+        hold_back_flagged()
         links = check_links.check_all(only_live=True, events=preview_publish()["published"])
         atomic_io.write_json(check_links.REPORT_PATH, links)
+        worklist["auto_actions"].extend(hold_back_dead_links(links))
         doctor = run_doctor()
+        # Holding one event can expose another (its twin, the venue's own
+        # night), so look again; each pass must hold something new to go on.
+        while not doctor.get("ok") and hold_back_blocked(doctor):
+            doctor = run_doctor()
         if not doctor.get("ok"):
             reason = "Doctor blockers remain; resolve them before publishing."
-        elif links.get("broken"):
-            reason = "Broken links remain; resolve them before publishing."
     publish = {"blocked": True, "message": reason} if reason else publish_guarded()
     if reason and doctor and doctor.get("checks", {}).get("publish_tripwire", {}).get("status") == "blocker":
         publish["tripped"] = True
         publish["message"] = doctor["checks"]["publish_tripwire"]["message"]
     SUMMARY_PATH.parent.mkdir(parents=True, exist_ok=True)
-    SUMMARY_PATH.write_text(render_summary(worklist, publish, doctor), encoding="utf-8")
+    SUMMARY_PATH.write_text(render_summary(worklist, publish, doctor, links), encoding="utf-8")
     print(SUMMARY_PATH.read_text(encoding="utf-8"))
     return 2 if publish.get("tripped") else 1 if publish.get("blocked") else 0
 

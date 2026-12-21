@@ -51,11 +51,18 @@ step() { # step <kind> <command...>: run, streaming output into the log; returns
 emit phase "start"
 emit info "model: $MODEL"
 
-# A failed/dirty refresh is not permission to edit or deploy the existing tree.
-# Check even with BLD_SKIP_REFRESH, which only skips fetching sources.
+# A run that could not publish leaves its answers uncommitted. Save them and
+# carry on: refusing here meant one blocked week blocked every week after it
+# (2026-12-02, 12-09 and 12-16 all stopped on what 11-26 left behind). Anyone
+# else's changes still stop the run. Check even with BLD_SKIP_REFRESH, which
+# only skips fetching sources.
 if [[ -n "$(git status --porcelain)" ]]; then
-  emit warning "working tree dirty; resolve or commit the existing changes before reviewing"
-  emit phase "done"; emit exit 1; exit 1
+  if step recover automation/commit_pipeline.sh --recover; then
+    emit info "saved what the last unfinished review left behind; starting fresh"
+  else
+    emit warning "working tree has changes that are not the pipeline's; commit or stash them before reviewing"
+    emit phase "done"; emit exit 1; exit 1
+  fi
 fi
 
 if [[ "${BLD_SKIP_REFRESH:-0}" != "1" ]]; then
@@ -129,11 +136,11 @@ else
   STATUS=1
 fi
 
-# refresh.sh refuses to run on a dirty tree, so anything left modified would
-# silently skip next week's refresh. Say so where the tray shows it.
+# The next run saves the pipeline's own leftovers and starts over; anything
+# else left modified would stop it. Say so where the tray shows it.
 DIRTY="$(git status --porcelain --untracked-files=no)"
 if [[ -n "$DIRTY" ]]; then
-  emit warning "working tree left dirty; next refresh will refuse to run: $(echo "$DIRTY" | tr '\n' ' ')"
+  emit warning "uncommitted changes left for the next run to pick up: $(echo "$DIRTY" | tr '\n' ' ')"
 fi
 
 emit phase "done"
