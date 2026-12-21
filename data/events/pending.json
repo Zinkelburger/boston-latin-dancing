@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "noise-boston-fb-20261212-0",
+    "name": "🔥 Tribute to Colombian Salsa | Salsa and Bachata live 🔥",
+    "startDate": "2026-12-12T21:00:00-05:00",
+    "endDate": "2026-12-13T02:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "",
+    "lat": null,
+    "lng": null,
+    "description": "A Tribute to Colombian Salsa This December 12th, we’re closing out the year with NOISE’s last party! Featuring special guest from Colombia, MAYA, alongside DJ Jhei, DJ Bat, DJ Cata",
+    "url": "https://www.facebook.com/events/1953069875667408/",
+    "styles": [
+      "bachata",
+      "salsa"
+    ],
+    "cost": null,
+    "recurring": false,
+    "source": "noise-boston-fb",
+    "_dedup_candidate_of": "posh-noise-tribute-to-colombian-salsa",
+    "_dedup_confidence": "review",
+    "_dedup_reason": "word_overlap(4/5)+within_24h+same_day"
+  }
+]

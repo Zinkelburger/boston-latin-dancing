@@ -5836,5 +5836,54 @@
       "https://www.nextlevelfusiondance.com/event-details/egleston-park-summer-socials-2026-07-19-14-00",
       "https://www.nextlevelfusiondance.com/event-details/egleston-park-summer-socials-2026-09-20-14-00"
     ]
+  },
+  {
+    "id": "CF5D1446-DDDF-4E34-8839-0AEF6F4EBB53",
+    "name": "Salsa y Control Nov 22nd Vinyl Jam Social",
+    "startDate": "2026-11-22T23:30:00+00:00",
+    "endDate": "2026-11-23T03:00:00+00:00",
+    "dayOfWeek": "Sunday",
+    "location": "Salsa y Control Dance Studio",
+    "lat": 42.3527,
+    "lng": -71.1318,
+    "description": "Celebrating Salsa Dance & Salsa Music Culture in Boston! \n🔹\nWe cater to the vintage sound of vinyl and tunes that will make you dance and be creative on the dance floor. An all Salsa Social with rhythms that make our Salsa music so unique: Mambo, Cha Cha Cha, Pachanga, Guaguanco and more. From Classics to the newest music out there. Get your shoes ready to Jam 💃🕺\n\nDJ Sonerito Andres\n(Special appearances by DJ Johnny G, DJ Rob Suave, DJ D Martinez, DJ Eddie Tunez, DJ Walter, Black Mamba)\n\n🔹Sunday, Nov 22nd, 6:30-10pm \n🔹$15 Cash or Venmo at the door\n📍Salsa y Control Dance Studio, Suite 13A (2nd floor) 161 Harvard Ave,  Allston",
+    "url": "https://facebook.com/events/s/salsa-y-control-nov-22nd-vinyl/2046963219351697/",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$15",
+    "recurring": false,
+    "source": "beatrice-calendar",
+    "_big_event_reviewed": true,
+    "_verified_at": "2026-11-23T22:01:58.360525+00:00",
+    "_verified_status": "confirmed",
+    "_verified_notes": "Facebook preview matches (date checked); by Salsa y Control Dance Studio and 2 others",
+    "_verification_url": "https://facebook.com/events/s/salsa-y-control-nov-22nd-vinyl/2046963219351697/",
+    "archivedAt": "2026-11-26T13:47:08.246532+00:00"
+  },
+  {
+    "id": "2C78BA97-F66C-4E3E-B4AB-1C326CDA2E0B",
+    "name": "Bachata de Cabaret & Salsa Sin Limites",
+    "startDate": "2026-11-23T01:00:00+00:00",
+    "endDate": "2026-11-23T06:00:00+00:00",
+    "dayOfWeek": "Sunday",
+    "location": "Dublin House, 7 Stoughton St, Dorchester, MA 02125, United States",
+    "lat": 42.3167225,
+    "lng": -71.064809,
+    "description": "¡Una noche presencial para bailar bachata de cabaret y salsa sin límites, con ritmo, sabor y mucha diversión!\n¡Prepárate para Bachata de Cabaret & Salsa Sin Limites! Vive una experiencia presencial llena de ritmo y sabor. ¡Ven a disfrutar de la música y el baile!\n\nSource: https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
+    "url": "https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
+    "styles": [
+      "bachata",
+      "salsa"
+    ],
+    "cost": null,
+    "recurring": false,
+    "source": "beatrice-calendar",
+    "_big_event_reviewed": true,
+    "_verified_at": "2026-11-23T22:01:58.813593+00:00",
+    "_verified_status": "reachable_only",
+    "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
+    "_verification_url": "https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
+    "archivedAt": "2026-11-26T13:47:08.246532+00:00"
   }
 ]

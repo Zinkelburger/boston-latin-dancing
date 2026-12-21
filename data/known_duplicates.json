@@ -388,5 +388,17 @@
     "id_b": "oamp8r1ahk6fqpc054r4be2mts@google.com",
     "verdict": "same",
     "reviewed_at": "2026-11-23T21:57:22.400805+00:00"
+  },
+  {
+    "id_a": "eb-2005476075929",
+    "id_b": "jtba0r4867cg4gpns31u6mk9as@google.com",
+    "verdict": "same",
+    "reviewed_at": "2026-11-26T13:48:18.499077+00:00"
+  },
+  {
+    "id_a": "eb-2005035089928",
+    "id_b": "lous-41c375b1",
+    "verdict": "same",
+    "reviewed_at": "2026-11-26T13:51:34.806774+00:00"
   }
 ]

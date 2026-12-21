@@ -1,13 +1,22 @@
 {
-  "checked_at": "2026-11-23T22:02:03.466502+00:00",
+  "checked_at": "2026-11-26T13:52:36.862180+00:00",
   "scope": "live",
   "totals": {
-    "urls": 64,
-    "ok": 63,
+    "urls": 63,
+    "ok": 62,
     "broken": 0,
     "unverifiable": 1
   },
-  "needs_manual_check": [],
+  "needs_manual_check": [
+    {
+      "id": "C77130B0-73C6-4597-9875-A786F4EA78D4",
+      "name": "Saborcito @ El Barco - Salsa/Bachata Night",
+      "startDate": "2026-12-11T01:00:00+00:00",
+      "url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
+      "reason": "links disagree on the date: The only link is Sabor Latino's past Wed Jul 8 El Barco pop-up, while Beatrice's calendar lists a Thu Dec 10 Saborcito night; no Dec 10 page found. A human should either find Sabor Latino's Dec 10 page (Instagram @saborlatinowednesdays) or take the link off. drop_link is offered here but refused because it is the only link.",
+      "flagged_at": "2026-11-26T13:51:59.681283+00:00"
+    }
+  ],
   "broken": [],
   "unverifiable": [
     {
@@ -145,16 +154,6 @@
       ]
     },
     {
-      "url": "https://facebook.com/events/s/salsa-y-control-nov-22nd-vinyl/2046963219351697/",
-      "status": 200,
-      "final_url": "https://www.facebook.com/events/s/salsa-y-control-nov-22nd-vinyl/2046963219351697/",
-      "verdict": "ok",
-      "note": "live (Salsa y Control Nov 22nd Vinyl Jam Social)",
-      "appears_in": [
-        "event: Salsa y Control Nov 22nd Vinyl Jam Social"
-      ]
-    },
-    {
       "url": "https://fiestadancecompany.com",
       "status": 200,
       "final_url": "https://fiestadancecompany.com/",
@@ -246,6 +245,16 @@
       ]
     },
     {
+      "url": "https://posh.vip/e/6th-annual-salsa-bachata-thanksgiving-eve-party",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: 6th Annual Salsa & Bachata Thanksgiving Eve Party (alt)"
+      ]
+    },
+    {
       "url": "https://posh.vip/e/bacharengue-salsa-party-2026-12-14-1-0",
       "status": 200,
       "final_url": null,
@@ -317,16 +326,6 @@
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Bachata de Cabaret & Salsa Sin Limites"
-      ]
-    },
-    {
       "url": "https://www.eventbrite.com/e/bostons-biggest-dominican-party-at-macumba-latina-la-casa-de-la-bachata-tickets-2004325565722",
       "status": 200,
       "final_url": null,
@@ -337,6 +336,16 @@
       ]
     },
     {
+      "url": "https://www.eventbrite.com/e/december-latin-dance-night-at-lous-lessons-social-dancing-tickets-2005035089928",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: December Latin Dance Night at Lou's | Lessons & Social Dancing"
+      ]
+    },
+    {
       "url": "https://www.eventbrite.com/e/festival-navideno-y-tres-reyes-tickets-1998537457334",
       "status": 200,
       "final_url": null,
@@ -344,16 +353,6 @@
       "note": "HTTP 200",
       "appears_in": [
         "event: Festival Navideño & three kings celebration (alt)"
-      ]
-    },
-    {
-      "url": "https://www.eventbrite.com/e/flow-friday-at-the-anchor-tickets-1997187023149",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Flow Friday at The Anchor: Bachata Class & Social"
       ]
     },
     {
@@ -377,6 +376,16 @@
       ]
     },
     {
+      "url": "https://www.eventbrite.com/e/latin-dance-party-with-dj-willie-d-tickets-2005331188567",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: Latin Dance Party with DJ Willie D"
+      ]
+    },
+    {
       "url": "https://www.eventbrite.com/e/mega-gitazo-salsa-gaitas-tickets-2005060338447",
       "status": 200,
       "final_url": null,
@@ -394,6 +403,26 @@
       "note": "HTTP 200",
       "appears_in": [
         "event: Midnight in Glamour | New Year’s Eve at Reunion After Dark"
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: Saborcito @ El Barco - Salsa/Bachata Night"
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.com/e/sabrrroso-vol-017-tickets-2005476075929",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: SABRRROSO Vol. 017"
       ]
     },
     {
@@ -429,7 +458,7 @@
     {
       "url": "https://www.eventbrite.com/e/valentines-konpa-bachata-day-party-tickets-2004872776444",
       "status": 200,
-      "final_url": null,
+      "final_url": "https://www.eventbrite.com/e/bostons-valentines-konpa-bachata-day-party-at-cocomango-speakeasy-tickets-2004872776444",
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
@@ -489,26 +518,6 @@
       "note": "live (Tambó Salsa)",
       "appears_in": [
         "event: Dante's Salsa Fridays (alt)"
-      ]
-    },
-    {
-      "url": "https://www.facebook.com/events/1393051752744141/",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "live (Flow Friday at The Anchor)",
-      "appears_in": [
-        "event: Flow Friday at The Anchor: Bachata Class & Social (alt)"
-      ]
-    },
-    {
-      "url": "https://www.facebook.com/events/1702605367827796/1735471407874525/",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "live (Canceled Sept 13: Rueda in the Pahk!)",
-      "appears_in": [
-        "event: Rueda in the Pahk"
       ]
     },
     {
@@ -593,16 +602,6 @@
       ]
     },
     {
-      "url": "https://www.nextlevelfusiondance.com/event-details/egleston-park-summer-socials-2026-09-20-14-00",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: Egleston Park Summer Social"
-      ]
-    },
-    {
       "url": "https://www.puertoricanfestivalofma.org",
       "status": 200,
       "final_url": "https://www.puertoricanfestivalofma.org/",
@@ -660,7 +659,7 @@
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: Latin DANCE NIGHT – kristalis y las nenas del swing"
+        "event: December Latin Dance Night at Lou's | Lessons & Social Dancing (alt)"
       ]
     }
   ]

@@ -16,7 +16,7 @@
     "cost": "$45.28",
     "recurring": false,
     "source": "beatrice-calendar",
-    "_verified_at": "2026-11-23T22:01:51.945615+00:00",
+    "_verified_at": "2026-11-26T13:52:20.574473+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/arts-at-the-armory-spotlight-series-presents-tito-puente-jr-tickets-1984583543803",
@@ -25,8 +25,8 @@
   {
     "id": "m493k99gsroqpbockbf2e5cgi7@google.com",
     "name": "Kiz Thursday",
-    "startDate": "2026-11-26T21:30:00-05:00",
-    "endDate": "2026-11-27T00:00:00-05:00",
+    "startDate": "2026-12-03T21:30:00-05:00",
+    "endDate": "2026-12-04T00:00:00-05:00",
     "dayOfWeek": "Thursday",
     "location": "Moves & Vibes Dancing Academy, 44 5th St, Cambridge, MA 02141, EE. UU.",
     "lat": 42.3716703,
@@ -40,7 +40,6 @@
     "recurring": true,
     "source": "beatrice-calendar",
     "recurrences": [
-      "2026-11-26T21:30:00-05:00",
       "2026-12-03T21:30:00-05:00",
       "2026-12-10T21:30:00-05:00",
       "2026-12-17T21:30:00-05:00",
@@ -53,7 +52,7 @@
       "2027-02-04T21:30:00-05:00",
       "2027-02-11T21:30:00-05:00"
     ],
-    "_verified_at": "2026-11-23T22:01:52.125435+00:00",
+    "_verified_at": "2026-11-26T13:52:20.898944+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://kizboston.com/",
@@ -79,13 +78,14 @@
     "cost": "Free",
     "recurring": true,
     "source": "beatrice-calendar",
-    "_verified_at": "2026-11-23T22:01:53.032266+00:00",
+    "_verified_at": "2026-11-26T13:52:21.876579+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://ma.to/venue/shoreleavebos",
     "recurrences": [
       "2026-12-15T18:00:00-05:00",
-      "2027-01-19T18:00:00-05:00"
+      "2027-01-19T18:00:00-05:00",
+      "2027-02-16T18:00:00-05:00"
     ],
     "recurrenceLabel": "Third Tuesday — series finale Sep 15",
     "urls": [
@@ -123,7 +123,7 @@
       "2027-02-04T22:00:00-05:00",
       "2027-02-11T22:00:00-05:00"
     ],
-    "_verified_at": "2026-11-23T22:01:53.564938+00:00",
+    "_verified_at": "2026-11-26T13:52:22.289075+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://www.thetimbamessengers.com"
@@ -131,8 +131,8 @@
   {
     "id": "8EDCCA4B-FCFA-4CD9-ABA3-8074966ACFCB",
     "name": "Bachata Room ",
-    "startDate": "2026-11-25T21:00:00-05:00",
-    "endDate": "2026-11-26T00:00:00-05:00",
+    "startDate": "2026-12-02T21:00:00-05:00",
+    "endDate": "2026-12-03T00:00:00-05:00",
     "dayOfWeek": "Wednesday",
     "location": "La Fabrica , 450 Massachusetts Ave, Cambridge, MA 02139, United States",
     "lat": 42.3636315,
@@ -148,7 +148,6 @@
     "recurring": true,
     "source": "sensualeros-boston",
     "recurrences": [
-      "2026-11-25T21:00:00-05:00",
       "2026-12-02T21:00:00-05:00",
       "2026-12-09T21:00:00-05:00",
       "2026-12-16T21:00:00-05:00",
@@ -161,7 +160,7 @@
       "2027-02-03T21:00:00-05:00",
       "2027-02-10T21:00:00-05:00"
     ],
-    "_verified_at": "2026-11-23T22:01:53.818691+00:00",
+    "_verified_at": "2026-11-26T13:52:22.660504+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://www.bachataroomboston.com",
@@ -171,8 +170,8 @@
   {
     "id": "4BACCA44-811C-4F7E-99D8-7AC8DA46D5CC",
     "name": "Bachata Sensual Mondays @ Havana Club",
-    "startDate": "2026-11-24T01:00:00+00:00",
-    "endDate": "2026-11-24T05:30:00+00:00",
+    "startDate": "2026-12-01T01:00:00+00:00",
+    "endDate": "2026-12-01T05:30:00+00:00",
     "dayOfWeek": "Monday",
     "location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
     "lat": 42.3646071,
@@ -187,16 +186,16 @@
     "recurring": true,
     "source": "sensualeros-boston",
     "recurrences": [
-      "2026-11-24T01:00:00+00:00",
       "2026-12-01T01:00:00+00:00",
       "2026-12-08T01:00:00+00:00",
       "2026-12-15T01:00:00+00:00",
       "2026-12-22T01:00:00+00:00",
       "2026-12-29T01:00:00+00:00",
       "2027-01-05T01:00:00+00:00",
-      "2027-01-12T01:00:00+00:00"
+      "2027-01-12T01:00:00+00:00",
+      "2027-01-19T01:00:00+00:00"
     ],
-    "_verified_at": "2026-11-23T22:01:54.032007+00:00",
+    "_verified_at": "2026-11-26T13:52:23.234649+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://havanaclubsalsa.com",
@@ -206,8 +205,8 @@
   {
     "id": "D7362ECA-A6A7-4528-B752-3CBD6141CE81",
     "name": "Salsa/Bachata Tuesdays @ Havana",
-    "startDate": "2026-11-25T01:00:00+00:00",
-    "endDate": "2026-11-25T04:30:00+00:00",
+    "startDate": "2026-12-02T01:00:00+00:00",
+    "endDate": "2026-12-02T04:30:00+00:00",
     "dayOfWeek": "Tuesday",
     "location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
     "lat": 42.3646071,
@@ -222,16 +221,16 @@
     "recurring": true,
     "source": "sensualeros-boston",
     "recurrences": [
-      "2026-11-25T01:00:00+00:00",
       "2026-12-02T01:00:00+00:00",
       "2026-12-09T01:00:00+00:00",
       "2026-12-16T01:00:00+00:00",
       "2026-12-23T01:00:00+00:00",
       "2026-12-30T01:00:00+00:00",
       "2027-01-06T01:00:00+00:00",
-      "2027-01-13T01:00:00+00:00"
+      "2027-01-13T01:00:00+00:00",
+      "2027-01-20T01:00:00+00:00"
     ],
-    "_verified_at": "2026-11-23T22:01:54.241827+00:00",
+    "_verified_at": "2026-11-26T13:52:23.477210+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://havanaclubsalsa.com",
@@ -241,8 +240,8 @@
   {
     "id": "5984F5C6-9A2D-454E-AE0B-B201FC78B814",
     "name": "Havana Bachata Thursdays",
-    "startDate": "2026-11-27T01:30:00+00:00",
-    "endDate": "2026-11-27T05:30:00+00:00",
+    "startDate": "2026-12-04T01:30:00+00:00",
+    "endDate": "2026-12-04T05:30:00+00:00",
     "dayOfWeek": "Thursday",
     "location": "288 Green St, Central Sq, Cambridge",
     "lat": 42.3646071,
@@ -257,16 +256,16 @@
     "recurring": true,
     "source": "sensualeros-boston",
     "recurrences": [
-      "2026-11-27T01:30:00+00:00",
       "2026-12-04T01:30:00+00:00",
       "2026-12-11T01:30:00+00:00",
       "2026-12-18T01:30:00+00:00",
       "2026-12-25T01:30:00+00:00",
       "2027-01-01T01:30:00+00:00",
       "2027-01-08T01:30:00+00:00",
-      "2027-01-15T01:30:00+00:00"
+      "2027-01-15T01:30:00+00:00",
+      "2027-01-22T01:30:00+00:00"
     ],
-    "_verified_at": "2026-11-23T22:01:54.486601+00:00",
+    "_verified_at": "2026-11-26T13:52:23.717906+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://havanaclubsalsa.com",
@@ -299,7 +298,7 @@
       "2027-01-02T19:00:00-05:00",
       "2027-02-06T19:00:00-05:00"
     ],
-    "_verified_at": "2026-11-23T22:01:54.662764+00:00",
+    "_verified_at": "2026-11-26T13:52:23.924728+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (location checked)",
     "_verification_url": "https://buenavibradance.com/socials",
@@ -310,8 +309,8 @@
   {
     "id": "C59D1989-7F95-4EE8-AD81-EA4DA41A8AD5",
     "name": "Sazón Saturday",
-    "startDate": "2026-12-19T18:00:00-05:00",
-    "endDate": "2026-12-19T22:00:00-05:00",
+    "startDate": "2027-01-16T18:00:00-05:00",
+    "endDate": "2027-01-16T22:00:00-05:00",
     "location": "Lili Latin Dance, 423 W Broadway, Ste 202, South Boston, MA 02127",
     "lat": 42.336527,
     "lng": -71.047731,
@@ -326,7 +325,7 @@
     "recurring": true,
     "source": "beatrice-calendar",
     "dayOfWeek": "Saturday",
-    "_verified_at": "2026-11-23T22:01:55.323944+00:00",
+    "_verified_at": "2026-11-26T13:52:24.099017+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://www.lili.dance/workshops",
@@ -362,7 +361,7 @@
       "2027-01-12T20:00:00-05:00",
       "2027-02-09T20:00:00-05:00"
     ],
-    "_verified_at": "2026-11-23T22:01:55.426337+00:00",
+    "_verified_at": "2026-11-26T13:52:24.481431+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://forms.gle/kvUf8nb8iqrYuUKaA",
@@ -397,7 +396,7 @@
       "2027-01-09T02:00:00+00:00",
       "2027-01-16T02:00:00+00:00"
     ],
-    "_verified_at": "2026-11-23T22:01:55.897494+00:00",
+    "_verified_at": "2026-11-26T13:52:24.957250+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://havanaclubsalsa.com"
@@ -423,7 +422,7 @@
       "2026-11-15T01:30:00+00:00",
       "2026-12-20T01:30:00+00:00"
     ],
-    "_verified_at": "2026-11-23T22:01:56.039747+00:00",
+    "_verified_at": "2026-11-26T13:52:25.147010+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Facebook post names the event; no date in its preview",
     "_verification_url": "https://www.facebook.com/FuegoyCandelaSalsa/events",
@@ -467,7 +466,7 @@
       "2027-01-10T02:00:00+00:00",
       "2027-01-17T02:00:00+00:00"
     ],
-    "_verified_at": "2026-11-23T22:01:56.443284+00:00",
+    "_verified_at": "2026-11-26T13:52:25.647095+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://havanaclubsalsa.com"
@@ -493,7 +492,7 @@
     "urls": [
       "https://www.eventbrite.com/e/festival-navideno-y-tres-reyes-tickets-1998537457334"
     ],
-    "_verified_at": "2026-11-23T22:01:56.647302+00:00",
+    "_verified_at": "2026-11-26T13:52:25.888821+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.puertoricanfestivalofma.org/events-1/festival-navideno-three-kings-celebration-1"
@@ -516,7 +515,7 @@
     "cost": null,
     "recurring": false,
     "source": "fiesta-dance-company",
-    "_verified_at": "2026-11-23T22:01:56.747306+00:00",
+    "_verified_at": "2026-11-26T13:52:26.208642+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://fiestadancecompany.com/upcoming-socials"
@@ -540,7 +539,7 @@
     "source": "eventbrite-boston-latin",
     "_location_override": "Cafeto, 1018 Gorham Street, Lowell, MA 01852, Lowell, MA",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:01:56.834739+00:00",
+    "_verified_at": "2026-11-26T13:52:26.514700+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/girls-love-bachata-tickets-2003488878167"
@@ -563,7 +562,7 @@
     "cost": "$20",
     "recurring": false,
     "source": "sensualeros-boston",
-    "_verified_at": "2026-11-23T22:01:56.929925+00:00",
+    "_verified_at": "2026-11-26T13:52:26.825235+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://posh.vip/e/bacharengue-salsa-party-2026-12-14-1-0",
@@ -589,7 +588,7 @@
     "source": "dancefam",
     "_big_event_reviewed": true,
     "special": true,
-    "_verified_at": "2026-11-23T22:01:57.146037+00:00",
+    "_verified_at": "2026-11-26T13:52:27.146942+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://dancefam.org/event/2764"
@@ -612,7 +611,7 @@
     "cost": "$23.18",
     "recurring": false,
     "source": "beatrice-calendar",
-    "_verified_at": "2026-11-23T22:01:57.218183+00:00",
+    "_verified_at": "2026-11-26T13:52:27.414707+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/bostons-biggest-dominican-party-at-macumba-latina-la-casa-de-la-bachata-tickets-2004325565722",
@@ -641,7 +640,7 @@
     "recurring": false,
     "source": "beatrice-calendar",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:01:57.309063+00:00",
+    "_verified_at": "2026-11-26T13:52:27.726923+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "Facebook preview matches (date checked); by DJ CLAVE",
     "_verification_url": "https://facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/"
@@ -666,12 +665,13 @@
     "source": "sensualeros-boston",
     "_big_event_reviewed": true,
     "special": true,
-    "_verified_at": "2026-11-23T22:01:58.085520+00:00",
+    "_verified_at": "2026-11-26T13:52:28.327304+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/6th-annual-salsa-bachata-thanksgiving-eve-party-tickets-2004471430006",
     "urls": [
-      "https://facebook.com/events/s/6th-annual-salsa-bachata-thank/4708621392713637/"
+      "https://facebook.com/events/s/6th-annual-salsa-bachata-thank/4708621392713637/",
+      "https://posh.vip/e/6th-annual-salsa-bachata-thanksgiving-eve-party"
     ]
   },
   {
@@ -692,7 +692,7 @@
     "recurring": false,
     "source": "eventbrite-boston-latin",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:01:58.180599+00:00",
+    "_verified_at": "2026-11-26T13:52:28.615848+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/midnight-in-glamour-new-years-eve-at-reunion-after-dark-tickets-2004507651345"
@@ -717,57 +717,10 @@
     "source": "fiesta-dance-company",
     "_location_override": "350 E Main St, Milford, MA 01757",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:01:58.271525+00:00",
+    "_verified_at": "2026-11-26T13:52:28.946034+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
     "_verification_url": "https://fiestadancecompany.com/upcoming-socials"
-  },
-  {
-    "id": "CF5D1446-DDDF-4E34-8839-0AEF6F4EBB53",
-    "name": "Salsa y Control Nov 22nd Vinyl Jam Social",
-    "startDate": "2026-11-22T23:30:00+00:00",
-    "endDate": "2026-11-23T03:00:00+00:00",
-    "dayOfWeek": "Sunday",
-    "location": "Salsa y Control Dance Studio",
-    "lat": 42.3527,
-    "lng": -71.1318,
-    "description": "Celebrating Salsa Dance & Salsa Music Culture in Boston! \n🔹\nWe cater to the vintage sound of vinyl and tunes that will make you dance and be creative on the dance floor. An all Salsa Social with rhythms that make our Salsa music so unique: Mambo, Cha Cha Cha, Pachanga, Guaguanco and more. From Classics to the newest music out there. Get your shoes ready to Jam 💃🕺\n\nDJ Sonerito Andres\n(Special appearances by DJ Johnny G, DJ Rob Suave, DJ D Martinez, DJ Eddie Tunez, DJ Walter, Black Mamba)\n\n🔹Sunday, Nov 22nd, 6:30-10pm \n🔹$15 Cash or Venmo at the door\n📍Salsa y Control Dance Studio, Suite 13A (2nd floor) 161 Harvard Ave,  Allston",
-    "url": "https://facebook.com/events/s/salsa-y-control-nov-22nd-vinyl/2046963219351697/",
-    "styles": [
-      "salsa"
-    ],
-    "cost": "$15",
-    "recurring": false,
-    "source": "beatrice-calendar",
-    "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:01:58.360525+00:00",
-    "_verified_status": "confirmed",
-    "_verified_notes": "Facebook preview matches (date checked); by Salsa y Control Dance Studio and 2 others",
-    "_verification_url": "https://facebook.com/events/s/salsa-y-control-nov-22nd-vinyl/2046963219351697/"
-  },
-  {
-    "id": "2C78BA97-F66C-4E3E-B4AB-1C326CDA2E0B",
-    "name": "Bachata de Cabaret & Salsa Sin Limites",
-    "startDate": "2026-11-23T01:00:00+00:00",
-    "endDate": "2026-11-23T06:00:00+00:00",
-    "dayOfWeek": "Sunday",
-    "location": "Dublin House, 7 Stoughton St, Dorchester, MA 02125, United States",
-    "lat": 42.3167225,
-    "lng": -71.064809,
-    "description": "¡Una noche presencial para bailar bachata de cabaret y salsa sin límites, con ritmo, sabor y mucha diversión!\n¡Prepárate para Bachata de Cabaret & Salsa Sin Limites! Vive una experiencia presencial llena de ritmo y sabor. ¡Ven a disfrutar de la música y el baile!\n\nSource: https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
-    "url": "https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558",
-    "styles": [
-      "bachata",
-      "salsa"
-    ],
-    "cost": null,
-    "recurring": false,
-    "source": "beatrice-calendar",
-    "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:01:58.813593+00:00",
-    "_verified_status": "reachable_only",
-    "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
-    "_verification_url": "https://www.eventbrite.com/e/bachata-de-cabaret-salsa-sin-limites-tickets-2005109522558"
   },
   {
     "id": "36660D31-3457-4CE8-91B2-0770DFC04D48",
@@ -788,7 +741,7 @@
     "source": "beatrice-calendar",
     "_big_event_reviewed": true,
     "special": true,
-    "_verified_at": "2026-11-23T22:01:58.891372+00:00",
+    "_verified_at": "2026-11-26T13:52:29.098804+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "Facebook preview matches (date checked); by Lili Latin Dance and Liliana Minja Jimenez",
     "_verification_url": "https://facebook.com/events/s/lili-latin-dance-presents-sazo/1143087098264251/"
@@ -803,7 +756,7 @@
     "lat": 42.3472132,
     "lng": -71.0854097,
     "description": "Get ready to spice up your dance moves with Salsa y Control at our Sabor Latino Pop Up Salsa Night! BeginnerLesson & SocialDancing included\n\nSource: https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
-    "url": null,
+    "url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
     "styles": [
       "salsa",
       "bachata"
@@ -812,12 +765,14 @@
     "recurring": false,
     "source": "beatrice-calendar",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:01:59.362685+00:00",
-    "_verified_status": "calendar_only",
-    "_verified_notes": "No link; listed by trusted calendar beatrice-calendar and a search on 2026-11-23 found no organizer page.",
-    "_verification_url": null,
-    "_needs_manual_check": null,
-    "urls": [],
+    "_verified_at": "2026-11-26T13:52:29.736828+00:00",
+    "_verified_status": "date_mismatch",
+    "_verified_notes": "date: source 2026-07-08 vs our 2026-12-10",
+    "_verification_url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
+    "_needs_manual_check": {
+      "reason": "links disagree on the date: The only link is Sabor Latino's past Wed Jul 8 El Barco pop-up, while Beatrice's calendar lists a Thu Dec 10 Saborcito night; no Dec 10 page found. A human should either find Sabor Latino's Dec 10 page (Instagram @saborlatinowednesdays) or take the link off. drop_link is offered here but refused because it is the only link.",
+      "flagged_at": "2026-11-26T13:51:59.681283+00:00"
+    },
     "_dropped_urls": [
       "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988"
     ],
@@ -841,7 +796,7 @@
     "recurring": false,
     "source": "beatrice-calendar",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:01:59.365992+00:00",
+    "_verified_at": "2026-11-26T13:52:29.901551+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Instagram post: page loads and names the event; no machine-readable date was available",
     "_verification_url": "https://www.instagram.com/reel/DfnVlwdMWD6"
@@ -864,7 +819,7 @@
     "recurring": false,
     "source": "sensualeros-boston",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:02:00.053018+00:00",
+    "_verified_at": "2026-11-26T13:52:30.478663+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/la-parranda-navidena-con-rumbaland-tickets-2005097774419"
@@ -887,7 +842,7 @@
     "recurring": false,
     "source": "eventbrite-boston-latin",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:02:00.135096+00:00",
+    "_verified_at": "2026-11-26T13:52:30.782145+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/mega-gitazo-salsa-gaitas-tickets-2005060338447"
@@ -912,7 +867,7 @@
     "source": "sensualeros-boston",
     "_big_event_reviewed": true,
     "special": true,
-    "_verified_at": "2026-11-23T22:02:00.225738+00:00",
+    "_verified_at": "2026-11-26T13:52:31.011876+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/the-10th-annual-salsa-bachata-new-years-eve-gala-tickets-2005293748583"
@@ -937,62 +892,58 @@
     "recurring": false,
     "source": "eventbrite-boston-latin",
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:02:00.320434+00:00",
+    "_verified_at": "2026-11-26T13:52:31.291528+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/valentines-konpa-bachata-day-party-tickets-2004872776444"
   },
   {
-    "id": "lous-41c375b1",
-    "name": "Latin DANCE NIGHT – kristalis y las nenas del swing",
-    "startDate": "2026-12-09T19:00:00.399000-05:00",
-    "endDate": "2026-12-09T23:00:00.399000-05:00",
+    "id": "eb-2005035089928",
+    "name": "December Latin Dance Night at Lou's | Lessons & Social Dancing",
+    "startDate": "2026-12-09T19:00:00-05:00",
+    "endDate": "2026-12-09T23:00:00-05:00",
     "dayOfWeek": "Wednesday",
-    "location": "Lou's, 13 Brattle St, Cambridge, MA 02138",
+    "location": "Lou's, 13 Brattle Street, Cambridge, MA 02138, Cambridge, MA",
     "lat": 42.3736,
     "lng": -71.1212,
-    "description": "JOIN US FOR Latin NIGHT\nDance Lessons & Open Dance\nFeaturing Live Music, Dance Lessons, DJ, and more!\nGet ready to dance the night away! Join us on\nWednesday, December 9th\nfor an unforgettable night filled with incredible music, high-energy dancing, and fantastic vibes. Whether you're a seasoned dancer or taking your very first steps, there’s something for everyone!\nEvent Schedule:\n7:00 PM – 8:00 PM:\nDance Lesson\n(Perfect for beginners & intermediate dancers looking to sharpen their moves!)\n8:00 PM – 8:30 PM:\nDJ Set\nby\nAngel Javier\n8:30 PM – 10:00 PM:\nLIVE Band Performance\nby\nKristalis y Las Nenas del Swing\n10:00 PM – 11:00 PM:\nAfter-Party DJ Set\nwith\nAngel Javier",
-    "url": "https://www.wearelous.com/lous-live/latin-night-december",
+    "description": "Featuring Live Music, Lessons, DJ & more!\n\nOrganizer: Lou's Harvard Square",
+    "url": "https://www.eventbrite.com/e/december-latin-dance-night-at-lous-lessons-social-dancing-tickets-2005035089928",
     "styles": [
       "other"
     ],
-    "cost": null,
+    "cost": "$17.85",
     "recurring": false,
-    "source": "lous-live",
-    "artist": "kristalis y las nenas del swing",
-    "venueId": "lous-live",
-    "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:02:00.410015+00:00",
+    "source": "eventbrite-boston-latin",
+    "_verified_at": "2026-11-26T13:52:31.631898+00:00",
     "_verified_status": "confirmed",
-    "_verified_notes": "JSON-LD matches (date checked)",
-    "_verification_url": "https://www.wearelous.com/lous-live/latin-night-december"
+    "_verified_notes": "JSON-LD matches (date + location checked)",
+    "_verification_url": "https://www.eventbrite.com/e/december-latin-dance-night-at-lous-lessons-social-dancing-tickets-2005035089928",
+    "urls": [
+      "https://www.wearelous.com/lous-live/latin-night-december"
+    ]
   },
   {
-    "id": "posh-noise-tribute-to-colombian-salsa",
+    "id": "a8nd6a10t8s8cbsv3dciidbel0@google.com",
     "name": "Noise: Tribute to Colombian Salsa",
-    "startDate": "2026-12-12T21:00:00-05:00",
-    "endDate": "2026-12-13T02:00:00-05:00",
+    "startDate": "2026-12-13T02:00:00+00:00",
+    "endDate": "2026-12-13T07:00:00+00:00",
     "dayOfWeek": "Saturday",
-    "location": "PKL, 64 C St, South Boston, MA 02127",
+    "location": "PKL Boston, 64 C St, South Boston, MA 02127",
     "lat": 42.3352,
     "lng": -71.0464,
-    "description": "🚨 THE LAST NOISE & OUR GRAND END-OF-YEAR PARTY! 🚨 This December 12th, we’re closing out the year with NOISE: The End of an Era 🔥🇨🇴. A Tribute to Colombian Salsa featuring special guest from Colombia: MAYA ft Champola Band, alongside DJ Jhei, DJ Bat, DJ Catalan Timbero, and DJ Enzhun 🎶💃 (Salsa, Bachata, Reggaeton & Merengue). 🎟️ Presale active from November 23 to December 3. ⚠️ Starting December 4 through the day of the event, tickets will be $50. 👉 Secure your ticket now via the link in our bio! \n📍 PKL Boston (64 C St, South Boston, MA) | ⏰ 9:00 PM – 2:00 AM",
+    "description": "Price: Tickets from $39.49 / $50 December 4 through event day",
     "url": "https://posh.vip/e/noise-tribute-to-colombian-salsa",
     "styles": [
-      "salsa",
-      "bachata",
-      "merengue",
-      "other"
+      "salsa"
     ],
-    "cost": "From $39.49",
+    "cost": "$39",
     "recurring": false,
-    "source": "posh",
-    "_big_event_reviewed": true,
-    "special": true,
-    "_verified_at": "2026-11-23T22:02:00.524874+00:00",
+    "source": "sensualeros-boston",
+    "_verified_at": "2026-11-26T13:52:31.816687+00:00",
     "_verified_status": "reachable_only",
     "_verified_notes": "Page accessible, no JSON-LD found — date/location NOT verified",
-    "_verification_url": "https://posh.vip/e/noise-tribute-to-colombian-salsa"
+    "_verification_url": "https://posh.vip/e/noise-tribute-to-colombian-salsa",
+    "special": true
   },
   {
     "id": "1an0tef5tp8kvqtpv6tdmjp4t0@google.com",
@@ -1015,11 +966,57 @@
     "recurring": false,
     "source": "sensualeros-boston",
     "_location_override": "320 W Center St, Suite 113, West Bridgewater, MA 02379",
-    "urls": [],
     "_big_event_reviewed": true,
-    "_verified_at": "2026-11-23T22:02:00.703450+00:00",
+    "_verified_at": "2026-11-26T13:52:32.163827+00:00",
     "_verified_status": "confirmed",
     "_verified_notes": "JSON-LD matches (date + location checked)",
     "_verification_url": "https://www.eventbrite.com/e/together-a-night-of-gratitude-konpa-bachata-salsa-kizomba-and-more-tickets-2004981833637"
+  },
+  {
+    "id": "eb-2005331188567",
+    "name": "Latin Dance Party with DJ Willie D",
+    "startDate": "2026-11-27T21:00:00-05:00",
+    "endDate": "2026-11-27T21:00:00-05:00",
+    "dayOfWeek": "Friday",
+    "location": "BK's Bar & Grill, 264 Ocean Avenue, Revere, MA 02151, Revere, MA",
+    "lat": 42.4070783,
+    "lng": -70.9922425,
+    "description": "Every Friday! Latin Dance Party at BK's Bar & Grill, Revere Beach — DJ Willie D spinning salsa, bachata, merengue & more. No cover!\n\nOrganizer: DJ Willie D",
+    "url": "https://www.eventbrite.com/e/latin-dance-party-with-dj-willie-d-tickets-2005331188567",
+    "styles": [
+      "bachata",
+      "salsa",
+      "merengue"
+    ],
+    "cost": "Free",
+    "recurring": true,
+    "source": "eventbrite-boston-latin",
+    "_big_event_reviewed": true,
+    "_verified_at": "2026-11-26T13:52:32.465399+00:00",
+    "_verified_status": "confirmed",
+    "_verified_notes": "JSON-LD matches (location checked)",
+    "_verification_url": "https://www.eventbrite.com/e/latin-dance-party-with-dj-willie-d-tickets-2005331188567"
+  },
+  {
+    "id": "jtba0r4867cg4gpns31u6mk9as@google.com",
+    "name": "SABRRROSO Vol. 017",
+    "startDate": "2026-12-06T02:00:00+00:00",
+    "endDate": "2026-12-06T05:00:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "Chemist Cocktail Bar, Boston, MA",
+    "lat": 42.3780076,
+    "lng": -71.0656395,
+    "description": "Price: $17.85 - 23.18",
+    "url": "https://www.eventbrite.com/e/sabrrroso-vol-017-tickets-2005476075929",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$17",
+    "recurring": false,
+    "source": "sensualeros-boston",
+    "_verified_at": "2026-11-26T13:52:32.804973+00:00",
+    "_verified_status": "confirmed",
+    "_verified_notes": "JSON-LD matches (date + location checked)",
+    "_verification_url": "https://www.eventbrite.com/e/sabrrroso-vol-017-tickets-2005476075929"
   }
 ]

@@ -1,40 +1,40 @@
 {
-  "checked_at": "2026-11-23T21:53:10.829897+00:00",
+  "checked_at": "2026-11-26T13:47:42.535354+00:00",
   "totals": {
-    "events": 27,
-    "with_multiple_sources": 8,
+    "events": 34,
+    "with_multiple_sources": 7,
     "disagreements": 1,
-    "location_agreed": 12,
-    "location_unknown": 14
+    "location_agreed": 17,
+    "location_unknown": 17
   },
   "disagreements": [
     {
-      "event_id": "eb-2003488878167",
-      "event_name": "GIRLS LOVE BACHATA",
-      "our_location": "525 Market St, Lowell, MA 01852",
-      "our_date": "2026-11-25",
+      "event_id": "C77130B0-73C6-4597-9875-A786F4EA78D4",
+      "event_name": "Saborcito @ El Barco - Salsa/Bachata Night",
+      "our_location": "50 Dalton Street, Boston, MA 02115, Boston, MA",
+      "our_date": "2026-12-10",
       "source_count": 1,
       "claims": [
         {
-          "url": "https://www.eventbrite.com/e/girls-love-bachata-tickets-2003488878167",
-          "location": "Cafeto, 1018 Gorham Street, Lowell, MA 01852, Lowell, MA",
-          "date": "2026-11-25",
-          "instant": "2026-11-25T20:00:00-05:00",
+          "url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
+          "location": "El Barco | Tacos x Tequilas, 50 Dalton Street, Boston, MA 02115, Boston, MA",
+          "date": "2026-07-08",
+          "instant": "2026-07-08T20:00:00-04:00",
           "via": "json-ld",
           "city_level": false,
           "error": null
         }
       ],
       "location": {
-        "verdict": "disagree",
+        "verdict": "agree",
         "notes": [
-          "eventbrite.com/e/girls-love-bachata-tickets-2 (json-ld): disagree — 2.3km apart"
+          "eventbrite.com/e/sabor-latino-el-barco-salsab (json-ld): agree — same address text"
         ]
       },
       "date": {
-        "verdict": "agree",
+        "verdict": "disagree",
         "notes": [
-          "eventbrite.com/e/girls-love-bachata-tickets-2 (json-ld): says 2026-11-25"
+          "eventbrite.com/e/sabor-latino-el-barco-salsab (json-ld): says 2026-07-08"
         ]
       }
     }
@@ -74,7 +74,7 @@
       "event_id": "m493k99gsroqpbockbf2e5cgi7@google.com",
       "event_name": "Kiz Thursday",
       "our_location": "Moves & Vibes Dancing Academy, 44 5th St, Cambridge, MA 02141, EE. UU.",
-      "our_date": "2026-11-26",
+      "our_date": "2026-12-03",
       "source_count": 2,
       "claims": [
         {
@@ -141,36 +141,6 @@
       }
     },
     {
-      "event_id": "4qc656kur2gocnolf5ns78ag18@google.com",
-      "event_name": "Egleston Park Summer Social",
-      "our_location": "Egleston Square Peace Garden, 3129 Washington St, Jamaica Plain, MA 02130, USA",
-      "our_date": "2026-12-20",
-      "source_count": 1,
-      "claims": [
-        {
-          "url": "https://www.nextlevelfusiondance.com/event-details/egleston-park-summer-socials-2026-09-20-14-00",
-          "location": "Egleston Square Peace Garden, 3129 Washington St, Jamaica Plain, MA 02130, USA",
-          "date": "2026-09-20",
-          "instant": "2026-09-20T14:00:00-04:00",
-          "via": "json-ld",
-          "city_level": false,
-          "error": null
-        }
-      ],
-      "location": {
-        "verdict": "agree",
-        "notes": [
-          "nextlevelfusiondance.com/event-details/eglest (json-ld): agree — same address text"
-        ]
-      },
-      "date": {
-        "verdict": "unknown",
-        "notes": [
-          "recurring series — upstream dates not compared"
-        ]
-      }
-    },
-    {
       "event_id": "phfsfa6ctj6jq4nikphf3mql0l@google.com",
       "event_name": "The Timba Messenger at Wally's ",
       "our_location": "Wally's Cafe Jazz Club, 427 Massachusetts Ave, Boston, MA 02118, EE. UU.",
@@ -200,7 +170,7 @@
       "event_id": "8EDCCA4B-FCFA-4CD9-ABA3-8074966ACFCB",
       "event_name": "Bachata Room ",
       "our_location": "La Fabrica , 450 Massachusetts Ave, Cambridge, MA 02139, United States",
-      "our_date": "2026-11-25",
+      "our_date": "2026-12-02",
       "source_count": 1,
       "claims": [
         {
@@ -226,7 +196,7 @@
       "event_id": "4BACCA44-811C-4F7E-99D8-7AC8DA46D5CC",
       "event_name": "Bachata Sensual Mondays @ Havana Club",
       "our_location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
-      "our_date": "2026-11-23",
+      "our_date": "2026-11-30",
       "source_count": 1,
       "claims": [
         {
@@ -252,7 +222,7 @@
       "event_id": "D7362ECA-A6A7-4528-B752-3CBD6141CE81",
       "event_name": "Salsa/Bachata Tuesdays @ Havana",
       "our_location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
-      "our_date": "2026-11-24",
+      "our_date": "2026-12-01",
       "source_count": 1,
       "claims": [
         {
@@ -278,7 +248,7 @@
       "event_id": "5984F5C6-9A2D-454E-AE0B-B201FC78B814",
       "event_name": "Havana Bachata Thursdays",
       "our_location": "288 Green St, Central Sq, Cambridge",
-      "our_date": "2026-11-26",
+      "our_date": "2026-12-03",
       "source_count": 2,
       "claims": [
         {
@@ -344,40 +314,10 @@
       }
     },
     {
-      "event_id": "5ED3301D-8CE8-45D1-8094-C380C699DA99",
-      "event_name": "Rueda in the Pahk",
-      "our_location": "Jill Brown Rhone Park, 389 Massachusetts Ave, Cambridge, MA 02139",
-      "our_date": "2026-11-01",
-      "source_count": 1,
-      "claims": [
-        {
-          "url": "https://www.facebook.com/events/1702605367827796/1735471407874525/",
-          "location": "Cambridge, MA",
-          "date": "2026-09-06",
-          "instant": null,
-          "via": "facebook-preview",
-          "city_level": true,
-          "error": null
-        }
-      ],
-      "location": {
-        "verdict": "agree",
-        "notes": [
-          "facebook.com/events/1702605367827796/17354714 (facebook-preview): agree — same address text"
-        ]
-      },
-      "date": {
-        "verdict": "unknown",
-        "notes": [
-          "recurring series — upstream dates not compared"
-        ]
-      }
-    },
-    {
       "event_id": "C59D1989-7F95-4EE8-AD81-EA4DA41A8AD5",
       "event_name": "Sazón Saturday",
       "our_location": "Lili Latin Dance, 423 W Broadway, Ste 202, South Boston, MA 02127",
-      "our_date": "2026-12-19",
+      "our_date": "2027-01-16",
       "source_count": 2,
       "claims": [
         {
@@ -432,55 +372,6 @@
       "date": {
         "verdict": "unknown",
         "notes": []
-      }
-    },
-    {
-      "event_id": "8CCA30E6-6C4B-4E0E-8A78-BCA2C5761DE2",
-      "event_name": "Flow Friday at The Anchor: Bachata Class & Social",
-      "our_location": "The Anchor, 1 Shipyard Park, Charlestown, MA 02129",
-      "our_date": "2026-11-06",
-      "source_count": 3,
-      "claims": [
-        {
-          "url": "https://www.eventbrite.com/e/flow-friday-at-the-anchor-tickets-1997187023149",
-          "location": "The Anchor Boston, 1 Shipyard Park, Charlestown, MA 02129, Charlestown, MA",
-          "date": "2026-08-28",
-          "instant": "2026-08-28T19:00:00-04:00",
-          "via": "json-ld",
-          "city_level": false,
-          "error": null
-        },
-        {
-          "url": "https://www.facebook.com/events/1393051752744141/",
-          "location": "Boston, MA",
-          "date": "2026-08-28",
-          "instant": null,
-          "via": "facebook-preview",
-          "city_level": true,
-          "error": null
-        },
-        {
-          "url": "message:%3C1E.1C.17072.DF12F8A6@i-0d57859519e2973e8.mta1vrest.sd.prd.sparkpost%3E",
-          "location": null,
-          "date": null,
-          "instant": null,
-          "via": null,
-          "city_level": false,
-          "error": "InvalidSchema"
-        }
-      ],
-      "location": {
-        "verdict": "agree",
-        "notes": [
-          "eventbrite.com/e/flow-friday-at-the-anchor-ti (json-ld): agree — same street number (1)",
-          "facebook.com/events/1393051752744141/ (facebook-preview): agree — 1.6km apart, within the same town"
-        ]
-      },
-      "date": {
-        "verdict": "unknown",
-        "notes": [
-          "recurring series — upstream dates not compared"
-        ]
       }
     },
     {
@@ -631,7 +522,7 @@
     {
       "event_id": "eb-2003488878167",
       "event_name": "GIRLS LOVE BACHATA",
-      "our_location": "525 Market St, Lowell, MA 01852",
+      "our_location": "Cafeto, 1018 Gorham Street, Lowell, MA 01852, Lowell, MA",
       "our_date": "2026-11-25",
       "source_count": 1,
       "claims": [
@@ -646,9 +537,9 @@
         }
       ],
       "location": {
-        "verdict": "disagree",
+        "verdict": "agree",
         "notes": [
-          "eventbrite.com/e/girls-love-bachata-tickets-2 (json-ld): disagree — 2.3km apart"
+          "eventbrite.com/e/girls-love-bachata-tickets-2 (json-ld): agree — same address text"
         ]
       },
       "date": {
@@ -799,7 +690,7 @@
       "event_name": "6th Annual Salsa & Bachata Thanksgiving Eve Party",
       "our_location": "Dante Alighieri Society of Massachusetts, 41 Hampshire St, Cambridge, MA",
       "our_date": "2026-11-25",
-      "source_count": 2,
+      "source_count": 3,
       "claims": [
         {
           "url": "https://www.eventbrite.com/e/6th-annual-salsa-bachata-thanksgiving-eve-party-tickets-2004471430006",
@@ -818,6 +709,15 @@
           "via": "facebook-preview",
           "city_level": true,
           "error": null
+        },
+        {
+          "url": "https://posh.vip/e/6th-annual-salsa-bachata-thanksgiving-eve-party",
+          "location": null,
+          "date": null,
+          "instant": null,
+          "via": null,
+          "city_level": false,
+          "error": "no structured data"
         }
       ],
       "location": {
@@ -889,6 +789,296 @@
       "date": {
         "verdict": "unknown",
         "notes": []
+      }
+    },
+    {
+      "event_id": "36660D31-3457-4CE8-91B2-0770DFC04D48",
+      "event_name": "Lili Latin Dance Presents: Sazon Saturday Special Food Drive",
+      "our_location": "423 West Broadway, Boston, MA, United States, Massachusetts 02127",
+      "our_date": "2026-12-05",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://facebook.com/events/s/lili-latin-dance-presents-sazo/1143087098264251/",
+          "location": "Boston, MA",
+          "date": "2026-12-05",
+          "instant": null,
+          "via": "facebook-preview",
+          "city_level": true,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "facebook.com/events/s/lili-latin-dance-presen (facebook-preview): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "facebook.com/events/s/lili-latin-dance-presen (facebook-preview): says 2026-12-05"
+        ]
+      }
+    },
+    {
+      "event_id": "C77130B0-73C6-4597-9875-A786F4EA78D4",
+      "event_name": "Saborcito @ El Barco - Salsa/Bachata Night",
+      "our_location": "50 Dalton Street, Boston, MA 02115, Boston, MA",
+      "our_date": "2026-12-10",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/sabor-latino-el-barco-salsabachata-night-tickets-1991805539988",
+          "location": "El Barco | Tacos x Tequilas, 50 Dalton Street, Boston, MA 02115, Boston, MA",
+          "date": "2026-07-08",
+          "instant": "2026-07-08T20:00:00-04:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/sabor-latino-el-barco-salsab (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "disagree",
+        "notes": [
+          "eventbrite.com/e/sabor-latino-el-barco-salsab (json-ld): says 2026-07-08"
+        ]
+      }
+    },
+    {
+      "event_id": "5005EE9D-EAE9-481B-83D5-981ABDDE6EA0",
+      "event_name": "Timba Messengers at the Beehive",
+      "our_location": "The Beehive, 541 Tremont St, Boston, MA  02116, United States",
+      "our_date": "2026-11-28",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.instagram.com/reel/DfnVlwdMWD6",
+          "location": null,
+          "date": null,
+          "instant": null,
+          "via": null,
+          "city_level": false,
+          "error": "no structured data"
+        }
+      ],
+      "location": {
+        "verdict": "unknown",
+        "notes": []
+      },
+      "date": {
+        "verdict": "unknown",
+        "notes": []
+      }
+    },
+    {
+      "event_id": "ukbq9vcdhv8jd3ejbh7pmivcus@google.com",
+      "event_name": "La Parranda Navideña Con Rumbaland",
+      "our_location": "El Barco – Mexican Restaurant & Tequila Bar in Boston’s Back Bay, 50 Dalton Street, Boston, MA 02115",
+      "our_date": "2026-12-19",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/la-parranda-navidena-con-rumbaland-tickets-2005097774419",
+          "location": "El Barco – Mexican Restaurant & Tequila Bar in Boston’s Back Bay, 50 Dalton Street, Boston, MA 02115, Boston, MA",
+          "date": "2026-12-19",
+          "instant": "2026-12-19T21:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/la-parranda-navidena-con-rum (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/la-parranda-navidena-con-rum (json-ld): says 2026-12-19"
+        ]
+      }
+    },
+    {
+      "event_id": "eb-2005060338447",
+      "event_name": "Mega Gitazo - Salsa & Gaitas",
+      "our_location": "Peka Restaurant, 304 Washington Street, Boston, MA 02135, Boston, MA",
+      "our_date": "2026-12-10",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/mega-gitazo-salsa-gaitas-tickets-2005060338447",
+          "location": "Peka Restaurant, 304 Washington Street, Boston, MA 02135, Boston, MA",
+          "date": "2026-12-10",
+          "instant": "2026-12-10T19:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/mega-gitazo-salsa-gaitas-tic (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/mega-gitazo-salsa-gaitas-tic (json-ld): says 2026-12-10"
+        ]
+      }
+    },
+    {
+      "event_id": "8hukqgokfnlfuhhgi9ofdmago4@google.com",
+      "event_name": "The 10th Annual Salsa & Bachata New Year's Eve Gala",
+      "our_location": "Dante Alighieri Society of Massachusetts, 41 Hampshire St, Cambridge, MA",
+      "our_date": "2026-12-31",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/the-10th-annual-salsa-bachata-new-years-eve-gala-tickets-2005293748583",
+          "location": "Dante Alighieri Society of Massachusetts, 41 Hampshire Street, Cambridge, MA 02139, Cambridge, MA",
+          "date": "2026-12-31",
+          "instant": "2026-12-31T21:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/the-10th-annual-salsa-bachat (json-ld): agree — same street number (41)"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/the-10th-annual-salsa-bachat (json-ld): says 2026-12-31"
+        ]
+      }
+    },
+    {
+      "event_id": "eb-2004872776444",
+      "event_name": "Valentines konpa & bachata day party",
+      "our_location": "Cocomango Speakeasy, 50 Cambridgepark Drive, Cambridge, MA 02140, Cambridge, MA",
+      "our_date": "2027-02-14",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/valentines-konpa-bachata-day-party-tickets-2004872776444",
+          "location": "Cocomango Speakeasy, 50 Cambridgepark Drive, Cambridge, MA 02140, Cambridge, MA",
+          "date": "2027-02-14",
+          "instant": "2027-02-14T15:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/valentines-konpa-bachata-day (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/valentines-konpa-bachata-day (json-ld): says 2027-02-14"
+        ]
+      }
+    },
+    {
+      "event_id": "lous-41c375b1",
+      "event_name": "Latin DANCE NIGHT – kristalis y las nenas del swing",
+      "our_location": "Lou's, 13 Brattle St, Cambridge, MA 02138",
+      "our_date": "2026-12-09",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.wearelous.com/lous-live/latin-night-december",
+          "location": null,
+          "date": "2026-12-09",
+          "instant": "2026-12-09T19:00:00-0500",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "unknown",
+        "notes": []
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "wearelous.com/lous-live/latin-night-december (json-ld): says 2026-12-09"
+        ]
+      }
+    },
+    {
+      "event_id": "a8nd6a10t8s8cbsv3dciidbel0@google.com",
+      "event_name": "Noise: Tribute to Colombian Salsa",
+      "our_location": "PKL Boston, 64 C St, South Boston, MA 02127",
+      "our_date": "2026-12-12",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://posh.vip/e/noise-tribute-to-colombian-salsa",
+          "location": null,
+          "date": null,
+          "instant": null,
+          "via": null,
+          "city_level": false,
+          "error": "no structured data"
+        }
+      ],
+      "location": {
+        "verdict": "unknown",
+        "notes": []
+      },
+      "date": {
+        "verdict": "unknown",
+        "notes": []
+      }
+    },
+    {
+      "event_id": "1an0tef5tp8kvqtpv6tdmjp4t0@google.com",
+      "event_name": "Together | A night of gratitude!",
+      "our_location": "320 W Center St, Suite 113, West Bridgewater, MA 02379",
+      "our_date": "2026-11-28",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/together-a-night-of-gratitude-konpa-bachata-salsa-kizomba-and-more-tickets-2004981833637",
+          "location": "ME Collective, 320 W Center St, Ste 113, West Bridgewater, MA 02379, West Bridgewater, MA",
+          "date": "2026-11-28",
+          "instant": "2026-11-28T20:30:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/together-a-night-of-gratitud (json-ld): agree — same street number (113, 320)"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/together-a-night-of-gratitud (json-ld): says 2026-11-28"
+        ]
       }
     }
   ]
