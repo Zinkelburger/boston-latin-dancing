@@ -51,6 +51,11 @@ _WEEKDAY_WORDS = frozenset(
     form for day in ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
     for form in (day, day + "s"))
 
+_MONTH_WORDS = frozenset({
+    "january", "february", "march", "april", "may", "june", "july", "august",
+    "september", "october", "november", "december",
+})
+
 # Tokens shorter than this identify nothing on their own ("w" from "w/ Tina",
 # "co" from "Dance Co"), so they cannot serve as the distinguishing word.
 _DISTINCTIVE_MIN_LEN = 3
@@ -164,6 +169,13 @@ def names_are_same_series(a: str, b: str) -> bool:
     words_a = content_words(a)
     words_b = content_words(b)
     if not words_a or not words_b:
+        return False
+    # Each names something of its own and they share none of it: "Tango Dance
+    # Night" and "Latin Dance Night at Lou's" overlap only on what every event
+    # here is called. A month says when, not what.
+    own_a = distinctive_words(words_a) - _MONTH_WORDS
+    own_b = distinctive_words(words_b) - _MONTH_WORDS
+    if own_a and own_b and not shared_word_count(own_a, own_b):
         return False
     shared = shared_word_count(words_a, words_b)
     smaller = min(len(words_a), len(words_b))

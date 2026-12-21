@@ -231,3 +231,15 @@ def test_fuzzy_floor_matches_its_comment():
 def test_source_names_come_from_load_sources(monkeypatch):
     monkeypatch.setattr(scraper_utils, "load_sources", lambda: [{"id": "x", "name": "X Cal"}, {"id": "y"}])
     assert sources.load_source_names() == {"x": "X Cal"}
+
+
+def test_nights_that_share_only_generic_words_are_different_series():
+    # 2026-12-21: Lou's Jan 20 tango night was folded into its Jan 13 Latin
+    # night (same venue, both Wednesdays, both "dance night"), so the map
+    # listed Latin dancing on the tango date.
+    same = names.names_are_same_series
+    latin = names.normalize_name("January Latin Dance Night at Lou's | Lessons & Social Dancing")
+    assert not same(latin, names.normalize_name("TANGO DANCE NIGHT"))
+    # A month is when, not what: monthly editions stay one series.
+    assert same("january latin dance night", "february latin dance night")
+    assert same(latin, names.normalize_name("Latin DANCE NIGHT"))
