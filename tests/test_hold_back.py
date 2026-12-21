@@ -29,6 +29,9 @@ def finish_env(store, tmp_path, monkeypatch):
     monkeypatch.setattr(verify_events, "REPORT_PATH", report)
     monkeypatch.setattr(event_doctor, "REPORT_PATH", report)
     monkeypatch.setattr(event_doctor, "SIGNALS_PATH", tmp_path / "signals.json")
+    # Copied at import, so conftest's redirect misses it once another test file
+    # has imported the doctor: the tripwire then compared with the real map.
+    monkeypatch.setattr(event_doctor, "PUBLIC_EVENTS_JSON", paths.PUBLIC_EVENTS_JSON)
     monkeypatch.setattr(event_doctor, "load_sources", lambda: [])
     monkeypatch.setattr(event_doctor, "scraper_commands", lambda: [])
     monkeypatch.setattr(check_links, "REPORT_PATH", tmp_path / "links.json")
