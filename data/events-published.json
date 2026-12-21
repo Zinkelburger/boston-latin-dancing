@@ -475,16 +475,11 @@
       "bachata"
     ],
     "cost": "$17.85",
-    "recurring": true,
+    "recurring": false,
     "urls": [
       "https://www.wearelous.com/lous-live/latin-night-january"
     ],
-    "recurrences": [
-      "2027-01-13T19:00:00-05:00",
-      "2027-01-20T19:00:00.399000-05:00"
-    ],
     "slug": "january-latin-dance-night-at-lou-s-lessons-social-dancing-eb-20070",
-    "recurrenceLabel": "Every Wednesday",
     "organizer": "Eventbrite Boston Latin Dance"
   },
   {
@@ -606,6 +601,31 @@
     ],
     "slug": "sushi-con-salsa-_6crjic1",
     "organizer": "Greater Boston Dance Socials (Beatrice)"
+  },
+  {
+    "id": "lous-1baf813c",
+    "name": "TANGO DANCE NIGHT",
+    "startDate": "2027-01-20T19:00:00.399000-05:00",
+    "endDate": "2027-01-20T23:00:00.399000-05:00",
+    "dayOfWeek": "Wednesday",
+    "location": "Lou's, 13 Brattle St, Cambridge, MA 02138",
+    "lat": 42.3736,
+    "lng": -71.1212,
+    "description": "JOIN US FOR TANGO NIGHT\nWednesday, JANUARY 20\nJoin us for an evening of Argentine tango music, dancing, and socializing at Lou’s!\nPlease book in advance. We cap tickets to keep the floor comfortable, and last time we sold out with a long waitlist. If tickets remain, they will be sold at the door first-come, first-served. Otherwise guests can join the waitlist on arrival.\nWe will teach a beginner lesson followed by dancing for the rest of the evening with music from DJ Facha. The format will be traditional tango sets (tandas) with short salsa/bachata/merengue breaks in between. We recommend wearing comfortable shoes that can pivot easily on a smooth floor.\nWhether you’re an experienced dancer or looking to try something new, everyone is welcome. No partner or experience is required.\nSchedule:\nWednesday, January 20, 2027\n7:00–8:00 PM — Beginner Tango Lesson\n8:00–11:00 PM — Tango Dancing and Socializing\nAdmission:\nLesson + Social: $20\nSocial Only: $15\nGet Tickets\nLou’s validates parking at the Harvard Square Parking Garage (20 Eliot Street).\nHosted by: Sam Galler & Common Steps\nIG: @\nsmgaller\n& @\ncommonsteps",
+    "url": "https://www.wearelous.com/lous-live/tango-night-jan20",
+    "styles": [
+      "other",
+      "salsa",
+      "bachata",
+      "merengue"
+    ],
+    "cost": "$20",
+    "recurring": false,
+    "artist": "Tango Dance Night",
+    "artistUrl": "https://www.instagram.com/smgaller/",
+    "venueId": "lous-live",
+    "slug": "tango-dance-night-lous-1ba",
+    "organizer": "Lou's Live (Cambridge)"
   },
   {
     "id": "dancefam-2785",
