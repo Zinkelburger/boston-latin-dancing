@@ -277,7 +277,7 @@ def test_fetch_sends_the_right_identity(monkeypatch):
     su.fetch("https://example.test/a")
     su.fetch("https://example.test/b", browser=True)
     assert calls[0][1]["headers"]["User-Agent"] == su.DEV_UA
-    assert "andrewlbernal@gmail.com" in su.DEV_UA
+    assert "@" not in su.DEV_UA, "no personal address goes out with every request"
     assert calls[1][1]["headers"]["User-Agent"] == su.BROWSER_UA
     assert calls[0][1]["timeout"] == 20
 
@@ -304,7 +304,7 @@ def test_nominatim_gap_is_enforced_between_any_two_requests(monkeypatch):
     assert len(slept) == 1 and abs(slept[0] - (su.NOMINATIM_MIN_GAP - 0.2)) < 1e-6
 
 
-def test_nominatim_user_agent_carries_a_contact(monkeypatch):
+def test_nominatim_gets_our_client_name_not_the_librarys(monkeypatch):
     seen = {}
 
     def fake_get(url, **kwargs):
@@ -642,6 +642,38 @@ def test_scrape_fiesta_dance_fixture():
     assert first["dayOfWeek"] == "Saturday"  # Sept 12 2026 is a Saturday; the page's weekday is not trusted
     assert second["location"].startswith("Agave Mexican Grill & Cantina, 197A Boston Post Rd W")
     assert first["id"] != second["id"]
+
+
+def _fiesta_page(*lines):
+    return "<div class='sqs-block-content'>" + "".join(f"<p>{x}</p>" for x in lines) + "</div>"
+
+
+def test_a_page_of_past_socials_is_read_not_broken(registry, monkeypatch):
+    # 2026-12-21: both studios still listed early December, every date was
+    # dropped as past, and "nothing parsed" stopped the whole weekly review.
+    import scrape_fiesta_dance as fiesta
+    past = (datetime.now(su.NY_TZ) - timedelta(days=20)).strftime("%A %B %-d")
+    monkeypatch.setattr(fiesta, "fetch", lambda *a, **k: response(_fiesta_page(f"{past} - Sol de Mexico - Milford")))
+    result = fiesta.fetch_source({})
+    assert result.events == [] and result.raw_found == 1
+    monkeypatch.setattr(fiesta, "fetch", lambda *a, **k: response("<p>Coming soon</p>"))
+    assert fiesta.fetch_source({}).raw_found == 0
+
+
+def test_a_named_fiesta_social_keeps_its_venue():
+    import scrape_fiesta_dance as fiesta
+    page = _fiesta_page("Saturday December 12 - Fiesta Dance Holiday Social - Sol de Mexico - Milford")
+    [ev] = fiesta.parse_socials_page(page, today=datetime(2026, 12, 1, tzinfo=su.NY_TZ))
+    assert ev["location"] == "Sol de Mexico, 350 E Main St, Milford, MA 01757"
+
+
+def test_a_scraper_that_fails_once_is_run_again(monkeypatch, tmp_path):
+    import run_pipeline
+    flag = tmp_path / "ran"
+    code = f"import pathlib,sys; p=pathlib.Path({str(flag)!r}); ok=p.exists(); p.touch(); sys.exit(0 if ok else 1)"
+    monkeypatch.setattr(run_pipeline, "scraper_commands", lambda only=None: [("flaky", [sys.executable, "-c", code])])
+    [result] = run_pipeline.run_scrapers(timeout=10)
+    assert result["ok"] is True
 
 
 def test_scrape_eastboston_fixture(monkeypatch):

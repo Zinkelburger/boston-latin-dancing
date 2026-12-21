@@ -120,3 +120,18 @@ def test_venue_unknown_listing_is_never_geocoded(monkeypatch):
     )
     assert pinned["lat"] == 42.3588336
     assert "venueUnknown" not in pinned
+
+
+def test_a_class_slot_before_the_social_does_not_cut_the_night_short():
+    # The December 2026 page.
+    text = ("TIME: 7-8PM FOOTWORK CHALLENGE CLASS & BEGINNER BOOTCAMP, 8-11PM SOCIAL DANCING "
+            "MUSIC FORMAT: 70% BACHATA PARKING: FREE AFTER 7PM")
+    assert jandl.parse_hours(text) == ((19, 0), (23, 0))
+
+
+def test_a_past_social_still_proves_the_page_is_readable(monkeypatch):
+    class Page:
+        text = SOCIALS_HTML
+    monkeypatch.setattr(jandl, "fetch", lambda *a, **k: Page)
+    events, listed = jandl.fetch_events(jandl.SOCIALS_URL, now=datetime(2026, 12, 21, tzinfo=NY))
+    assert events == [] and listed == 1

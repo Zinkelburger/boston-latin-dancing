@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import html
 import math
+import os
 import re
 import sys
 import time
@@ -45,10 +46,11 @@ NY_TZ = ZoneInfo("America/New_York")
 
 # ── User agents ──────────────────────────────────────────────────────
 #
-# DEV_UA is the honest identity for feeds and APIs that don't care who asks
-# (Google Calendar ICS, Squarespace JSON, Nominatim — which *requires* a
-# contact address in the UA per its usage policy).
-DEV_UA = "boston-latin-dance/1.0 (+https://bostonsalsa.org; andrewlbernal@gmail.com)"
+# DEV_UA is for feeds and APIs that don't care who asks (Google Calendar ICS,
+# Squarespace JSON, Nominatim, which wants a client name of its own rather than
+# a library's default). It names nobody: no personal address goes out with
+# every request. To identify yourself to a service, set BLD_USER_AGENT.
+DEV_UA = os.environ.get("BLD_USER_AGENT") or "event-calendar-fetcher/1.0"
 # BROWSER_UA is for sites behind Cloudflare or bot filters (Eventbrite, Wix,
 # some WordPress hosts) that serve a browser a page and a script an error.
 # The single definition lives here; no scraper should carry its own copy.

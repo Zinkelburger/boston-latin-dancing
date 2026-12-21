@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from scraper_utils import (
     MONTH_NAME_RE,
     NY_TZ,
+    ScrapeResult,
     fetch,
     make_event,
     month_number,
@@ -82,6 +83,11 @@ def parse_social_line(text: str, today: datetime) -> dict | None:
         return None
 
     _day_name, month_str, day_num, venue, city_hint = m.groups()
+    # "Date - Fiesta Dance Holiday Social - Sol de Mexico - Milford": a named
+    # social puts its title first, so the venue is the part before the city.
+    if " - " in city_hint:
+        venue, city_hint = city_hint.rsplit(" - ", 1)
+        venue = venue.rsplit(" - ", 1)[-1]
     month = month_number(month_str)
     if not month:
         return None
@@ -119,9 +125,9 @@ def parse_social_line(text: str, today: datetime) -> dict | None:
     )
 
 
-def parse_socials_page(page_html: str, today: datetime | None = None) -> list[dict]:
-    """Parse the socials listing page into DanceEvent dicts."""
-    today = today or datetime.now(NY_TZ)
+def listed_lines(page_html: str) -> list[str]:
+    """Every dated social on the page, past ones included: proof that the
+    layout is still the one we can read, even in a week with nothing ahead."""
     soup = BeautifulSoup(page_html, "html.parser")
 
     lines: list[str] = []
@@ -134,10 +140,15 @@ def parse_socials_page(page_html: str, today: datetime | None = None) -> list[di
     if not lines:
         for node in soup.find_all(string=LINE_RE):
             lines.extend(s for s in split_entries(node.strip()) if LINE_RE.match(s))
+    return list(dict.fromkeys(lines))  # nested blocks repeat their text
 
+
+def parse_socials_page(page_html: str, today: datetime | None = None) -> list[dict]:
+    """Parse the socials listing page into DanceEvent dicts."""
+    today = today or datetime.now(NY_TZ)
     events: list[dict] = []
     seen: set[str] = set()
-    for line in lines:
+    for line in listed_lines(page_html):
         ev = parse_social_line(line, today)
         if not ev or ev["id"] in seen:
             continue
@@ -148,11 +159,14 @@ def parse_socials_page(page_html: str, today: datetime | None = None) -> list[di
     return events
 
 
-def fetch_source(source: dict) -> list[dict]:
+def fetch_source(source: dict) -> ScrapeResult:
     listing_url = source.get("url", SOCIALS_URL)
     print(f"Fetching socials from {listing_url}")
     page = fetch(listing_url, timeout=15).text
-    return parse_socials_page(page)
+    events = parse_socials_page(page)
+    listed = len(listed_lines(page))
+    note = "every social on the page is past" if listed and not events else ""
+    return ScrapeResult(events, raw_found=listed, note=note)
 
 
 def main(argv: list[str] | None = None) -> int:

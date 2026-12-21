@@ -124,7 +124,8 @@ UTC equivalents.
 - **Tripwire** → if the published live-event count drops below 70% of the
   previous run, `run_pipeline.py` restores the previous published files and
   exits 2, so nothing is committed. A failed scrape can't blank the site.
-- **Scraper failures** are per-source and non-fatal; they're listed under
+- **Scraper failures** are retried once, then per-source and non-fatal for the
+  daily refresh (the weekly `--review` run stops on them); they're listed under
   `scrapers_failed` in the summary JSON in `refresh.log`. A failed scraper
   exits 1, records `fetch_error` in `data/scraper-health.json`, and leaves
   its previous `data/scraped/<id>.json` in place — a stale file beats an

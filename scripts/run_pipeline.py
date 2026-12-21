@@ -48,7 +48,9 @@ STDERR_TAIL_CHARS = 600
 
 
 def run_scrapers(only: str | None = None, timeout: int = 180) -> list[dict]:
-    """Run every registered scraper sequentially, capturing output.
+    """Run every registered scraper sequentially, capturing output; run any
+    that failed once more at the end. One slow Facebook page load among 26
+    sources (2026-12-21) is not a reason to stop the whole week.
 
     Returns one dict per source, in registry order:
     ``{"source_id", "ok", "returncode", "seconds", "stderr_tail"}``. A
@@ -56,35 +58,45 @@ def run_scrapers(only: str | None = None, timeout: int = 180) -> list[dict]:
     synthetic return code; nothing here raises, so one broken scraper never
     stops the others.
     """
-    results: list[dict] = []
-    for sid, argv in scraper_commands(only=only):
-        started = time.monotonic()
-        try:
-            proc = subprocess.run(
-                argv, capture_output=True, text=True, timeout=timeout, cwd=str(ROOT),
-            )
-            returncode, stderr = proc.returncode, proc.stderr
-        except subprocess.TimeoutExpired as exc:
-            returncode = -1
-            partial = exc.stderr or ""
-            if isinstance(partial, bytes):
-                partial = partial.decode("utf-8", "replace")
-            stderr = f"{partial}\ntimeout after {timeout}s"
-        except OSError as exc:
-            returncode = -1
-            stderr = f"could not launch scraper: {exc}"
-        seconds = round(time.monotonic() - started, 1)
-        results.append({
-            "source_id": sid,
-            "ok": returncode == 0,
-            "returncode": returncode,
-            "seconds": seconds,
-            "stderr_tail": stderr.strip()[-STDERR_TAIL_CHARS:],
-        })
-        if returncode != 0:
-            print(f"SCRAPER FAILED: {sid} (exit {returncode}, {seconds}s)\n"
-                  f"{results[-1]['stderr_tail']}", file=sys.stderr)
+    commands = scraper_commands(only=only)
+    results = [_run_scraper(sid, argv, timeout) for sid, argv in commands]
+    for i, (sid, argv) in enumerate(commands):
+        if not results[i]["ok"]:
+            print(f"retrying {sid}", file=sys.stderr)
+            again = _run_scraper(sid, argv, timeout)
+            again["seconds"] = round(again["seconds"] + results[i]["seconds"], 1)
+            results[i] = again
     return results
+
+
+def _run_scraper(sid: str, argv: list[str], timeout: int) -> dict:
+    started = time.monotonic()
+    try:
+        proc = subprocess.run(
+            argv, capture_output=True, text=True, timeout=timeout, cwd=str(ROOT),
+        )
+        returncode, stderr = proc.returncode, proc.stderr
+    except subprocess.TimeoutExpired as exc:
+        returncode = -1
+        partial = exc.stderr or ""
+        if isinstance(partial, bytes):
+            partial = partial.decode("utf-8", "replace")
+        stderr = f"{partial}\ntimeout after {timeout}s"
+    except OSError as exc:
+        returncode = -1
+        stderr = f"could not launch scraper: {exc}"
+    seconds = round(time.monotonic() - started, 1)
+    result = {
+        "source_id": sid,
+        "ok": returncode == 0,
+        "returncode": returncode,
+        "seconds": seconds,
+        "stderr_tail": stderr.strip()[-STDERR_TAIL_CHARS:],
+    }
+    if returncode != 0:
+        print(f"SCRAPER FAILED: {sid} (exit {returncode}, {seconds}s)\n"
+              f"{result['stderr_tail']}", file=sys.stderr)
+    return result
 
 
 def main() -> int:

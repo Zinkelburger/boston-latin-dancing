@@ -54,8 +54,10 @@ UPCOMING_RE = re.compile(
     re.I,
 )
 MONTH_DAY_RE = re.compile(rf"({MONTH_NAME_RE})\.?\s+({DAY_NUM_RE})", re.I)
-TIME_RE = re.compile(
-    r"TIME\s*:\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm)?\s*[-–to]+\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm)",
+# The TIME: line can give two slots ("7-8PM CLASS, 8-11PM SOCIAL DANCING").
+TIME_LINE_RE = re.compile(r"TIME\s*:\s*(.*?)(?=(?:MUSIC FORMAT|PARKING|TRAIN|COST)\s*:|$)", re.I)
+HOURS_RE = re.compile(
+    r"(\d{1,2})(?::(\d{2}))?\s*(am|pm)?\s*[-–to]+\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm)",
     re.I,
 )
 COST_RE = re.compile(r"COST\s*:\s*(\$\s?\d+(?:\.\d{2})?(?:\s+cash(?:\s+only)?)?)", re.I)
@@ -93,12 +95,15 @@ def resolve_year(month: int, day: int, now: datetime) -> datetime | None:
 
 def parse_hours(text: str) -> tuple[tuple[int, int], tuple[int, int]] | None:
     """``TIME: 7-11PM`` → ((19, 0), (23, 0)). A start with no am/pm borrows
-    the end's; an end that lands before the start crosses midnight."""
-    m = TIME_RE.search(text)
-    if not m:
+    the end's; an end that lands before the start crosses midnight. Several
+    slots run from the first one's start to the last one's end."""
+    line = TIME_LINE_RE.search(text)
+    slots = HOURS_RE.findall(line.group(1)) if line else []
+    if not slots:
         return None
-    sh, sm, sap, eh, em, eap = m.groups()
-    sap = (sap or eap).lower()
+    sh, sm, sap, _, _, first_eap = slots[0]
+    _, _, _, eh, em, eap = slots[-1]
+    sap = (sap or first_eap).lower()
     eap = eap.lower()
 
     def to24(h: str, ap: str) -> int:
@@ -133,6 +138,12 @@ def parse_socials_page(html: str, now: datetime) -> list[dict]:
         seen.add(start.isoformat())
         rows.append({"date": start, "hours": hours, "cost": cost, "music_format": music_format})
     return rows
+
+
+def listed_dates(html: str) -> int:
+    """Dates on the "Upcoming Social" heading, past ones included."""
+    m = UPCOMING_RE.search(page_text(html))
+    return len(MONTH_DAY_RE.findall(m.group(1))) if m else 0
 
 
 def _styles_from_format(music_format: str | None) -> list[str] | None:
@@ -193,14 +204,16 @@ def fetch_events(listing_url: str, now: datetime | None = None) -> tuple[list[di
     events = [row_to_event(row, listing_url) for row in rows]
     for ev in events:
         print(f"  [keep] {ev['startDate'][:16]}  {ev['name']}  {ev.get('cost') or ''}")
-    return events, len(rows)
+    return events, listed_dates(html)
 
 
 def fetch_source(source: dict) -> ScrapeResult:
     listing_url = source.get("url") or SOCIALS_URL
     print(f"Fetching Buena Vibra socials page {listing_url}")
     events, raw_found = fetch_events(listing_url)
-    note = "" if raw_found else "page loaded but has no 'Upcoming Social' heading — layout changed?"
+    note = "page loaded but has no 'Upcoming Social' heading — layout changed?"
+    if raw_found:
+        note = "" if events else "the social on the page is past; the next one is not up yet"
     return ScrapeResult(events, raw_found=raw_found, note=note)
 
 
