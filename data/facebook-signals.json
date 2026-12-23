@@ -1,6 +1,6 @@
 {
   "bobas": {
-    "checked_at": "2026-12-21T15:53:06-05:00",
+    "checked_at": "2026-12-23T12:01:53-05:00",
     "source_url": "https://www.facebook.com/profile.php?id=61551665503735&sk=events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -16,17 +16,11 @@
     "errors": []
   },
   "dantes-inferno-fb": {
-    "checked_at": "2026-12-21T15:54:59-05:00",
+    "checked_at": "2026-12-23T12:02:17-05:00",
     "source_url": "https://www.facebook.com/DantesSalsaInferno/events",
     "status": "no_upcoming",
     "upcoming_events": [],
-    "latest_post": {
-      "text": "Dante's Salsa Inferno created an event . 5d, 5 days ago Wednesday, December 16, 2026 at 4:48 AM 5d · Shared with This is a public event, so your post will be visible to anyone on Facebook. Fri, Dec 18 Dante's Salsa Inferno Dec 18th Salsa/Bachata Social! The Dante Alighieri Society of Massachusetts Dance · 175 people",
-      "dates": [
-        "2026-12-16",
-        "2026-12-18"
-      ]
-    },
+    "latest_post": null,
     "albums": [
       {
         "title": "Dante's Salsa Inferno - 08/02/24",
@@ -68,17 +62,11 @@
     "errors": []
   },
   "dantes-salsa": {
-    "checked_at": "2026-12-21T15:54:14-05:00",
+    "checked_at": "2026-12-23T12:02:07-05:00",
     "source_url": "https://www.facebook.com/FuegoyCandelaSalsa/events",
     "status": "no_upcoming",
     "upcoming_events": [],
-    "latest_post": {
-      "text": "Fuego y Candela Salsa Socials created an event . Wednesday, November 18, 2026 at 4:45 AM November 18 · Shared with This is a public event, so your post will be visible to anyone on Facebook. Fri, Nov 20 Dante's Salsa Inferno Nov 20th Salsa/Bachata Social! The Dante Alighieri Society of Massachusetts Dance · 124 people",
-      "dates": [
-        "2026-11-18",
-        "2026-11-20"
-      ]
-    },
+    "latest_post": null,
     "albums": [
       {
         "title": "Fuego y Candela 15-Year Anniversary Salsa Extravaganza!",
@@ -110,17 +98,11 @@
     "errors": []
   },
   "lowell-sitp": {
-    "checked_at": "2026-12-21T15:58:47-05:00",
+    "checked_at": "2026-12-23T12:03:37-05:00",
     "source_url": "https://www.facebook.com/LowellSITP/events",
     "status": "no_upcoming",
     "upcoming_events": [],
-    "latest_post": {
-      "text": "Lowell Salsa In The Park is with Metamovements Latin Dance Company and 4 others . July 24, view post Friday, July 24, 2026 at 1:02 PM July 24 · Shared with Public Thank you Lowell SITP! … See more +37",
-      "dates": [
-        "2026-07-24",
-        "2027-07-24"
-      ]
-    },
+    "latest_post": null,
     "albums": [
       {
         "title": "Summer 2019 - 8.11.19",
@@ -137,22 +119,17 @@
     "errors": []
   },
   "noise-boston-fb": {
-    "checked_at": "2026-12-21T16:00:45-05:00",
+    "checked_at": "2026-12-23T12:04:21-05:00",
     "source_url": "https://www.facebook.com/noise.boston/events",
     "status": "no_upcoming",
     "upcoming_events": [],
-    "latest_post": {
-      "text": "Noise Boston is at PKL . Wednesday, November 25, 2026 at 7:17 AM November 25 at 7:17 AM · Boston, MA · Shared with Public Salsa is salsa # … See more 0:00 / 0:37",
-      "dates": [
-        "2026-11-25"
-      ]
-    },
+    "latest_post": null,
     "albums": [],
     "flyers": [],
     "errors": []
   },
   "sabor-latino": {
-    "checked_at": "2026-12-21T15:57:23-05:00",
+    "checked_at": "2026-12-23T12:02:42-05:00",
     "source_url": "https://www.facebook.com/SaborLatinoBoston/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -190,17 +167,11 @@
     "errors": []
   },
   "tambo-salsa-fb": {
-    "checked_at": "2026-12-21T15:55:57-05:00",
+    "checked_at": "2026-12-23T12:02:27-05:00",
     "source_url": "https://www.facebook.com/Tambosalsa/events",
     "status": "no_upcoming",
     "upcoming_events": [],
-    "latest_post": {
-      "text": "Tambó Salsa created an event . Friday, December 4, 2026 at 7:53 AM December 4 at 7:53 AM · Shared with This is a public event, so your post will be visible to anyone on Facebook. Fri, Dec 11 Tambo Salsa/Bachata Social, Friday Dec 11th Tambó Salsa 46 people interested",
-      "dates": [
-        "2026-12-04",
-        "2026-12-11"
-      ]
-    },
+    "latest_post": null,
     "albums": [
       {
         "title": "2026/12/11 Tambo Salsa Social",
@@ -256,7 +227,7 @@
     "errors": []
   },
   "zouk-bos-fb": {
-    "checked_at": "2026-12-21T15:59:38-05:00",
+    "checked_at": "2026-12-23T12:04:08-05:00",
     "source_url": "https://www.facebook.com/profile.php?id=100090589803309&sk=events",
     "status": "no_upcoming",
     "upcoming_events": [],

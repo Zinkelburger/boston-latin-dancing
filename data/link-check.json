@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-21T21:09:55.533996+00:00",
+  "checked_at": "2026-12-23T17:08:04.274221+00:00",
   "scope": "live",
   "totals": {
-    "urls": 54,
-    "ok": 52,
+    "urls": 57,
+    "ok": 55,
     "broken": 0,
     "unverifiable": 2
   },
@@ -23,7 +23,7 @@
     {
       "url": "https://www.facebook.com/groups/576206842396498",
       "status": 200,
-      "final_url": null,
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F576206842396498",
       "verdict": "unverifiable",
       "note": "no page title — login wall or deleted, cannot distinguish",
       "appears_in": [
@@ -287,6 +287,16 @@
       ]
     },
     {
+      "url": "https://www.eventbrite.com/e/cuban-saturday-night-first-bonche-of-2027-tickets-2007549387259",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: Cuban Saturday Night"
+      ]
+    },
+    {
       "url": "https://www.eventbrite.com/e/first-dance-the-2027-experience-tickets-2005642620067",
       "status": 200,
       "final_url": null,
@@ -462,6 +472,16 @@
       ]
     },
     {
+      "url": "https://www.instagram.com/smgaller/",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "live (Sam Galler (@smgaller))",
+      "appears_in": [
+        "event: TANGO DANCE NIGHT (artist)"
+      ]
+    },
+    {
       "url": "https://www.instagram.com/timbadescontrol/",
       "status": 200,
       "final_url": null,
@@ -560,6 +580,16 @@
       "note": "HTTP 200",
       "appears_in": [
         "event: January Latin Dance Night at Lou's | Lessons & Social Dancing (alt)"
+      ]
+    },
+    {
+      "url": "https://www.wearelous.com/lous-live/tango-night-jan20",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: TANGO DANCE NIGHT"
       ]
     }
   ]

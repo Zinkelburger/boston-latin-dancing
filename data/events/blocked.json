@@ -735,5 +735,16 @@
     "blocked_notes": "A monthly-tuition lambada class series (foundations and dancer labs) at Mango Studio, with no social.",
     "location": "Mango Studio, 26 Central Square, Cambridge",
     "block_key": "lambada beyond the steps|mango studio 26 central square cambridge"
+  },
+  {
+    "id": "nlf-events-series-bachata-technique-social-dancing-intermediate-2",
+    "name": "Series: Bachata Technique & Social Dancing (Intermediate)",
+    "source": "nlf-events",
+    "blocked_reason": "$205 10-week bachata class series, Wednesdays 9-10pm; \"social dancing\" is the class topic, not a social you can drop into.",
+    "blocked_category": "class_only",
+    "blocked_at": "2026-12-23T17:05:47.985324+00:00",
+    "blocked_notes": "$205 10-week bachata class series, Wednesdays 9-10pm; \"social dancing\" is the class topic, not a social you can drop into.",
+    "location": "175 Richdale Ave, 175 Richdale Ave, Cambridge, MA 02140, USA",
+    "block_key": "series bachata technique social dancing intermediate|175 richdale ave 175 richdale ave cambridge ma 02140 usa"
   }
 ]

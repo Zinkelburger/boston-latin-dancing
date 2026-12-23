@@ -1,64 +1,13 @@
 {
-  "checked_at": "2026-12-21T21:05:05.077910+00:00",
+  "checked_at": "2026-12-23T17:05:33.491360+00:00",
   "totals": {
-    "events": 17,
-    "with_multiple_sources": 6,
-    "disagreements": 1,
-    "location_agreed": 6,
-    "location_unknown": 10
+    "events": 28,
+    "with_multiple_sources": 7,
+    "disagreements": 0,
+    "location_agreed": 13,
+    "location_unknown": 15
   },
-  "disagreements": [
-    {
-      "event_id": "372347E7-C86B-4346-807D-E8103E80926E",
-      "event_name": "La Casa de la Bachata | Boston's Biggest Dominican Party at Macumba Latina",
-      "our_location": "Macumba Latina, 477 River Street, Boston, MA 02126, US",
-      "our_date": "2027-01-16",
-      "source_count": 3,
-      "claims": [
-        {
-          "url": "https://www.eventbrite.com/e/bostons-biggest-dominican-party-at-macumba-latina-la-casa-de-la-bachata-tickets-2004325565722",
-          "location": "Cocomango Speakeasy, 50 Cambridgepark Drive, Cambridge, MA 02140, Cambridge, MA",
-          "date": "2027-01-16",
-          "instant": "2027-01-16T21:00:00-05:00",
-          "via": "json-ld",
-          "city_level": false,
-          "error": null
-        },
-        {
-          "url": "https://facebook.com/events/s/bostons-biggest-dominican-part/2118182902154399/",
-          "location": "Boston, MA",
-          "date": "2027-01-16",
-          "instant": null,
-          "via": "facebook-preview",
-          "city_level": true,
-          "error": null
-        },
-        {
-          "url": "https://posh.vip/e/boston-bachata-party-macumba-latina-la-casa-de-la-bachata",
-          "location": null,
-          "date": null,
-          "instant": null,
-          "via": null,
-          "city_level": false,
-          "error": "no structured data"
-        }
-      ],
-      "location": {
-        "verdict": "disagree",
-        "notes": [
-          "eventbrite.com/e/bostons-biggest-dominican-pa (json-ld): disagree — 14.6km apart",
-          "facebook.com/events/s/bostons-biggest-dominic (facebook-preview): agree — same address text"
-        ]
-      },
-      "date": {
-        "verdict": "agree",
-        "notes": [
-          "eventbrite.com/e/bostons-biggest-dominican-pa (json-ld): says 2027-01-16",
-          "facebook.com/events/s/bostons-biggest-dominic (facebook-preview): says 2027-01-16"
-        ]
-      }
-    }
-  ],
+  "disagreements": [],
   "checked": [
     {
       "event_id": "m493k99gsroqpbockbf2e5cgi7@google.com",
@@ -186,7 +135,7 @@
       "event_id": "4BACCA44-811C-4F7E-99D8-7AC8DA46D5CC",
       "event_name": "Bachata Sensual Mondays @ Havana Club",
       "our_location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
-      "our_date": "2026-12-21",
+      "our_date": "2026-12-28",
       "source_count": 1,
       "claims": [
         {
@@ -419,7 +368,7 @@
     {
       "event_id": "372347E7-C86B-4346-807D-E8103E80926E",
       "event_name": "La Casa de la Bachata | Boston's Biggest Dominican Party at Macumba Latina",
-      "our_location": "Macumba Latina, 477 River Street, Boston, MA 02126, US",
+      "our_location": "Cocomango Speakeasy, 50 Cambridgepark Drive, Cambridge, MA 02140, Cambridge, MA",
       "our_date": "2027-01-16",
       "source_count": 3,
       "claims": [
@@ -434,7 +383,7 @@
         },
         {
           "url": "https://facebook.com/events/s/bostons-biggest-dominican-part/2118182902154399/",
-          "location": "Boston, MA",
+          "location": "Boston",
           "date": "2027-01-16",
           "instant": null,
           "via": "facebook-preview",
@@ -452,10 +401,10 @@
         }
       ],
       "location": {
-        "verdict": "disagree",
+        "verdict": "agree",
         "notes": [
-          "eventbrite.com/e/bostons-biggest-dominican-pa (json-ld): disagree — 14.6km apart",
-          "facebook.com/events/s/bostons-biggest-dominic (facebook-preview): agree — same address text"
+          "eventbrite.com/e/bostons-biggest-dominican-pa (json-ld): agree — same address text",
+          "facebook.com/events/s/bostons-biggest-dominic (facebook-preview): agree — 8.1km apart, within the same town"
         ]
       },
       "date": {
@@ -475,7 +424,7 @@
       "claims": [
         {
           "url": "https://facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/",
-          "location": "Cambridge, MA",
+          "location": "Cambridge",
           "date": "2026-12-27",
           "instant": null,
           "via": "facebook-preview",
@@ -486,7 +435,7 @@
       "location": {
         "verdict": "agree",
         "notes": [
-          "facebook.com/events/s/salsa-bachata-social-at (facebook-preview): agree — 82m apart"
+          "facebook.com/events/s/salsa-bachata-social-at (facebook-preview): agree — 3.1km apart, within the same town"
         ]
       },
       "date": {
@@ -557,14 +506,14 @@
       }
     },
     {
-      "event_id": "eb-2004872776444",
-      "event_name": "Valentines konpa & bachata day party",
-      "our_location": "Cocomango Speakeasy, 50 Cambridgepark Drive, Cambridge, MA 02140, Cambridge, MA",
+      "event_id": "cmc7gom4uhjldm0k2iac0ns260@google.com",
+      "event_name": "Valentine’s Day Kompa & Bachata Party",
+      "our_location": "Cocomango Speakeasy, Cambridge, MA",
       "our_date": "2027-02-14",
       "source_count": 2,
       "claims": [
         {
-          "url": "https://www.eventbrite.com/e/valentines-konpa-bachata-day-party-tickets-2004872776444",
+          "url": "https://www.eventbrite.com/e/bostons-valentines-konpa-bachata-day-party-at-cocomango-speakeasy-tickets-2004872776444",
           "location": "Cocomango Speakeasy, 50 Cambridgepark Drive, Cambridge, MA 02140, Cambridge, MA",
           "date": "2027-02-14",
           "instant": "2027-02-14T15:00:00-05:00",
@@ -583,16 +532,344 @@
         }
       ],
       "location": {
-        "verdict": "agree",
+        "verdict": "unknown",
         "notes": [
-          "eventbrite.com/e/valentines-konpa-bachata-day (json-ld): agree — same address text"
+          "eventbrite.com/e/bostons-valentines-konpa-bac (json-ld): unknown — could not geocode both addresses"
         ]
       },
       "date": {
         "verdict": "agree",
         "notes": [
-          "eventbrite.com/e/valentines-konpa-bachata-day (json-ld): says 2027-02-14"
+          "eventbrite.com/e/bostons-valentines-konpa-bac (json-ld): says 2027-02-14"
         ]
+      }
+    },
+    {
+      "event_id": "157DCC91-BAA1-4F73-B9B9-DD7FA9ACDCD8",
+      "event_name": "Salsa at The Loov",
+      "our_location": "The Loov, 72 Joy St, Somerville, MA  02143, United States",
+      "our_date": "2027-01-15",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.theloov.studio/events/salsa-at-the-loov-pt8e7",
+          "location": null,
+          "date": "2027-01-15",
+          "instant": "2027-01-15T19:00:00-0500",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "unknown",
+        "notes": []
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "theloov.studio/events/salsa-at-the-loov-pt8e7 (json-ld): says 2027-01-15"
+        ]
+      }
+    },
+    {
+      "event_id": "dancefam-2785",
+      "event_name": "El Patio del Tipico feat. Hosni Arias y La Banda Estelar",
+      "our_location": "PKL Boston, 64 C Street, Boston, MA 02127",
+      "our_date": "2027-01-24",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://dancefam.org/event/2785",
+          "location": "PKL Boston, 64 C Street, Boston, Massachusetts, 02127",
+          "date": "2027-01-24",
+          "instant": "2027-01-24T22:00:00.000Z",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "dancefam.org/event/2785 (json-ld): agree — same street number (64)"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "dancefam.org/event/2785 (json-ld): says 2027-01-24"
+        ]
+      }
+    },
+    {
+      "event_id": "eb-2005210828567",
+      "event_name": "BLACK &WHITE LATIN PARTY",
+      "our_location": "472-480 Massachusetts Avenue, Cambridge, MA 02139",
+      "our_date": "2026-12-26",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
+          "location": "Middle East Restaurant and Club, 472-480 Massachusetts Avenue, Cambridge, MA 02139, Cambridge, MA",
+          "date": "2026-12-26",
+          "instant": "2026-12-26T19:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/black-white-latin-party-tick (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/black-white-latin-party-tick (json-ld): says 2026-12-26"
+        ]
+      }
+    },
+    {
+      "event_id": "eb-2007025225477",
+      "event_name": "January Latin Dance Night at Lou's | Lessons & Social Dancing",
+      "our_location": "Lou's, 13 Brattle Street, Cambridge, MA 02138, Cambridge, MA",
+      "our_date": "2027-01-13",
+      "source_count": 2,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/january-latin-dance-night-at-lous-lessons-social-dancing-tickets-2007025225477",
+          "location": "Lou's, 13 Brattle Street, Cambridge, MA 02138, Cambridge, MA",
+          "date": "2027-01-13",
+          "instant": "2027-01-13T19:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        },
+        {
+          "url": "https://www.wearelous.com/lous-live/latin-night-january",
+          "location": null,
+          "date": "2027-01-13",
+          "instant": "2027-01-13T19:00:00-0500",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/january-latin-dance-night-at (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/january-latin-dance-night-at (json-ld): says 2027-01-13",
+          "wearelous.com/lous-live/latin-night-january (json-ld): says 2027-01-13"
+        ]
+      }
+    },
+    {
+      "event_id": "eb-2005550535640",
+      "event_name": "KIZONPA TO THE WORLD",
+      "our_location": "HAN, 186 Harvard Avenue, Boston, MA 02134, Boston, MA",
+      "our_date": "2026-12-26",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
+          "location": "HAN, 186 Harvard Avenue, Boston, MA 02134, Boston, MA",
+          "date": "2026-12-26",
+          "instant": "2026-12-26T22:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/kizonpa-to-the-world-tickets (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/kizonpa-to-the-world-tickets (json-ld): says 2026-12-26"
+        ]
+      }
+    },
+    {
+      "event_id": "eb-2003987147504",
+      "event_name": "Saborcito @ El Barco - Salsa/Bachata Night",
+      "our_location": "El Barco | Tacos x Tequilas, 50 Dalton Street, Boston, MA 02115, Boston, MA",
+      "our_date": "2027-01-14",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/saborcito-el-barco-salsabachata-night-tickets-2003987147504",
+          "location": "El Barco | Tacos x Tequilas, 50 Dalton Street, Boston, MA 02115, Boston, MA",
+          "date": "2027-01-14",
+          "instant": "2027-01-14T20:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/saborcito-el-barco-salsabach (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/saborcito-el-barco-salsabach (json-ld): says 2027-01-14"
+        ]
+      }
+    },
+    {
+      "event_id": "eb-2006034088961",
+      "event_name": "Session 3: Salsa Weekender and Big Band Swing Soiree",
+      "our_location": "The Fairmont Copley Plaza, Boston, 138 Saint James Avenue, Boston, MA 02116, Boston, MA",
+      "our_date": "2027-02-19",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/session-3-salsa-weekender-and-big-band-swing-soiree-tickets-2006034088961",
+          "location": "The Fairmont Copley Plaza, Boston, 138 Saint James Avenue, Boston, MA 02116, Boston, MA",
+          "date": "2027-02-19",
+          "instant": "2027-02-19T18:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/session-3-salsa-weekender-an (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/session-3-salsa-weekender-an (json-ld): says 2027-02-19"
+        ]
+      }
+    },
+    {
+      "event_id": "lous-1baf813c",
+      "event_name": "TANGO DANCE NIGHT",
+      "our_location": "Lou's, 13 Brattle St, Cambridge, MA 02138",
+      "our_date": "2027-01-20",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.wearelous.com/lous-live/tango-night-jan20",
+          "location": null,
+          "date": "2027-01-20",
+          "instant": "2027-01-20T19:00:00-0500",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "unknown",
+        "notes": []
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "wearelous.com/lous-live/tango-night-jan20 (json-ld): says 2027-01-20"
+        ]
+      }
+    },
+    {
+      "event_id": "nb828ljb6mmj7d2rj9tnso2ou0@google.com",
+      "event_name": "Fuego y Candela Social",
+      "our_location": "41 Hampshire St, Cambridge, MA 02139-1547, United States",
+      "our_date": "2027-01-09",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.facebook.com/FuegoyCandelaSalsa",
+          "location": null,
+          "date": null,
+          "instant": null,
+          "via": null,
+          "city_level": false,
+          "error": "no structured data"
+        }
+      ],
+      "location": {
+        "verdict": "unknown",
+        "notes": []
+      },
+      "date": {
+        "verdict": "unknown",
+        "notes": []
+      }
+    },
+    {
+      "event_id": "k6csdvggq9hs4rftunj1gamskg@google.com",
+      "event_name": "FIRST DANCE: The 2027 Experience",
+      "our_location": "320 W Center St, Ste 112, West Bridgewater, MA 02379",
+      "our_date": "2027-01-01",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/first-dance-the-2027-experience-tickets-2005642620067",
+          "location": "ME Collective, 320 West Center Street, #Suite 113, West Bridgewater, MA 02379, West Bridgewater, MA",
+          "date": "2027-01-01",
+          "instant": "2027-01-01T20:30:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/first-dance-the-2027-experie (json-ld): agree — same street number (320)"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/first-dance-the-2027-experie (json-ld): says 2027-01-01"
+        ]
+      }
+    },
+    {
+      "event_id": "posh-media-noche-new-years-eve-con-bachata-brunch-club",
+      "event_name": "MEDIA NOCHE | New Year’s Eve con Bachata Brunch Club",
+      "our_location": "Grace By Nia, 60 Seaport Blvd #325, Boston, MA 02210",
+      "our_date": "2026-12-31",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://posh.vip/e/media-noche-new-years-eve-con-bachata-brunch-club",
+          "location": null,
+          "date": null,
+          "instant": null,
+          "via": null,
+          "city_level": false,
+          "error": "no structured data"
+        }
+      ],
+      "location": {
+        "verdict": "unknown",
+        "notes": []
+      },
+      "date": {
+        "verdict": "unknown",
+        "notes": []
       }
     }
   ]
