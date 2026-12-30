@@ -2,8 +2,8 @@
   {
     "id": "bachata-room",
     "name": "Bachata Room",
-    "startDate": "2026-12-23T21:00:00-05:00",
-    "endDate": "2026-12-24T00:00:00-05:00",
+    "startDate": "2026-12-30T21:00:00-05:00",
+    "endDate": "2026-12-31T00:00:00-05:00",
     "dayOfWeek": "Wednesday",
     "location": "La Fábrica Central, 450 Massachusetts Ave, Cambridge, MA 02139",
     "lat": 42.3634,
@@ -18,14 +18,14 @@
     "cost": "$15",
     "recurring": true,
     "recurrences": [
-      "2026-12-23T21:00:00-05:00",
       "2026-12-30T21:00:00-05:00",
       "2027-01-06T21:00:00-05:00",
       "2027-01-13T21:00:00-05:00",
       "2027-01-20T21:00:00-05:00",
       "2027-01-27T21:00:00-05:00",
       "2027-02-03T21:00:00-05:00",
-      "2027-02-10T21:00:00-05:00"
+      "2027-02-10T21:00:00-05:00",
+      "2027-02-17T21:00:00-05:00"
     ],
     "schedule": [
       {
@@ -40,8 +40,8 @@
   {
     "id": "havana-club",
     "name": "Havana Club",
-    "startDate": "2026-12-24T21:00:00-05:00",
-    "endDate": "2026-12-25T00:30:00-05:00",
+    "startDate": "2026-12-31T21:00:00-05:00",
+    "endDate": "2027-01-01T00:30:00-05:00",
     "dayOfWeek": "Thursday",
     "location": "288 Green St, Cambridge, MA 02139",
     "lat": 42.3646,
@@ -56,12 +56,6 @@
     "cost": "$15",
     "recurring": true,
     "recurrences": [
-      "2026-12-24T21:00:00-05:00",
-      "2026-12-25T21:00:00-05:00",
-      "2026-12-26T21:00:00-05:00",
-      "2026-12-27T19:00:00-05:00",
-      "2026-12-28T20:00:00-05:00",
-      "2026-12-29T20:00:00-05:00",
       "2026-12-31T21:00:00-05:00",
       "2027-01-01T21:00:00-05:00",
       "2027-01-02T21:00:00-05:00",
@@ -103,7 +97,13 @@
       "2027-02-13T21:00:00-05:00",
       "2027-02-14T19:00:00-05:00",
       "2027-02-15T20:00:00-05:00",
-      "2027-02-16T20:00:00-05:00"
+      "2027-02-16T20:00:00-05:00",
+      "2027-02-18T21:00:00-05:00",
+      "2027-02-19T21:00:00-05:00",
+      "2027-02-20T21:00:00-05:00",
+      "2027-02-21T19:00:00-05:00",
+      "2027-02-22T20:00:00-05:00",
+      "2027-02-23T20:00:00-05:00"
     ],
     "schedule": [
       {
@@ -141,10 +141,29 @@
     "recurrenceLabel": "Sun–Tue, Thu–Sat · see schedule"
   },
   {
+    "id": "eb-2006911112161",
+    "name": "Boston New Year's Eve 2027 - Casino Royale @ Mystique",
+    "startDate": "2026-12-31T21:00:00-05:00",
+    "endDate": "2027-01-01T02:00:00-05:00",
+    "dayOfWeek": "Thursday",
+    "location": "Mystique Asian Restaurant & Lounge, 1 Broadway, Everett, MA 02149, Everett, MA",
+    "lat": 42.396941,
+    "lng": -71.064791,
+    "description": "We're taking over Mystique Restaurant & Lounge inside the Encore Casino and curating Boston’s best NYE 2027 event.\n\nOrganizer: NYE BOSTON",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-casino-royale-mystique-tickets-2006911112161",
+    "styles": [
+      "other"
+    ],
+    "cost": "$34.99",
+    "recurring": false,
+    "slug": "boston-new-year-s-eve-2027-casino-royale-mystique-eb-20069",
+    "organizer": "Eventbrite Boston Latin Dance"
+  },
+  {
     "id": "m493k99gsroqpbockbf2e5cgi7@google.com",
     "name": "Kiz Thursday",
-    "startDate": "2026-12-24T21:30:00-05:00",
-    "endDate": "2026-12-25T00:00:00-05:00",
+    "startDate": "2026-12-31T21:30:00-05:00",
+    "endDate": "2027-01-01T00:00:00-05:00",
     "dayOfWeek": "Thursday",
     "location": "Moves & Vibes Dancing Academy, 44 5th St, Cambridge, MA 02141, EE. UU.",
     "lat": 42.3716703,
@@ -157,7 +176,6 @@
     "cost": "$10",
     "recurring": true,
     "recurrences": [
-      "2026-12-24T21:30:00-05:00",
       "2026-12-31T21:30:00-05:00",
       "2027-01-07T21:30:00-05:00",
       "2027-01-14T21:30:00-05:00",
@@ -168,7 +186,8 @@
       "2027-02-18T21:30:00-05:00",
       "2027-02-25T21:30:00-05:00",
       "2027-03-04T21:30:00-05:00",
-      "2027-03-11T21:30:00-05:00"
+      "2027-03-11T21:30:00-05:00",
+      "2027-03-18T21:30:00-04:00"
     ],
     "urls": [
       "https://www.facebook.com/Ceijaykiz"
@@ -180,8 +199,8 @@
   {
     "id": "phfsfa6ctj6jq4nikphf3mql0l@google.com",
     "name": "The Timba Messenger at Wally's ",
-    "startDate": "2026-12-24T22:00:00-05:00",
-    "endDate": "2026-12-25T00:00:00-05:00",
+    "startDate": "2026-12-31T22:00:00-05:00",
+    "endDate": "2027-01-01T00:00:00-05:00",
     "dayOfWeek": "Thursday",
     "location": "Wally's Cafe Jazz Club, 427 Massachusetts Ave, Boston, MA 02118, EE. UU.",
     "lat": 42.3406735,
@@ -194,7 +213,6 @@
     "cost": "Free",
     "recurring": true,
     "recurrences": [
-      "2026-12-24T22:00:00-05:00",
       "2026-12-31T22:00:00-05:00",
       "2027-01-07T22:00:00-05:00",
       "2027-01-14T22:00:00-05:00",
@@ -205,70 +223,12 @@
       "2027-02-18T22:00:00-05:00",
       "2027-02-25T22:00:00-05:00",
       "2027-03-04T22:00:00-05:00",
-      "2027-03-11T22:00:00-05:00"
+      "2027-03-11T22:00:00-05:00",
+      "2027-03-18T22:00:00-04:00"
     ],
     "slug": "the-timba-messenger-at-wally-s-phfsfa6c",
     "recurrenceLabel": "Every Thursday",
     "organizer": "The Timba Messengers"
-  },
-  {
-    "id": "eb-2005210828567",
-    "name": "BLACK &WHITE LATIN PARTY",
-    "startDate": "2026-12-26T19:00:00-05:00",
-    "endDate": "2026-12-27T01:30:00-05:00",
-    "dayOfWeek": "Saturday",
-    "location": "472-480 Massachusetts Avenue, Cambridge, MA 02139",
-    "lat": 42.3634072,
-    "lng": -71.1003511,
-    "description": "FOUR WEEKS! AWAY! ONE NIGHT. ZERO SECOND CHANCES . G-Rose, DJ Randy Flow & Shmuvnasty spin Reggaeton, Dembow & Top 40 + 2 free raffle tix!",
-    "url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
-    "styles": [
-      "other"
-    ],
-    "cost": "$31.50",
-    "recurring": false,
-    "slug": "black-white-latin-party-eb-20052",
-    "organizer": "Eventbrite Boston Latin Dance"
-  },
-  {
-    "id": "eb-2005550535640",
-    "name": "KIZONPA TO THE WORLD",
-    "startDate": "2026-12-26T22:00:00-05:00",
-    "endDate": "2026-12-27T02:00:00-05:00",
-    "dayOfWeek": "Saturday",
-    "location": "HAN, 186 Harvard Avenue, Boston, MA 02134, Boston, MA",
-    "lat": 42.3509752,
-    "lng": -71.1311354,
-    "description": "KIZONPA TO THE WORLD brings Konpa, Kizomba and Zouk to HAN on Saturday, Dec 26. Hit the dance floor with us at 186 Harvard Ave in Allston, M\n\nOrganizer: Pritty Ugly Media",
-    "url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
-    "styles": [
-      "kizomba",
-      "zouk"
-    ],
-    "cost": "Free",
-    "recurring": false,
-    "slug": "kizonpa-to-the-world-eb-20055",
-    "organizer": "Eventbrite Boston Latin Dance"
-  },
-  {
-    "id": "5AD13808-1AA4-48F6-B428-CD2907EA13FA",
-    "name": "Salsa & Bachata Social at the Cantab Underground – Cambridge, MA",
-    "startDate": "2026-12-28T01:00:00+00:00",
-    "endDate": "2026-12-28T04:00:00+00:00",
-    "dayOfWeek": "Sunday",
-    "location": "Cantab Lounge",
-    "lat": 42.3653,
-    "lng": -71.1031,
-    "description": "🎟️ Tickets: https://tunehatch.com/shows/salsa-bachata-social-2\n\n𝐃𝐨𝐧’𝐭 𝐦𝐢𝐬𝐬 𝐚𝐧 𝐮𝐧𝐟𝐨𝐫𝐠𝐞𝐭𝐭𝐚𝐛𝐥𝐞 𝐧𝐢𝐠𝐡𝐭 𝐨𝐟 𝐬𝐚𝐥𝐬𝐚 𝐚𝐧𝐝 𝐛𝐚𝐜𝐡𝐚𝐭𝐚 𝐚𝐭 𝐭𝐡𝐞 𝐂𝐚𝐧𝐭𝐚𝐛 𝐔𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝 𝐢𝐧 𝐂𝐚𝐦𝐛𝐫𝐢𝐝𝐠𝐞!\n\n🎶 𝐓𝐡𝐞 𝐬𝐨𝐜𝐢𝐚𝐥 𝐰𝐡𝐞𝐫𝐞 𝐦𝐮𝐬𝐢𝐜 𝐢𝐬 𝐭𝐡𝐞 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐲.\nEvery track is hand-picked to leave you no choice but to dance—nonstop salsa and bachata hits with steady rhythm and just the right tempo.\n\n📍 Cantab Underground, 738 Massachusetts Ave, Cambridge, MA. (Central Square stop on the MBTA Red Line. Parking available nearby.)\n\n🍸 Full bar available\n🔞 21+ event – valid ID required\n💃 Partners welcome (not required)\n👟 Dress comfortably for dancing\n✨ Open to all levels\n🎵 Music mix: Salsa (~75%) / Bachata (~25%)\n📱 Follow @thedjclave on IG & FB for updates\n🎟️ $10 online / $15 at the door\n👉 https://tunehatch.com/shows/salsa-bachata-social-2\n\n𝐖𝐡𝐞𝐭𝐡𝐞𝐫 𝐢𝐭’𝐬 𝐲𝐨𝐮𝐫 𝐟𝐢𝐫𝐬𝐭 𝐭𝐢𝐦𝐞 𝐨𝐫 𝐲𝐨𝐮𝐫 𝟓𝟎𝟎𝐭𝐡, 𝐜𝐨𝐦𝐞 𝐞𝐧𝐣𝐨𝐲 𝐚 𝐧𝐢𝐠𝐡𝐭 𝐨𝐟 𝐠𝐫𝐞𝐚𝐭 𝐦𝐮𝐬𝐢𝐜, 𝐝𝐚𝐧𝐜𝐢𝐧𝐠, 𝐝𝐫𝐢𝐧𝐤𝐬, 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲!",
-    "url": "https://facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/",
-    "styles": [
-      "salsa",
-      "bachata"
-    ],
-    "cost": "$10 online",
-    "recurring": false,
-    "slug": "salsa-bachata-social-at-the-cantab-underground-cambridge-ma-5ad13808",
-    "organizer": "Greater Boston Dance Socials (Beatrice)"
   },
   {
     "id": "eb-2004507651345",
@@ -383,6 +343,44 @@
     ],
     "slug": "buena-vibra-dance-social-formerly-j-l-underground-jl-under",
     "recurrenceLabel": "First Saturday of each month"
+  },
+  {
+    "id": "eb-2008191095626",
+    "name": "BAD BUNNY VS DILJIT: Latin × Punjabi Night at LuXXoR Boston",
+    "startDate": "2027-01-02T22:00:00-05:00",
+    "endDate": "2027-01-03T02:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "LuXXoR, 28 Kingston Street, Boston, MA 02111, Boston, MA",
+    "lat": 42.3534243,
+    "lng": -71.0590098,
+    "description": "Boston Desi Events Presents: The Ultimate Cultural Fusion — BAD BUNNY VS DILJIT!\n\nOrganizer: Boston Desi Events",
+    "url": "https://www.eventbrite.com/e/bad-bunny-vs-diljit-latin-punjabi-night-at-luxxor-boston-tickets-2008191095626",
+    "styles": [
+      "other"
+    ],
+    "cost": "$17.85",
+    "recurring": false,
+    "slug": "bad-bunny-vs-diljit-latin-punjabi-night-at-luxxor-boston-eb-20081",
+    "organizer": "Eventbrite Boston Latin Dance"
+  },
+  {
+    "id": "t08jn20rh9cvs94t3hfs6m7abk@google.com",
+    "name": "Guateque Dance Social",
+    "startDate": "2027-01-03T01:00:00+00:00",
+    "endDate": "2027-01-03T04:30:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "Dilboy Post, 351 Summer St, Somerville, MA 02144-3141",
+    "lat": 42.393693,
+    "lng": -71.119445,
+    "description": "Price: $18 entrance; discounts available for currently enrolled students",
+    "url": "https://www.facebook.com/bostonguateque/",
+    "styles": [
+      "salsa"
+    ],
+    "cost": "$18",
+    "recurring": false,
+    "slug": "guateque-dance-social-t08jn20r",
+    "organizer": "Sensualeros Boston Events"
   },
   {
     "id": "mambo-city",
@@ -559,7 +557,8 @@
     "dayOfWeek": "Saturday",
     "recurrences": [
       "2027-01-16T18:00:00-05:00",
-      "2027-02-20T18:00:00-05:00"
+      "2027-02-20T18:00:00-05:00",
+      "2027-03-20T18:00:00-04:00"
     ],
     "urls": [
       "https://www.instagram.com/p/DZF_C5HpIe3/"
@@ -611,7 +610,8 @@
     "recurring": true,
     "recurrences": [
       "2027-01-19T18:00:00-05:00",
-      "2027-02-16T18:00:00-05:00"
+      "2027-02-16T18:00:00-05:00",
+      "2027-03-16T18:00:00-04:00"
     ],
     "recurrenceLabel": "Third Tuesday — series finale Sep 15",
     "urls": [
@@ -648,8 +648,8 @@
   {
     "id": "dancefam-2785",
     "name": "El Patio del Tipico feat. Hosni Arias y La Banda Estelar",
-    "startDate": "2027-01-24T17:00:00-05:00",
-    "endDate": "2027-01-24T22:00:00-05:00",
+    "startDate": "2027-01-24T18:00:00-05:00",
+    "endDate": "2027-01-24T23:00:00-05:00",
     "dayOfWeek": "Sunday",
     "location": "PKL Boston, 64 C Street, Boston, MA 02127",
     "lat": 42.33709,
@@ -664,6 +664,27 @@
     "recurring": false,
     "slug": "el-patio-del-tipico-feat-hosni-arias-y-la-banda-estelar-dancefam",
     "organizer": "DanceFam (dancefam.org)"
+  },
+  {
+    "id": "pg511iu2nn48v0nm88rd8atjb8@google.com",
+    "name": "7th Annual Salsa & Bachata Winter Ball Gala (With Photobooth)",
+    "startDate": "2027-01-31T02:00:00+00:00",
+    "endDate": "2027-01-31T07:00:00+00:00",
+    "dayOfWeek": "Saturday",
+    "location": "Dante Alighieri Society of Massachusetts, 41 Hampshire St, Cambridge, MA",
+    "lat": 42.3679,
+    "lng": -71.0885,
+    "description": "Price: $23.18",
+    "url": "https://www.eventbrite.com/e/7th-annual-salsa-bachata-winter-ball-gala-with-photobooth-tickets-2008127755173",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": "$23",
+    "recurring": false,
+    "special": true,
+    "slug": "7th-annual-salsa-bachata-winter-ball-gala-with-photobooth-pg511iu2",
+    "organizer": "Sensualeros Boston Events"
   },
   {
     "id": "cmc7gom4uhjldm0k2iac0ns260@google.com",
@@ -707,6 +728,26 @@
     "special": true,
     "slug": "session-3-salsa-weekender-and-big-band-swing-soiree-eb-20060",
     "organizer": "Eventbrite Boston Latin Dance"
+  },
+  {
+    "id": "pr-festival-ma-puerto-rican-festival-of-ma-1",
+    "name": "Puerto Rican Festival of MA",
+    "startDate": "2027-07-24T12:00:00-04:00",
+    "endDate": "2027-07-25T21:00:00-04:00",
+    "dayOfWeek": "Saturday",
+    "location": "Franklin Park Playstead, Pierpont Rd, Boston, MA 02119, USA",
+    "lat": 42.3068,
+    "lng": -71.0925,
+    "description": "",
+    "url": "https://www.puertoricanfestivalofma.org/events-1/puerto-rican-festival-of-ma-1",
+    "styles": [
+      "other"
+    ],
+    "cost": null,
+    "recurring": false,
+    "slug": "puerto-rican-festival-of-ma-pr-festi",
+    "special": true,
+    "organizer": "Puerto Rican Festival of Massachusetts"
   },
   {
     "id": "dantes-salsa-20260110-0",
@@ -6240,6 +6281,68 @@
     "cost": "$23.18",
     "recurring": false,
     "slug": "girls-love-bachata-2-eb-20068",
+    "organizer": "Eventbrite Boston Latin Dance",
+    "archived": true
+  },
+  {
+    "id": "5AD13808-1AA4-48F6-B428-CD2907EA13FA",
+    "name": "Salsa & Bachata Social at the Cantab Underground – Cambridge, MA",
+    "startDate": "2026-12-28T01:00:00+00:00",
+    "endDate": "2026-12-28T04:00:00+00:00",
+    "dayOfWeek": "Sunday",
+    "location": "Cantab Lounge",
+    "lat": 42.3653,
+    "lng": -71.1031,
+    "description": "🎟️ Tickets: https://tunehatch.com/shows/salsa-bachata-social-2\n\n𝐃𝐨𝐧’𝐭 𝐦𝐢𝐬𝐬 𝐚𝐧 𝐮𝐧𝐟𝐨𝐫𝐠𝐞𝐭𝐭𝐚𝐛𝐥𝐞 𝐧𝐢𝐠𝐡𝐭 𝐨𝐟 𝐬𝐚𝐥𝐬𝐚 𝐚𝐧𝐝 𝐛𝐚𝐜𝐡𝐚𝐭𝐚 𝐚𝐭 𝐭𝐡𝐞 𝐂𝐚𝐧𝐭𝐚𝐛 𝐔𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝 𝐢𝐧 𝐂𝐚𝐦𝐛𝐫𝐢𝐝𝐠𝐞!\n\n🎶 𝐓𝐡𝐞 𝐬𝐨𝐜𝐢𝐚𝐥 𝐰𝐡𝐞𝐫𝐞 𝐦𝐮𝐬𝐢𝐜 𝐢𝐬 𝐭𝐡𝐞 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐲.\nEvery track is hand-picked to leave you no choice but to dance—nonstop salsa and bachata hits…",
+    "url": "https://facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": "$10 online",
+    "recurring": false,
+    "slug": "salsa-bachata-social-at-the-cantab-underground-cambridge-ma-5ad13808",
+    "organizer": "Greater Boston Dance Socials (Beatrice)",
+    "archived": true
+  },
+  {
+    "id": "eb-2005210828567",
+    "name": "BLACK &WHITE LATIN PARTY",
+    "startDate": "2026-12-26T19:00:00-05:00",
+    "endDate": "2026-12-27T01:30:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "472-480 Massachusetts Avenue, Cambridge, MA 02139",
+    "lat": 42.3634072,
+    "lng": -71.1003511,
+    "description": "FOUR WEEKS! AWAY! ONE NIGHT. ZERO SECOND CHANCES . G-Rose, DJ Randy Flow & Shmuvnasty spin Reggaeton, Dembow & Top 40 + 2 free raffle tix!",
+    "url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
+    "styles": [
+      "other"
+    ],
+    "cost": "$31.50",
+    "recurring": false,
+    "slug": "black-white-latin-party-eb-20052",
+    "organizer": "Eventbrite Boston Latin Dance",
+    "archived": true
+  },
+  {
+    "id": "eb-2005550535640",
+    "name": "KIZONPA TO THE WORLD",
+    "startDate": "2026-12-26T22:00:00-05:00",
+    "endDate": "2026-12-27T02:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "HAN, 186 Harvard Avenue, Boston, MA 02134, Boston, MA",
+    "lat": 42.3509752,
+    "lng": -71.1311354,
+    "description": "KIZONPA TO THE WORLD brings Konpa, Kizomba and Zouk to HAN on Saturday, Dec 26. Hit the dance floor with us at 186 Harvard Ave in Allston, M\n\nOrganizer: Pritty Ugly Media",
+    "url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
+    "styles": [
+      "kizomba",
+      "zouk"
+    ],
+    "cost": "Free",
+    "recurring": false,
+    "slug": "kizonpa-to-the-world-eb-20055",
     "organizer": "Eventbrite Boston Latin Dance",
     "archived": true
   },

@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "hbipllv611rrsijgpsr2e91sm8@google.com",
+    "name": "CÓSMICA NEW YEAR’S EVE: BAILE TROPIDELICO 2027",
+    "startDate": "2027-01-01T01:00:00+00:00",
+    "endDate": "2027-01-01T04:00:00+00:00",
+    "dayOfWeek": "Thursday",
+    "location": "Cósmica, 40 Berkeley Street, South End, Boston, MA",
+    "lat": 42.3458854,
+    "lng": -71.070854,
+    "description": "Price: $55 admission / $55 per-person entertainment charge with dinner / $85 two-party ticket",
+    "url": null,
+    "styles": [
+      "other"
+    ],
+    "cost": "$55",
+    "recurring": false,
+    "source": "sensualeros-boston",
+    "_rejected_reason": "review skipped: The answer should be \"different\": Cósmica's NYE Baile Tropidélico (40 Berkeley St) is not Reunion BBQ's party. Use big_event=false, styles salsa,other, and url https://www.thebostoncalendar.com/events/new-year-s-eve-latin-tropical-dance-party-at-cosmica, which review_link_check accepted. The tool refused that answer twice with \"could not add it: pending_review\", so a human needs to apply it.",
+    "_review_type": "skipped_review",
+    "_rejected_at": "2026-12-30T17:09:25.866016+00:00"
+  }
+]

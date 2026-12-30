@@ -6412,5 +6412,80 @@
     "_verification_url": "https://www.eventbrite.com/e/girls-love-bachata-2-tickets-2006821681672",
     "archivedAt": "2026-12-21T21:09:36.486860+00:00",
     "_archive_hold": "cancelled"
+  },
+  {
+    "id": "5AD13808-1AA4-48F6-B428-CD2907EA13FA",
+    "name": "Salsa & Bachata Social at the Cantab Underground – Cambridge, MA",
+    "startDate": "2026-12-28T01:00:00+00:00",
+    "endDate": "2026-12-28T04:00:00+00:00",
+    "dayOfWeek": "Sunday",
+    "location": "Cantab Lounge",
+    "lat": 42.3653,
+    "lng": -71.1031,
+    "description": "🎟️ Tickets: https://tunehatch.com/shows/salsa-bachata-social-2\n\n𝐃𝐨𝐧’𝐭 𝐦𝐢𝐬𝐬 𝐚𝐧 𝐮𝐧𝐟𝐨𝐫𝐠𝐞𝐭𝐭𝐚𝐛𝐥𝐞 𝐧𝐢𝐠𝐡𝐭 𝐨𝐟 𝐬𝐚𝐥𝐬𝐚 𝐚𝐧𝐝 𝐛𝐚𝐜𝐡𝐚𝐭𝐚 𝐚𝐭 𝐭𝐡𝐞 𝐂𝐚𝐧𝐭𝐚𝐛 𝐔𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝 𝐢𝐧 𝐂𝐚𝐦𝐛𝐫𝐢𝐝𝐠𝐞!\n\n🎶 𝐓𝐡𝐞 𝐬𝐨𝐜𝐢𝐚𝐥 𝐰𝐡𝐞𝐫𝐞 𝐦𝐮𝐬𝐢𝐜 𝐢𝐬 𝐭𝐡𝐞 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐲.\nEvery track is hand-picked to leave you no choice but to dance—nonstop salsa and bachata hits with steady rhythm and just the right tempo.\n\n📍 Cantab Underground, 738 Massachusetts Ave, Cambridge, MA. (Central Square stop on the MBTA Red Line. Parking available nearby.)\n\n🍸 Full bar available\n🔞 21+ event – valid ID required\n💃 Partners welcome (not required)\n👟 Dress comfortably for dancing\n✨ Open to all levels\n🎵 Music mix: Salsa (~75%) / Bachata (~25%)\n📱 Follow @thedjclave on IG & FB for updates\n🎟️ $10 online / $15 at the door\n👉 https://tunehatch.com/shows/salsa-bachata-social-2\n\n𝐖𝐡𝐞𝐭𝐡𝐞𝐫 𝐢𝐭’𝐬 𝐲𝐨𝐮𝐫 𝐟𝐢𝐫𝐬𝐭 𝐭𝐢𝐦𝐞 𝐨𝐫 𝐲𝐨𝐮𝐫 𝟓𝟎𝟎𝐭𝐡, 𝐜𝐨𝐦𝐞 𝐞𝐧𝐣𝐨𝐲 𝐚 𝐧𝐢𝐠𝐡𝐭 𝐨𝐟 𝐠𝐫𝐞𝐚𝐭 𝐦𝐮𝐬𝐢𝐜, 𝐝𝐚𝐧𝐜𝐢𝐧𝐠, 𝐝𝐫𝐢𝐧𝐤𝐬, 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲!",
+    "url": "https://facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/",
+    "styles": [
+      "salsa",
+      "bachata"
+    ],
+    "cost": "$10 online",
+    "recurring": false,
+    "source": "beatrice-calendar",
+    "_big_event_reviewed": true,
+    "_verified_at": "2026-12-23T17:07:58.376130+00:00",
+    "_verified_status": "confirmed",
+    "_verified_notes": "Facebook preview matches (date checked); by DJ CLAVE",
+    "_verification_url": "https://facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/",
+    "archivedAt": "2026-12-30T17:04:48.716187+00:00"
+  },
+  {
+    "id": "eb-2005210828567",
+    "name": "BLACK &WHITE LATIN PARTY",
+    "startDate": "2026-12-26T19:00:00-05:00",
+    "endDate": "2026-12-27T01:30:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "472-480 Massachusetts Avenue, Cambridge, MA 02139",
+    "lat": 42.3634072,
+    "lng": -71.1003511,
+    "description": "FOUR WEEKS! AWAY! ONE NIGHT. ZERO SECOND CHANCES . G-Rose, DJ Randy Flow & Shmuvnasty spin Reggaeton, Dembow & Top 40 + 2 free raffle tix!",
+    "url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
+    "styles": [
+      "other"
+    ],
+    "cost": "$31.50",
+    "recurring": false,
+    "source": "eventbrite-boston-latin",
+    "_location_override": "472-480 Massachusetts Avenue, Cambridge, MA 02139",
+    "_big_event_reviewed": true,
+    "_verified_at": "2026-12-23T17:07:59.673288+00:00",
+    "_verified_status": "confirmed",
+    "_verified_notes": "JSON-LD matches (date + location checked)",
+    "_verification_url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
+    "archivedAt": "2026-12-30T17:04:48.716187+00:00"
+  },
+  {
+    "id": "eb-2005550535640",
+    "name": "KIZONPA TO THE WORLD",
+    "startDate": "2026-12-26T22:00:00-05:00",
+    "endDate": "2026-12-27T02:00:00-05:00",
+    "dayOfWeek": "Saturday",
+    "location": "HAN, 186 Harvard Avenue, Boston, MA 02134, Boston, MA",
+    "lat": 42.3509752,
+    "lng": -71.1311354,
+    "description": "KIZONPA TO THE WORLD brings Konpa, Kizomba and Zouk to HAN on Saturday, Dec 26. Hit the dance floor with us at 186 Harvard Ave in Allston, M\n\nOrganizer: Pritty Ugly Media",
+    "url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
+    "styles": [
+      "kizomba",
+      "zouk"
+    ],
+    "cost": "Free",
+    "recurring": false,
+    "source": "eventbrite-boston-latin",
+    "_big_event_reviewed": true,
+    "_verified_at": "2026-12-23T17:07:59.901821+00:00",
+    "_verified_status": "confirmed",
+    "_verified_notes": "JSON-LD matches (date + location checked)",
+    "_verification_url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
+    "archivedAt": "2026-12-30T17:04:48.716187+00:00"
   }
 ]

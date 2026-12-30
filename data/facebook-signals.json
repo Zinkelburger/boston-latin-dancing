@@ -1,6 +1,6 @@
 {
   "bobas": {
-    "checked_at": "2026-12-23T12:01:53-05:00",
+    "checked_at": "2026-12-30T12:02:01-05:00",
     "source_url": "https://www.facebook.com/profile.php?id=61551665503735&sk=events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -98,7 +98,7 @@
     "errors": []
   },
   "lowell-sitp": {
-    "checked_at": "2026-12-23T12:03:37-05:00",
+    "checked_at": "2026-12-30T12:03:30-05:00",
     "source_url": "https://www.facebook.com/LowellSITP/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -119,7 +119,7 @@
     "errors": []
   },
   "noise-boston-fb": {
-    "checked_at": "2026-12-23T12:04:21-05:00",
+    "checked_at": "2026-12-30T12:03:51-05:00",
     "source_url": "https://www.facebook.com/noise.boston/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -129,7 +129,7 @@
     "errors": []
   },
   "sabor-latino": {
-    "checked_at": "2026-12-23T12:02:42-05:00",
+    "checked_at": "2026-12-30T12:02:52-05:00",
     "source_url": "https://www.facebook.com/SaborLatinoBoston/events",
     "status": "no_upcoming",
     "upcoming_events": [],
@@ -167,7 +167,7 @@
     "errors": []
   },
   "tambo-salsa-fb": {
-    "checked_at": "2026-12-23T12:02:27-05:00",
+    "checked_at": "2026-12-30T12:02:24-05:00",
     "source_url": "https://www.facebook.com/Tambosalsa/events",
     "status": "no_upcoming",
     "upcoming_events": [],

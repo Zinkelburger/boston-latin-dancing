@@ -746,5 +746,49 @@
     "blocked_notes": "$205 10-week bachata class series, Wednesdays 9-10pm; \"social dancing\" is the class topic, not a social you can drop into.",
     "location": "175 Richdale Ave, 175 Richdale Ave, Cambridge, MA 02140, USA",
     "block_key": "series bachata technique social dancing intermediate|175 richdale ave 175 richdale ave cambridge ma 02140 usa"
+  },
+  {
+    "id": "pr-festival-ma-puerto-rican-festival-of-ma-flag-raising",
+    "name": "Puerto Rican Festival of MA Flag Raising",
+    "source": "pr-festival-ma",
+    "blocked_reason": "Flag raising ceremony at the veterans memorial, 90 minutes; a civic ceremony, not a dance event.",
+    "blocked_category": "not_dance",
+    "blocked_at": "2026-12-30T17:05:23.137140+00:00",
+    "blocked_notes": "Flag raising ceremony at the veterans memorial, 90 minutes; a civic ceremony, not a dance event.",
+    "location": "Puerto Rican Veterans Memorial, 1440 Washington St, Boston, MA 02118, USA",
+    "block_key": "puerto rican festival of ma flag raising|puerto rican veterans memorial 1440 washington st boston ma 02118 usa"
+  },
+  {
+    "id": "eb-2007741267177",
+    "name": "AfroCuban Jazz Sunday | Totti Lamadrid Trio - Live at Cocomango",
+    "source": "eventbrite-boston-latin",
+    "blocked_reason": "Sunday-afternoon Afro-Cuban jazz trio playing three live sets at a speakeasy; the listing describes a listening concert and mentions no dancing or social.",
+    "blocked_category": "not_dance",
+    "blocked_at": "2026-12-30T17:05:39.885240+00:00",
+    "blocked_notes": "Sunday-afternoon Afro-Cuban jazz trio playing three live sets at a speakeasy; the listing describes a listening concert and mentions no dancing or social.",
+    "location": "Cocomango Speakeasy, 50 Cambridgepark Dr, Cambridge, MA 02140, Cambridge, MA",
+    "block_key": "afrocuban jazz sunday totti lamadrid trio live at cocomango|cocomango speakeasy 50 cambridgepark dr cambridge ma 02140 cambridge ma"
+  },
+  {
+    "id": "u08qbunh863pv7nvtk2d5auusg@google.com",
+    "name": "Lune Llena Dance Social - January Edition",
+    "source": "sensualeros-boston",
+    "blocked_reason": "The social is at Acruz Events in Pawtucket, Rhode Island, which is outside greater Boston.",
+    "blocked_category": "out_of_area",
+    "blocked_at": "2026-12-30T17:07:05.050281+00:00",
+    "blocked_notes": "The social is at Acruz Events in Pawtucket, Rhode Island, which is outside greater Boston.",
+    "location": "Acruz Events and Art Gallery, 249 Main St, Pawtucket, RI 02860-4047",
+    "block_key": "lune llena dance social january edition|acruz events and art gallery 249 main st pawtucket ri 02860 4047"
+  },
+  {
+    "id": "hmtqq2kce125903i4keh3ucnl0@google.com",
+    "name": "Bachata Wawawa Social",
+    "source": "sensualeros-boston",
+    "blocked_reason": "The social is at Studio One in Lincoln, Rhode Island, which is outside greater Boston.",
+    "blocked_category": "out_of_area",
+    "blocked_at": "2026-12-30T17:07:06.710580+00:00",
+    "blocked_notes": "The social is at Studio One in Lincoln, Rhode Island, which is outside greater Boston.",
+    "location": "Studio One Rhodeisland, Lincoln, RI",
+    "block_key": "bachata wawawa social|studio one rhodeisland lincoln ri"
   }
 ]

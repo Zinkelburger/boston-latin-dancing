@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-23T17:08:04.274221+00:00",
+  "checked_at": "2026-12-30T17:09:37.828415+00:00",
   "scope": "live",
   "totals": {
-    "urls": 57,
-    "ok": 55,
+    "urls": 59,
+    "ok": 57,
     "broken": 0,
     "unverifiable": 2
   },
@@ -119,19 +119,9 @@
       "status": 200,
       "final_url": "https://www.facebook.com/events/s/bostons-biggest-dominican-part/2118182902154399/",
       "verdict": "ok",
-      "note": "live (Boston's Biggest Dominican Party at Macumba Latina | La Casa)",
+      "note": "live (Boston Dominican Party at Cocomango Speakeasy | La Casa de l)",
       "appears_in": [
         "event: La Casa de la Bachata | Boston's Biggest Dominican Party at Macumba Latina (alt)"
-      ]
-    },
-    {
-      "url": "https://facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/",
-      "status": 200,
-      "final_url": "https://www.facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/",
-      "verdict": "ok",
-      "note": "live (Salsa & Bachata Social at the Cantab Underground – Cambridge)",
-      "appears_in": [
-        "event: Salsa & Bachata Social at the Cantab Underground – Cambridge, MA"
       ]
     },
     {
@@ -257,13 +247,33 @@
       ]
     },
     {
-      "url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
+      "url": "https://www.eventbrite.com/e/7th-annual-salsa-bachata-winter-ball-gala-with-photobooth-tickets-2008127755173",
       "status": 200,
       "final_url": null,
       "verdict": "ok",
       "note": "HTTP 200",
       "appears_in": [
-        "event: BLACK &WHITE LATIN PARTY"
+        "event: 7th Annual Salsa & Bachata Winter Ball Gala (With Photobooth)"
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.com/e/bad-bunny-vs-diljit-latin-punjabi-night-at-luxxor-boston-tickets-2008191095626",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: BAD BUNNY VS DILJIT: Latin × Punjabi Night at LuXXoR Boston"
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-casino-royale-mystique-tickets-2006911112161",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: Boston New Year's Eve 2027 - Casino Royale @ Mystique"
       ]
     },
     {
@@ -314,16 +324,6 @@
       "note": "HTTP 200",
       "appears_in": [
         "event: January Latin Dance Night at Lou's | Lessons & Social Dancing"
-      ]
-    },
-    {
-      "url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
-      "status": 200,
-      "final_url": null,
-      "verdict": "ok",
-      "note": "HTTP 200",
-      "appears_in": [
-        "event: KIZONPA TO THE WORLD"
       ]
     },
     {
@@ -441,6 +441,16 @@
       ]
     },
     {
+      "url": "https://www.facebook.com/bostonguateque/",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "live (Guateque Cubano)",
+      "appears_in": [
+        "event: Guateque Dance Social"
+      ]
+    },
+    {
       "url": "https://www.facebook.com/rob.suave.96",
       "status": 200,
       "final_url": null,
@@ -529,6 +539,16 @@
       "note": "HTTP 200",
       "appears_in": [
         "source: pr-festival-ma"
+      ]
+    },
+    {
+      "url": "https://www.puertoricanfestivalofma.org/events-1/puerto-rican-festival-of-ma-1",
+      "status": 200,
+      "final_url": null,
+      "verdict": "ok",
+      "note": "HTTP 200",
+      "appears_in": [
+        "event: Puerto Rican Festival of MA"
       ]
     },
     {

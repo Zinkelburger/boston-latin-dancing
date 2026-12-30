@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-23T17:05:33.491360+00:00",
+  "checked_at": "2026-12-30T17:05:18.126371+00:00",
   "totals": {
-    "events": 28,
+    "events": 26,
     "with_multiple_sources": 7,
     "disagreements": 0,
-    "location_agreed": 13,
+    "location_agreed": 11,
     "location_unknown": 15
   },
   "disagreements": [],
@@ -13,7 +13,7 @@
       "event_id": "m493k99gsroqpbockbf2e5cgi7@google.com",
       "event_name": "Kiz Thursday",
       "our_location": "Moves & Vibes Dancing Academy, 44 5th St, Cambridge, MA 02141, EE. UU.",
-      "our_date": "2026-12-24",
+      "our_date": "2026-12-31",
       "source_count": 2,
       "claims": [
         {
@@ -83,7 +83,7 @@
       "event_id": "phfsfa6ctj6jq4nikphf3mql0l@google.com",
       "event_name": "The Timba Messenger at Wally's ",
       "our_location": "Wally's Cafe Jazz Club, 427 Massachusetts Ave, Boston, MA 02118, EE. UU.",
-      "our_date": "2026-12-24",
+      "our_date": "2026-12-31",
       "source_count": 1,
       "claims": [
         {
@@ -109,7 +109,7 @@
       "event_id": "8EDCCA4B-FCFA-4CD9-ABA3-8074966ACFCB",
       "event_name": "Bachata Room ",
       "our_location": "La Fabrica , 450 Massachusetts Ave, Cambridge, MA 02139, United States",
-      "our_date": "2026-12-23",
+      "our_date": "2026-12-30",
       "source_count": 1,
       "claims": [
         {
@@ -135,7 +135,7 @@
       "event_id": "4BACCA44-811C-4F7E-99D8-7AC8DA46D5CC",
       "event_name": "Bachata Sensual Mondays @ Havana Club",
       "our_location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
-      "our_date": "2026-12-28",
+      "our_date": "2027-01-04",
       "source_count": 1,
       "claims": [
         {
@@ -161,7 +161,7 @@
       "event_id": "D7362ECA-A6A7-4528-B752-3CBD6141CE81",
       "event_name": "Salsa/Bachata Tuesdays @ Havana",
       "our_location": "Havana Club, 288 Green St, Cambridge, MA  02139, United States",
-      "our_date": "2026-12-22",
+      "our_date": "2026-12-29",
       "source_count": 1,
       "claims": [
         {
@@ -187,7 +187,7 @@
       "event_id": "5984F5C6-9A2D-454E-AE0B-B201FC78B814",
       "event_name": "Havana Bachata Thursdays",
       "our_location": "288 Green St, Central Sq, Cambridge",
-      "our_date": "2026-12-24",
+      "our_date": "2026-12-31",
       "source_count": 2,
       "claims": [
         {
@@ -317,7 +317,7 @@
       "event_id": "sensualeros-boston-series-a227772d8b85",
       "event_name": "Friday Night Bachata/Salsa @ Havana Club",
       "our_location": "288 Green St, Central Sq, Cambridge, MA",
-      "our_date": "2026-12-25",
+      "our_date": "2027-01-01",
       "source_count": 1,
       "claims": [
         {
@@ -343,7 +343,7 @@
       "event_id": "sensualeros-boston-series-2db8e232ec42",
       "event_name": "Saturday Night Bachata/Salsa @ Havana Club",
       "our_location": "288 Green St, Central Sq, Cambridge, MA",
-      "our_date": "2026-12-26",
+      "our_date": "2027-01-02",
       "source_count": 1,
       "claims": [
         {
@@ -383,7 +383,7 @@
         },
         {
           "url": "https://facebook.com/events/s/bostons-biggest-dominican-part/2118182902154399/",
-          "location": "Boston",
+          "location": "Cambridge, MA",
           "date": "2027-01-16",
           "instant": null,
           "via": "facebook-preview",
@@ -404,7 +404,7 @@
         "verdict": "agree",
         "notes": [
           "eventbrite.com/e/bostons-biggest-dominican-pa (json-ld): agree — same address text",
-          "facebook.com/events/s/bostons-biggest-dominic (facebook-preview): agree — 8.1km apart, within the same town"
+          "facebook.com/events/s/bostons-biggest-dominic (facebook-preview): agree — same address text"
         ]
       },
       "date": {
@@ -412,36 +412,6 @@
         "notes": [
           "eventbrite.com/e/bostons-biggest-dominican-pa (json-ld): says 2027-01-16",
           "facebook.com/events/s/bostons-biggest-dominic (facebook-preview): says 2027-01-16"
-        ]
-      }
-    },
-    {
-      "event_id": "5AD13808-1AA4-48F6-B428-CD2907EA13FA",
-      "event_name": "Salsa & Bachata Social at the Cantab Underground – Cambridge, MA",
-      "our_location": "Cantab Lounge",
-      "our_date": "2026-12-27",
-      "source_count": 1,
-      "claims": [
-        {
-          "url": "https://facebook.com/events/s/salsa-bachata-social-at-the-ca/3241987436189466/",
-          "location": "Cambridge",
-          "date": "2026-12-27",
-          "instant": null,
-          "via": "facebook-preview",
-          "city_level": true,
-          "error": null
-        }
-      ],
-      "location": {
-        "verdict": "agree",
-        "notes": [
-          "facebook.com/events/s/salsa-bachata-social-at (facebook-preview): agree — 3.1km apart, within the same town"
-        ]
-      },
-      "date": {
-        "verdict": "agree",
-        "notes": [
-          "facebook.com/events/s/salsa-bachata-social-at (facebook-preview): says 2026-12-27"
         ]
       }
     },
@@ -583,7 +553,7 @@
           "url": "https://dancefam.org/event/2785",
           "location": "PKL Boston, 64 C Street, Boston, Massachusetts, 02127",
           "date": "2027-01-24",
-          "instant": "2027-01-24T22:00:00.000Z",
+          "instant": "2027-01-24T23:00:00.000Z",
           "via": "json-ld",
           "city_level": false,
           "error": null
@@ -599,36 +569,6 @@
         "verdict": "agree",
         "notes": [
           "dancefam.org/event/2785 (json-ld): says 2027-01-24"
-        ]
-      }
-    },
-    {
-      "event_id": "eb-2005210828567",
-      "event_name": "BLACK &WHITE LATIN PARTY",
-      "our_location": "472-480 Massachusetts Avenue, Cambridge, MA 02139",
-      "our_date": "2026-12-26",
-      "source_count": 1,
-      "claims": [
-        {
-          "url": "https://www.eventbrite.com/e/black-white-latin-party-tickets-2005210828567",
-          "location": "Middle East Restaurant and Club, 472-480 Massachusetts Avenue, Cambridge, MA 02139, Cambridge, MA",
-          "date": "2026-12-26",
-          "instant": "2026-12-26T19:00:00-05:00",
-          "via": "json-ld",
-          "city_level": false,
-          "error": null
-        }
-      ],
-      "location": {
-        "verdict": "agree",
-        "notes": [
-          "eventbrite.com/e/black-white-latin-party-tick (json-ld): agree — same address text"
-        ]
-      },
-      "date": {
-        "verdict": "agree",
-        "notes": [
-          "eventbrite.com/e/black-white-latin-party-tick (json-ld): says 2026-12-26"
         ]
       }
     },
@@ -669,36 +609,6 @@
         "notes": [
           "eventbrite.com/e/january-latin-dance-night-at (json-ld): says 2027-01-13",
           "wearelous.com/lous-live/latin-night-january (json-ld): says 2027-01-13"
-        ]
-      }
-    },
-    {
-      "event_id": "eb-2005550535640",
-      "event_name": "KIZONPA TO THE WORLD",
-      "our_location": "HAN, 186 Harvard Avenue, Boston, MA 02134, Boston, MA",
-      "our_date": "2026-12-26",
-      "source_count": 1,
-      "claims": [
-        {
-          "url": "https://www.eventbrite.com/e/kizonpa-to-the-world-tickets-2005550535640",
-          "location": "HAN, 186 Harvard Avenue, Boston, MA 02134, Boston, MA",
-          "date": "2026-12-26",
-          "instant": "2026-12-26T22:00:00-05:00",
-          "via": "json-ld",
-          "city_level": false,
-          "error": null
-        }
-      ],
-      "location": {
-        "verdict": "agree",
-        "notes": [
-          "eventbrite.com/e/kizonpa-to-the-world-tickets (json-ld): agree — same address text"
-        ]
-      },
-      "date": {
-        "verdict": "agree",
-        "notes": [
-          "eventbrite.com/e/kizonpa-to-the-world-tickets (json-ld): says 2026-12-26"
         ]
       }
     },
@@ -870,6 +780,36 @@
       "date": {
         "verdict": "unknown",
         "notes": []
+      }
+    },
+    {
+      "event_id": "eesjfqnd4omrn8jl03ds7fajbo@google.com",
+      "event_name": "Cuban Saturday Night",
+      "our_location": "Cocomango Speakeasy, 50 Cambridgepark Dr, Cambridge, MA",
+      "our_date": "2027-01-09",
+      "source_count": 1,
+      "claims": [
+        {
+          "url": "https://www.eventbrite.com/e/cuban-saturday-night-first-bonche-of-2027-tickets-2007549387259",
+          "location": "Cocomango Speakeasy, 50 Cambridgepark Dr, Cambridge, MA 02140, Cambridge, MA",
+          "date": "2027-01-09",
+          "instant": "2027-01-09T21:00:00-05:00",
+          "via": "json-ld",
+          "city_level": false,
+          "error": null
+        }
+      ],
+      "location": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/cuban-saturday-night-first-b (json-ld): agree — same address text"
+        ]
+      },
+      "date": {
+        "verdict": "agree",
+        "notes": [
+          "eventbrite.com/e/cuban-saturday-night-first-b (json-ld): says 2027-01-09"
+        ]
       }
     }
   ]
